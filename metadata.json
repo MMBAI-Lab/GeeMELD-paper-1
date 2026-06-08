@@ -3,7 +3,11 @@
   "@type": "Dataset",
   "name": "GeeMELD: Integrated dataset of G-quadruplex structures and CD spectra for benchmarking structure prediction",
   "description": "Reproducibility dataset for the GeeMELD framework. Companion data to the manuscript 'GeeMELD: Integrative modeling of DNA G-quadruplex folding using circular dichroism and topology-derived pairing rules' (Gaza, Pintos, Zeida, Calzada, da Rosa, Perez, Dans; 2026). Includes (1) processed circular-dichroism Δε spectra for oligonucleotides spanning parallel, antiparallel, and hybrid G-quadruplex topologies plus controls; (2) PDB / CIF structures for the 20 test-set systems compared in Table 2 (experimental references, MELD ensembles, AlphaFold 3 and Boltz-2 predictions); (3) the mining-set of single-stranded DNA G-quadruplex structures from the Protein Data Bank used to derive the topology-dependent pairing rules; (4) analysis results (RMSD_core, elTetrado topological classification, χ-angle assignments).",
-  "identifier": "https://github.com/MMBAI-Lab/GeeMELD-paper-1",
+  "identifier": "https://doi.org/10.5281/zenodo.20600170",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.20600170",
+    "https://github.com/MMBAI-Lab/GeeMELD-paper-1"
+  ],
   "url": "https://github.com/MMBAI-Lab/GeeMELD-paper-1",
   "version": "1.0.0",
   "datePublished": "2026-06-08",
