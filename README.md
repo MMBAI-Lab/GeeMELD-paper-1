@@ -1,9 +1,24 @@
+<p align="center">
+  <img src="figure_toc.jpg" alt="GeeMELD graphical abstract" width="600">
+</p>
+
 # GeeMELD reproducibility dataset
 
 Companion data repository for the manuscript:
 
-> **GeeMELD: In silico folding of DNA G-quadruplexes guided by Circular Dichroism and pairing rules**
-> Jokent Gaza‡, Santiago Pintos‡, Ari Zeida, Victoria Calzada, Gabriela da Rosa, Alberto Perez\*, Pablo D. Dans\*
+> **GeeMELD: Integrative modeling of DNA G-quadruplex folding using circular dichroism and topology-derived pairing rules**
+>
+> Jokent Gaza<sup>1,2,‡</sup>, Santiago Pintos<sup>3,4,‡</sup>, Ari Zeida<sup>5</sup>, Victoria Calzada<sup>4</sup>, Gabriela da Rosa<sup>3</sup>, Alberto Perez<sup>1,2,\*</sup>, Pablo D. Dans<sup>3,6,\*</sup>
+>
+> <sup>1</sup> Department of Chemistry, University of Florida, Gainesville, Florida, United States.
+> <sup>2</sup> Quantum Theory Project, University of Florida, Gainesville, Florida, United States.
+> <sup>3</sup> Department of Biological Sciences, CENUR LN, Universidad de la República, Salto, Uruguay.
+> <sup>4</sup> Centro de Investigaciones Nucleares, Facultad de Ciencias, Universidad de la República, Montevideo, Uruguay.
+> <sup>5</sup> Departamento de Bioquímica and Centro de Investigaciones Biomédicas, Facultad de Medicina, Universidad de la República, Montevideo, Uruguay.
+> <sup>6</sup> Bioinformatics Unit, Institute Pasteur of Montevideo, Montevideo, Uruguay.
+>
+> <sup>‡</sup> These authors contributed equally to this work.
+> <sup>\*</sup> Corresponding authors: Alberto Perez ([perez@chem.ufl.edu](mailto:perez@chem.ufl.edu)), Pablo D. Dans ([pdans@pasteur.edu.uy](mailto:pdans@pasteur.edu.uy)).
 
 This dataset provides all primary data needed to reproduce the analyses
 in the paper, organized following FAIR principles
@@ -17,6 +32,7 @@ repo/
 ├── LICENSE                                  ← CC-BY-4.0
 ├── CITATION.cff                             ← citation file (GitHub-standard)
 ├── metadata.json                            ← schema.org Dataset metadata
+├── figure_toc.jpg                           ← graphical abstract
 │
 ├── cd_spectroscopy/
 │   ├── README.md
@@ -67,26 +83,35 @@ repo/
    each source.
 
 ### Pairing rules derivation
-1. Use the 118 / `pdb_mining_set` structures.
+1. Use the structures in `structures/pdb_mining_set/`.
 2. Annotate χ glycosidic torsion (anti/syn) per G in each tetrad
    (see `analysis/g4_classification.csv` for the gemmi-based output).
 3. Group by topology family (Webba da Silva ONZM classes).
 4. Tabulate the recurrent (i,j,k,l) anti/syn patterns; the resulting
    rules are reported in the manuscript (Equations 1–8) and Figure S3.
 
+## Related resources
+
+- **Source code (GeeMELD pipeline)**: https://github.com/PDNALab/geemeld
+- **Raw H,T-REMD trajectories**: deposited in Zenodo (DOI to be assigned upon release)
+
 ## Citation
 
-If you use this dataset, please cite both the manuscript (NAR, 2026) and
-this repository (see `CITATION.cff`).
+If you use this dataset, please cite both the manuscript and this repository.
+See [`CITATION.cff`](CITATION.cff) for the structured citation entry that
+GitHub renders as "Cite this repository" on the sidebar.
 
 ## License
 
 Data are released under the [Creative Commons Attribution 4.0 International
 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See
-`LICENSE`.
+[`LICENSE`](LICENSE).
 
 ## Contact
 
 Corresponding authors:
-- **Alberto Perez** — Quantum Theory Project, University of Florida
-- **Pablo D. Dans** — Institute Pasteur of Montevideo / Universidad de la República (pdans@the-cellco.com)
+- **Alberto Perez** — Quantum Theory Project, University of Florida — [perez@chem.ufl.edu](mailto:perez@chem.ufl.edu)
+- **Prof. Pablo D. Dans** — CENUR LN, Universidad de la República (Salto, Uruguay) /
+  Bioinformatics Unit, Institute Pasteur of Montevideo —
+  [pdans@pasteur.edu.uy](mailto:pdans@pasteur.edu.uy) ·
+  [Danslab](https://www.danslab.xyz)

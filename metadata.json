@@ -1,10 +1,10 @@
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
-  "name": "GeeMELD: Integrated dataset of G-quadruplex structures and CD spectra",
-  "description": "Reproducibility dataset for the GeeMELD framework: includes (1) raw circular dichroism spectra (processed Δε values) for 14 oligonucleotides spanning parallel, antiparallel, and hybrid G-quadruplex topologies plus controls; (2) PDB / CIF structures for the 20 test-set systems compared in Table 2 of the manuscript (experimental references, MELD ensembles, AlphaFold 3 and Boltz-2 predictions); (3) the mining-set of single-stranded DNA G-quadruplex structures from the Protein Data Bank used to derive the topology-dependent pairing rules; (4) analysis results (RMSD, elTetrado topological classification).",
-  "identifier": "",
-  "url": "",
+  "name": "GeeMELD: Integrated dataset of G-quadruplex structures and CD spectra for benchmarking structure prediction",
+  "description": "Reproducibility dataset for the GeeMELD framework. Companion data to the manuscript 'GeeMELD: Integrative modeling of DNA G-quadruplex folding using circular dichroism and topology-derived pairing rules' (Gaza, Pintos, Zeida, Calzada, da Rosa, Perez, Dans; 2026). Includes (1) processed circular-dichroism Δε spectra for oligonucleotides spanning parallel, antiparallel, and hybrid G-quadruplex topologies plus controls; (2) PDB / CIF structures for the 20 test-set systems compared in Table 2 (experimental references, MELD ensembles, AlphaFold 3 and Boltz-2 predictions); (3) the mining-set of single-stranded DNA G-quadruplex structures from the Protein Data Bank used to derive the topology-dependent pairing rules; (4) analysis results (RMSD_core, elTetrado topological classification, χ-angle assignments).",
+  "identifier": "https://github.com/MMBAI-Lab/GeeMELD-paper-1",
+  "url": "https://github.com/MMBAI-Lab/GeeMELD-paper-1",
   "version": "1.0.0",
   "datePublished": "2026-06-08",
   "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -13,19 +13,19 @@
       "@type": "Person",
       "givenName": "Jokent",
       "familyName": "Gaza",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Department of Chemistry, University of Florida"
-      }
+      "affiliation": [
+        {"@type": "Organization", "name": "Department of Chemistry, University of Florida"},
+        {"@type": "Organization", "name": "Quantum Theory Project, University of Florida"}
+      ]
     },
     {
       "@type": "Person",
       "givenName": "Santiago",
       "familyName": "Pintos",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "CENUR LN, Universidad de la República (Salto, Uruguay)"
-      }
+      "affiliation": [
+        {"@type": "Organization", "name": "Department of Biological Sciences, CENUR LN, Universidad de la República (Salto, Uruguay)"},
+        {"@type": "Organization", "name": "Centro de Investigaciones Nucleares, Facultad de Ciencias, Universidad de la República (Montevideo, Uruguay)"}
+      ]
     },
     {
       "@type": "Person",
@@ -33,7 +33,7 @@
       "familyName": "Zeida",
       "affiliation": {
         "@type": "Organization",
-        "name": "Departamento de Bioquímica, Universidad de la República"
+        "name": "Departamento de Bioquímica and Centro de Investigaciones Biomédicas, Facultad de Medicina, Universidad de la República (Montevideo, Uruguay)"
       }
     },
     {
@@ -42,7 +42,7 @@
       "familyName": "Calzada",
       "affiliation": {
         "@type": "Organization",
-        "name": "Nuclear Research Center, Universidad de la República"
+        "name": "Centro de Investigaciones Nucleares, Facultad de Ciencias, Universidad de la República (Montevideo, Uruguay)"
       }
     },
     {
@@ -51,42 +51,47 @@
       "familyName": "da Rosa",
       "affiliation": {
         "@type": "Organization",
-        "name": "Institute Pasteur of Montevideo"
+        "name": "Department of Biological Sciences, CENUR LN, Universidad de la República (Salto, Uruguay)"
       }
     },
     {
       "@type": "Person",
       "givenName": "Alberto",
       "familyName": "Perez",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Quantum Theory Project, University of Florida"
-      }
+      "email": "perez@chem.ufl.edu",
+      "affiliation": [
+        {"@type": "Organization", "name": "Department of Chemistry, University of Florida"},
+        {"@type": "Organization", "name": "Quantum Theory Project, University of Florida"}
+      ]
     },
     {
       "@type": "Person",
+      "honorificPrefix": "Prof.",
       "givenName": "Pablo D.",
       "familyName": "Dans",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Institute Pasteur of Montevideo / Universidad de la República"
-      }
+      "email": "pdans@pasteur.edu.uy",
+      "url": "https://www.danslab.xyz",
+      "affiliation": [
+        {"@type": "Organization", "name": "Department of Biological Sciences, CENUR LN, Universidad de la República (Salto, Uruguay)"},
+        {"@type": "Organization", "name": "Bioinformatics Unit, Institute Pasteur of Montevideo, Uruguay"}
+      ]
     }
   ],
   "publisher": {
     "@type": "Organization",
-    "name": "Institute Pasteur of Montevideo"
+    "name": "MMBAI Lab"
   },
   "keywords": [
     "G-quadruplex",
     "DNA",
     "circular dichroism",
     "molecular dynamics",
+    "MELD",
     "AlphaFold 3",
     "Boltz-2",
-    "MELD",
     "structure prediction",
-    "reproducibility"
+    "reproducibility",
+    "FAIR data"
   ],
   "spatialCoverage": "in vitro / in silico",
   "measurementTechnique": [
@@ -125,5 +130,11 @@
       "contentLocation": "analysis/"
     }
   ],
+  "citation": {
+    "@type": "ScholarlyArticle",
+    "name": "GeeMELD: Integrative modeling of DNA G-quadruplex folding using circular dichroism and topology-derived pairing rules",
+    "isPartOf": {"@type": "Periodical", "name": "Nucleic Acids Research"},
+    "datePublished": "2026"
+  },
   "isAccessibleForFree": true
 }
