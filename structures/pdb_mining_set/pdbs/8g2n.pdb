@@ -1,0 +1,2233 @@
+HEADER    DNA                                     06-FEB-23   8G2N              
+TITLE     CRYSTAL STRUCTURE OF TETRAHYMENA THERMOPHILA G-RICH DNA WITH NOVEL    
+TITLE    2 LIGAND PYDH2                                                         
+COMPND    MOL_ID: 1;                                                            
+COMPND   2 MOLECULE: G-RICH DNA;                                                
+COMPND   3 CHAIN: A;                                                            
+COMPND   4 ENGINEERED: YES                                                      
+SOURCE    MOL_ID: 1;                                                            
+SOURCE   2 SYNTHETIC: YES;                                                      
+SOURCE   3 ORGANISM_SCIENTIFIC: TETRAHYMENA THERMOPHILA;                        
+SOURCE   4 ORGANISM_TAXID: 5911                                                 
+KEYWDS    G-QUADRUPLEX DNA, LIGAND INTERCALATION, FOUR TETRADS, DNA             
+EXPDTA    X-RAY DIFFRACTION                                                     
+AUTHOR    K.N.MARTIN,L.A.YATSUNYK                                               
+REVDAT   1   14-FEB-24 8G2N    0                                                
+JRNL        AUTH   K.N.MARTIN,L.A.YATSUNYK                                      
+JRNL        TITL   CRYSTAL STRUCTURE OF TETRAHYMENA THERMOPHILA G-RICH DNA WITH 
+JRNL        TITL 2 NOVEL LIGAND PYDH2                                           
+JRNL        REF    TO BE PUBLISHED                                              
+JRNL        REFN                                                                
+REMARK   2                                                                      
+REMARK   2 RESOLUTION.    1.33 ANGSTROMS.                                       
+REMARK   3                                                                      
+REMARK   3 REFINEMENT.                                                          
+REMARK   3   PROGRAM     : PHENIX 1.19.2_4158                                   
+REMARK   3   AUTHORS     : PAUL ADAMS,PAVEL AFONINE,VINCENT CHEN,IAN            
+REMARK   3               : DAVIS,KRESHNA GOPAL,RALF GROSSE-KUNSTLEVE,           
+REMARK   3               : LI-WEI HUNG,ROBERT IMMORMINO,TOM IOERGER,            
+REMARK   3               : AIRLIE MCCOY,ERIK MCKEE,NIGEL MORIARTY,              
+REMARK   3               : REETAL PAI,RANDY READ,JANE RICHARDSON,               
+REMARK   3               : DAVID RICHARDSON,TOD ROMO,JIM SACCHETTINI,           
+REMARK   3               : NICHOLAS SAUTER,JACOB SMITH,LAURENT                  
+REMARK   3               : STORONI,TOM TERWILLIGER,PETER ZWART                  
+REMARK   3                                                                      
+REMARK   3    REFINEMENT TARGET : GEOSTD + MONOMER LIBRARY + CDL V1.2           
+REMARK   3                                                                      
+REMARK   3  DATA USED IN REFINEMENT.                                            
+REMARK   3   RESOLUTION RANGE HIGH (ANGSTROMS) : 1.33                           
+REMARK   3   RESOLUTION RANGE LOW  (ANGSTROMS) : 29.78                          
+REMARK   3   MIN(FOBS/SIGMA_FOBS)              : 1.360                          
+REMARK   3   COMPLETENESS FOR RANGE        (%) : 96.8                           
+REMARK   3   NUMBER OF REFLECTIONS             : 18017                          
+REMARK   3                                                                      
+REMARK   3  FIT TO DATA USED IN REFINEMENT.                                     
+REMARK   3   R VALUE     (WORKING + TEST SET) : 0.173                           
+REMARK   3   R VALUE            (WORKING SET) : 0.172                           
+REMARK   3   FREE R VALUE                     : 0.194                           
+REMARK   3   FREE R VALUE TEST SET SIZE   (%) : 4.780                           
+REMARK   3   FREE R VALUE TEST SET COUNT      : 862                             
+REMARK   3                                                                      
+REMARK   3  FIT TO DATA USED IN REFINEMENT (IN BINS).                           
+REMARK   3   BIN  RESOLUTION RANGE  COMPL.    NWORK NFREE   RWORK  RFREE        
+REMARK   3     1 29.7800 -  2.4200    0.98     2999   166  0.1582 0.1795        
+REMARK   3     2  2.4200 -  1.9200    0.99     2930   139  0.2110 0.2200        
+REMARK   3     3  1.9200 -  1.6800    0.99     2918   140  0.1559 0.1889        
+REMARK   3     4  1.6800 -  1.5200    0.99     2878   148  0.1640 0.2190        
+REMARK   3     5  1.5200 -  1.4100    0.95     2766   141  0.2436 0.2875        
+REMARK   3     6  1.4100 -  1.3300    0.92     2664   128  0.2654 0.2604        
+REMARK   3                                                                      
+REMARK   3  BULK SOLVENT MODELLING.                                             
+REMARK   3   METHOD USED        : FLAT BULK SOLVENT MODEL                       
+REMARK   3   SOLVENT RADIUS     : 1.11                                          
+REMARK   3   SHRINKAGE RADIUS   : 0.90                                          
+REMARK   3   K_SOL              : NULL                                          
+REMARK   3   B_SOL              : NULL                                          
+REMARK   3                                                                      
+REMARK   3  ERROR ESTIMATES.                                                    
+REMARK   3   COORDINATE ERROR (MAXIMUM-LIKELIHOOD BASED)     : 0.146            
+REMARK   3   PHASE ERROR (DEGREES, MAXIMUM-LIKELIHOOD BASED) : 27.152           
+REMARK   3                                                                      
+REMARK   3  B VALUES.                                                           
+REMARK   3   FROM WILSON PLOT           (A**2) : 24.32                          
+REMARK   3   MEAN B VALUE      (OVERALL, A**2) : 31.46                          
+REMARK   3   OVERALL ANISOTROPIC B VALUE.                                       
+REMARK   3    B11 (A**2) : NULL                                                 
+REMARK   3    B22 (A**2) : NULL                                                 
+REMARK   3    B33 (A**2) : NULL                                                 
+REMARK   3    B12 (A**2) : NULL                                                 
+REMARK   3    B13 (A**2) : NULL                                                 
+REMARK   3    B23 (A**2) : NULL                                                 
+REMARK   3                                                                      
+REMARK   3  TWINNING INFORMATION.                                               
+REMARK   3   FRACTION: NULL                                                     
+REMARK   3   OPERATOR: NULL                                                     
+REMARK   3                                                                      
+REMARK   3  DEVIATIONS FROM IDEAL VALUES.                                       
+REMARK   3                 RMSD          COUNT                                  
+REMARK   3   BOND      :  0.019            703                                  
+REMARK   3   ANGLE     :  1.835           1079                                  
+REMARK   3   CHIRALITY :  0.093            107                                  
+REMARK   3   PLANARITY :  0.021             34                                  
+REMARK   3   DIHEDRAL  : 31.575            284                                  
+REMARK   3                                                                      
+REMARK   3  TLS DETAILS                                                         
+REMARK   3   NUMBER OF TLS GROUPS  : NULL                                       
+REMARK   3                                                                      
+REMARK   3  NCS DETAILS                                                         
+REMARK   3   NUMBER OF NCS GROUPS : NULL                                        
+REMARK   3                                                                      
+REMARK   3  OTHER REFINEMENT REMARKS: NULL                                      
+REMARK   4                                                                      
+REMARK   4 8G2N COMPLIES WITH FORMAT V. 3.30, 13-JUL-11                         
+REMARK 100                                                                      
+REMARK 100 THIS ENTRY HAS BEEN PROCESSED BY RCSB ON 17-FEB-23.                  
+REMARK 100 THE DEPOSITION ID IS D_1000272006.                                   
+REMARK 200                                                                      
+REMARK 200 EXPERIMENTAL DETAILS                                                 
+REMARK 200  EXPERIMENT TYPE                : X-RAY DIFFRACTION                  
+REMARK 200  DATE OF DATA COLLECTION        : 10-DEC-22                          
+REMARK 200  TEMPERATURE           (KELVIN) : 80                                 
+REMARK 200  PH                             : 6.5                                
+REMARK 200  NUMBER OF CRYSTALS USED        : 1                                  
+REMARK 200                                                                      
+REMARK 200  SYNCHROTRON              (Y/N) : Y                                  
+REMARK 200  RADIATION SOURCE               : APS                                
+REMARK 200  BEAMLINE                       : 24-ID-E                            
+REMARK 200  X-RAY GENERATOR MODEL          : NULL                               
+REMARK 200  MONOCHROMATIC OR LAUE    (M/L) : M                                  
+REMARK 200  WAVELENGTH OR RANGE        (A) : 0.8856                             
+REMARK 200  MONOCHROMATOR                  : NULL                               
+REMARK 200  OPTICS                         : NULL                               
+REMARK 200                                                                      
+REMARK 200  DETECTOR TYPE                  : PIXEL                              
+REMARK 200  DETECTOR MANUFACTURER          : DECTRIS EIGER X 16M                
+REMARK 200  INTENSITY-INTEGRATION SOFTWARE : XDS                                
+REMARK 200  DATA SCALING SOFTWARE          : XDS                                
+REMARK 200                                                                      
+REMARK 200  NUMBER OF UNIQUE REFLECTIONS   : 18082                              
+REMARK 200  RESOLUTION RANGE HIGH      (A) : 1.330                              
+REMARK 200  RESOLUTION RANGE LOW       (A) : 29.780                             
+REMARK 200  REJECTION CRITERIA  (SIGMA(I)) : NULL                               
+REMARK 200                                                                      
+REMARK 200 OVERALL.                                                             
+REMARK 200  COMPLETENESS FOR RANGE     (%) : 97.4                               
+REMARK 200  DATA REDUNDANCY                : 5.100                              
+REMARK 200  R MERGE                    (I) : 0.02600                            
+REMARK 200  R SYM                      (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR THE DATA SET  : 24.7000                            
+REMARK 200                                                                      
+REMARK 200 IN THE HIGHEST RESOLUTION SHELL.                                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE HIGH (A) : 1.33                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE LOW  (A) : 1.35                     
+REMARK 200  COMPLETENESS FOR SHELL     (%) : 92.1                               
+REMARK 200  DATA REDUNDANCY IN SHELL       : 5.10                               
+REMARK 200  R MERGE FOR SHELL          (I) : NULL                               
+REMARK 200  R SYM FOR SHELL            (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR SHELL         : NULL                               
+REMARK 200                                                                      
+REMARK 200 DIFFRACTION PROTOCOL: SINGLE WAVELENGTH                              
+REMARK 200 METHOD USED TO DETERMINE THE STRUCTURE: MOLECULAR REPLACEMENT        
+REMARK 200 SOFTWARE USED: PHENIX 1.19.2_4158                                    
+REMARK 200 STARTING MODEL: NULL                                                 
+REMARK 200                                                                      
+REMARK 200 REMARK: FLAT GOLDEN RHOMBUS                                          
+REMARK 280                                                                      
+REMARK 280 CRYSTAL                                                              
+REMARK 280 SOLVENT CONTENT, VS   (%): 51.60                                     
+REMARK 280 MATTHEWS COEFFICIENT, VM (ANGSTROMS**3/DA): 2.54                     
+REMARK 280                                                                      
+REMARK 280 CRYSTALLIZATION CONDITIONS: 0.02 M MGCL2, 0.165 M KCL, 0.04 M        
+REMARK 280  SODIUM CACODYLATE PH 6.5, 0.012 M SPERMINE TETRAHYDROCHLORIDE,      
+REMARK 280  39% (+/-)-2-METHYL-2,4-PENTANEDIOL (MPD), VAPOR DIFFUSION,          
+REMARK 280  HANGING DROP, TEMPERATURE 295K                                      
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY                                            
+REMARK 290 SYMMETRY OPERATORS FOR SPACE GROUP: C 2 2 21                         
+REMARK 290                                                                      
+REMARK 290      SYMOP   SYMMETRY                                                
+REMARK 290     NNNMMM   OPERATOR                                                
+REMARK 290       1555   X,Y,Z                                                   
+REMARK 290       2555   -X,-Y,Z+1/2                                             
+REMARK 290       3555   -X,Y,-Z+1/2                                             
+REMARK 290       4555   X,-Y,-Z                                                 
+REMARK 290       5555   X+1/2,Y+1/2,Z                                           
+REMARK 290       6555   -X+1/2,-Y+1/2,Z+1/2                                     
+REMARK 290       7555   -X+1/2,Y+1/2,-Z+1/2                                     
+REMARK 290       8555   X+1/2,-Y+1/2,-Z                                         
+REMARK 290                                                                      
+REMARK 290     WHERE NNN -> OPERATOR NUMBER                                     
+REMARK 290           MMM -> TRANSLATION VECTOR                                  
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY TRANSFORMATIONS                            
+REMARK 290 THE FOLLOWING TRANSFORMATIONS OPERATE ON THE ATOM/HETATM             
+REMARK 290 RECORDS IN THIS ENTRY TO PRODUCE CRYSTALLOGRAPHICALLY                
+REMARK 290 RELATED MOLECULES.                                                   
+REMARK 290   SMTRY1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 290   SMTRY1   2 -1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   2  0.000000 -1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   2  0.000000  0.000000  1.000000       43.55300            
+REMARK 290   SMTRY1   3 -1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   3  0.000000  1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   3  0.000000  0.000000 -1.000000       43.55300            
+REMARK 290   SMTRY1   4  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   4  0.000000 -1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   4  0.000000  0.000000 -1.000000        0.00000            
+REMARK 290   SMTRY1   5  1.000000  0.000000  0.000000       19.16600            
+REMARK 290   SMTRY2   5  0.000000  1.000000  0.000000       23.65700            
+REMARK 290   SMTRY3   5  0.000000  0.000000  1.000000        0.00000            
+REMARK 290   SMTRY1   6 -1.000000  0.000000  0.000000       19.16600            
+REMARK 290   SMTRY2   6  0.000000 -1.000000  0.000000       23.65700            
+REMARK 290   SMTRY3   6  0.000000  0.000000  1.000000       43.55300            
+REMARK 290   SMTRY1   7 -1.000000  0.000000  0.000000       19.16600            
+REMARK 290   SMTRY2   7  0.000000  1.000000  0.000000       23.65700            
+REMARK 290   SMTRY3   7  0.000000  0.000000 -1.000000       43.55300            
+REMARK 290   SMTRY1   8  1.000000  0.000000  0.000000       19.16600            
+REMARK 290   SMTRY2   8  0.000000 -1.000000  0.000000       23.65700            
+REMARK 290   SMTRY3   8  0.000000  0.000000 -1.000000        0.00000            
+REMARK 290                                                                      
+REMARK 290 REMARK: NULL                                                         
+REMARK 300                                                                      
+REMARK 300 BIOMOLECULE: 1                                                       
+REMARK 300 SEE REMARK 350 FOR THE AUTHOR PROVIDED AND/OR PROGRAM                
+REMARK 300 GENERATED ASSEMBLY INFORMATION FOR THE STRUCTURE IN                  
+REMARK 300 THIS ENTRY. THE REMARK MAY ALSO PROVIDE INFORMATION ON               
+REMARK 300 BURIED SURFACE AREA.                                                 
+REMARK 350                                                                      
+REMARK 350 COORDINATES FOR A COMPLETE MULTIMER REPRESENTING THE KNOWN           
+REMARK 350 BIOLOGICALLY SIGNIFICANT OLIGOMERIZATION STATE OF THE                
+REMARK 350 MOLECULE CAN BE GENERATED BY APPLYING BIOMT TRANSFORMATIONS          
+REMARK 350 GIVEN BELOW.  BOTH NON-CRYSTALLOGRAPHIC AND                          
+REMARK 350 CRYSTALLOGRAPHIC OPERATIONS ARE GIVEN.                               
+REMARK 350                                                                      
+REMARK 350 BIOMOLECULE: 1                                                       
+REMARK 350 AUTHOR DETERMINED BIOLOGICAL UNIT: MONOMERIC                         
+REMARK 350 APPLY THE FOLLOWING TO CHAINS: A                                     
+REMARK 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 375                                                                      
+REMARK 375 SPECIAL POSITION                                                     
+REMARK 375 THE FOLLOWING ATOMS ARE FOUND TO BE WITHIN 0.15 ANGSTROMS            
+REMARK 375 OF A SYMMETRY RELATED ATOM AND ARE ASSUMED TO BE ON SPECIAL          
+REMARK 375 POSITIONS.                                                           
+REMARK 375                                                                      
+REMARK 375 ATOM RES CSSEQI                                                      
+REMARK 375      HOH A 260  LIES ON A SPECIAL POSITION.                          
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: CLOSE CONTACTS                                             
+REMARK 500                                                                      
+REMARK 500 THE FOLLOWING ATOMS THAT ARE RELATED BY CRYSTALLOGRAPHIC             
+REMARK 500 SYMMETRY ARE IN CLOSE CONTACT.  AN ATOM LOCATED WITHIN 0.15          
+REMARK 500 ANGSTROMS OF A SYMMETRY RELATED ATOM IS ASSUMED TO BE ON A           
+REMARK 500 SPECIAL POSITION AND IS, THEREFORE, LISTED IN REMARK 375             
+REMARK 500 INSTEAD OF REMARK 500.  ATOMS WITH NON-BLANK ALTERNATE               
+REMARK 500 LOCATION INDICATORS ARE NOT INCLUDED IN THE CALCULATIONS.            
+REMARK 500                                                                      
+REMARK 500 DISTANCE CUTOFF:                                                     
+REMARK 500 2.2 ANGSTROMS FOR CONTACTS NOT INVOLVING HYDROGEN ATOMS              
+REMARK 500 1.6 ANGSTROMS FOR CONTACTS INVOLVING HYDROGEN ATOMS                  
+REMARK 500                                                                      
+REMARK 500  ATM1  RES C  SSEQI   ATM2  RES C  SSEQI  SSYMOP   DISTANCE          
+REMARK 500   O    HOH A   261     O    HOH A   262     3555     1.83            
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: COVALENT BOND LENGTHS                                      
+REMARK 500                                                                      
+REMARK 500 THE STEREOCHEMICAL PARAMETERS OF THE FOLLOWING RESIDUES              
+REMARK 500 HAVE VALUES WHICH DEVIATE FROM EXPECTED VALUES BY MORE               
+REMARK 500 THAN 6*RMSD (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+REMARK 500 IDENTIFIER; SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                 
+REMARK 500                                                                      
+REMARK 500 STANDARD TABLE:                                                      
+REMARK 500 FORMAT: (10X,I3,1X,2(A3,1X,A1,I4,A1,1X,A4,3X),1X,F6.3)               
+REMARK 500                                                                      
+REMARK 500 EXPECTED VALUES PROTEIN: ENGH AND HUBER, 1999                        
+REMARK 500 EXPECTED VALUES NUCLEIC ACID: CLOWNEY ET AL 1996                     
+REMARK 500                                                                      
+REMARK 500  M RES CSSEQI ATM1   RES CSSEQI ATM2   DEVIATION                     
+REMARK 500     DG A   4   P      DG A   4   O5'    -0.068                       
+REMARK 500     DG A   5   O3'    DG A   5   C3'    -0.037                       
+REMARK 500     DG A  10   N7     DG A  10   C8     -0.042                       
+REMARK 500     DT A  14   O3'    DT A  14   C3'    -0.043                       
+REMARK 500     DT A  21   C2     DT A  21   O2     -0.050                       
+REMARK 500     DG A  23   O4'    DG A  23   C4'     0.069                       
+REMARK 500     DG A  23   O3'    DG A  23   C3'    -0.071                       
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: COVALENT BOND ANGLES                                       
+REMARK 500                                                                      
+REMARK 500 THE STEREOCHEMICAL PARAMETERS OF THE FOLLOWING RESIDUES              
+REMARK 500 HAVE VALUES WHICH DEVIATE FROM EXPECTED VALUES BY MORE               
+REMARK 500 THAN 6*RMSD (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+REMARK 500 IDENTIFIER; SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                 
+REMARK 500                                                                      
+REMARK 500 STANDARD TABLE:                                                      
+REMARK 500 FORMAT: (10X,I3,1X,A3,1X,A1,I4,A1,3(1X,A4,2X),12X,F5.1)              
+REMARK 500                                                                      
+REMARK 500 EXPECTED VALUES PROTEIN: ENGH AND HUBER, 1999                        
+REMARK 500 EXPECTED VALUES NUCLEIC ACID: CLOWNEY ET AL 1996                     
+REMARK 500                                                                      
+REMARK 500  M RES CSSEQI ATM1   ATM2   ATM3                                     
+REMARK 500     DG A  17   O4' -  C1' -  N9  ANGL. DEV. =   2.0 DEGREES          
+REMARK 500     DG A  23   O4' -  C1' -  N9  ANGL. DEV. =   2.0 DEGREES          
+REMARK 500     DG A  23   O4' -  C1' -  N9  ANGL. DEV. =   5.2 DEGREES          
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+REMARK 620                                                                      
+REMARK 620 METAL COORDINATION                                                   
+REMARK 620 (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN IDENTIFIER;               
+REMARK 620 SSEQ=SEQUENCE NUMBER; I=INSERTION CODE):                             
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                               K A 101   K                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1  DT A   2   O4                                                     
+REMARK 620 2  DG A   4   O6    4.4                                              
+REMARK 620 3  DG A  13   O6    4.3   8.0                                        
+REMARK 620 4  DT A  14   O2    9.4  13.6   8.3                                  
+REMARK 620 5  DT A  15   O2   11.7  13.6  14.2   9.9                            
+REMARK 620 6  DG A  16   O6    3.1   7.4   4.3   6.3   9.9                      
+REMARK 620 7  DG A  25   O6    5.9   4.7  10.1  12.6   9.5   7.2                
+REMARK 620 N                    1     2     3     4     5     6                 
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                               K A 102   K                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1  DG A   4   O6                                                     
+REMARK 620 2  DG A   5   O6   72.0                                              
+REMARK 620 3  DG A  12   O6  119.8  74.6                                        
+REMARK 620 4  DG A  13   O6   66.4 103.4  74.9                                  
+REMARK 620 5  DG A  16   O6  103.5 168.8  99.9  65.6                            
+REMARK 620 6  DG A  17   O6  167.4 114.4  72.8 120.2  72.2                      
+REMARK 620 7  DG A  24   O6   95.2  72.0 119.6 161.3 119.0  77.3                
+REMARK 620 8  DG A  24   O6  102.5  70.9 111.7 168.8 120.3  71.0   8.4          
+REMARK 620 9  DG A  25   O6   67.4 117.8 167.6 101.0  68.0 100.1  67.2  74.3    
+REMARK 620 N                    1     2     3     4     5     6     7     8     
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                               K A 103   K                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1  DG A   6   O6                                                     
+REMARK 620 2  DG A   7   O6   69.0                                              
+REMARK 620 3  DG A  10   O6  122.0  71.1                                        
+REMARK 620 4  DG A  11   O6   73.3  98.4  72.8                                  
+REMARK 620 5  DG A  18   O6  114.3 168.3  98.5  72.8                            
+REMARK 620 6  DG A  19   O6  165.2 111.9  70.6 120.2  67.9                      
+REMARK 620 7  DG A  22   O6   96.2  68.9 106.7 166.1 120.5  71.3                
+REMARK 620 8  DG A  23   O6   78.2 125.0 159.3 113.1  66.4  90.1  72.4          
+REMARK 620 9  DG A  23   O6   68.6 114.5 169.3 114.0  76.7  98.7  68.8  11.3    
+REMARK 620 N                    1     2     3     4     5     6     7     8     
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              MG A 105  MG                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1 HOH A 207   O                                                      
+REMARK 620 2 HOH A 208   O    77.7                                              
+REMARK 620 3 HOH A 219   O    90.5 102.5                                        
+REMARK 620 4 HOH A 246   O   129.0 151.3  89.3                                  
+REMARK 620 5 HOH A 248   O    91.7  83.2 174.2  85.2                            
+REMARK 620 6 HOH A 258   O   155.7  78.0  93.1  75.2  87.0                      
+REMARK 620 N                    1     2     3     4     5                       
+DBREF  8G2N A    1    25  PDB    8G2N     8G2N             1     25             
+SEQRES   1 A   25   DG  DT  DT  DG  DG  DG  DG  DT  DT  DG  DG  DG  DG          
+SEQRES   2 A   25   DT  DT  DG  DG  DG  DG  DT  DT  DG  DG  DG  DG              
+HET    YSQ  A 104      63                                                       
+HET     MG  A 105       1                                                       
+HET      K  A 102       1                                                       
+HET      K  A 101       1                                                       
+HET      K  A 103       1                                                       
+HET    SPM  A 106      38                                                       
+HETNAM     YSQ 4,4'-{PYRIDINE-2,6-DIYLBIS[CARBONYL-(1E)-HYDRAZIN-2-YL-          
+HETNAM   2 YSQ  1-YLIDENE-(E)-METHANYLYLIDENE]}BIS(1-METHYLQUINOLIN-1-          
+HETNAM   3 YSQ  IUM)                                                            
+HETNAM      MG MAGNESIUM ION                                                    
+HETNAM       K POTASSIUM ION                                                    
+HETNAM     SPM SPERMINE                                                         
+FORMUL   2  YSQ    C29 H25 N7 O2 2+                                             
+FORMUL   3   MG    MG 2+                                                        
+FORMUL   4    K    3(K 1+)                                                      
+FORMUL   7  SPM    C10 H26 N4                                                   
+FORMUL   8  HOH   *63(H2 O)                                                     
+LINK         O4   DT A   2                 K     K A 101     1555   4555  2.89  
+LINK         O6   DG A   4                 K     K A 101     1555   1555  2.96  
+LINK         O6   DG A   4                 K     K A 102     1555   1555  2.78  
+LINK         O6   DG A   5                 K     K A 102     1555   1555  2.71  
+LINK         O6   DG A   6                 K     K A 103     1555   1555  2.74  
+LINK         O6   DG A   7                 K     K A 103     1555   1555  2.86  
+LINK         O6   DG A  10                 K     K A 103     1555   1555  2.74  
+LINK         O6   DG A  11                 K     K A 103     1555   1555  2.76  
+LINK         O6   DG A  12                 K     K A 102     1555   1555  2.75  
+LINK         O6   DG A  13                 K     K A 101     1555   1555  2.81  
+LINK         O6   DG A  13                 K     K A 102     1555   1555  2.93  
+LINK         O2   DT A  14                 K     K A 101     1555   1555  2.76  
+LINK         O2   DT A  15                 K     K A 101     1555   1555  2.76  
+LINK         O6   DG A  16                 K     K A 101     1555   1555  2.81  
+LINK         O6   DG A  16                 K     K A 102     1555   1555  2.75  
+LINK         O6   DG A  17                 K     K A 102     1555   1555  2.74  
+LINK         O6   DG A  18                 K     K A 103     1555   1555  2.75  
+LINK         O6   DG A  19                 K     K A 103     1555   1555  2.80  
+LINK         O6   DG A  22                 K     K A 103     1555   1555  2.75  
+LINK         O6 A DG A  23                 K     K A 103     1555   1555  2.58  
+LINK         O6 B DG A  23                 K     K A 103     1555   1555  3.00  
+LINK         O6 A DG A  24                 K     K A 102     1555   1555  2.71  
+LINK         O6 B DG A  24                 K     K A 102     1555   1555  2.73  
+LINK         O6   DG A  25                 K     K A 101     1555   1555  2.89  
+LINK         O6   DG A  25                 K     K A 102     1555   1555  2.85  
+LINK        MG    MG A 105                 O   HOH A 207     1555   8445  2.06  
+LINK        MG    MG A 105                 O   HOH A 208     1555   1555  2.21  
+LINK        MG    MG A 105                 O   HOH A 219     1555   1555  1.99  
+LINK        MG    MG A 105                 O   HOH A 246     1555   1555  2.36  
+LINK        MG    MG A 105                 O   HOH A 248     1555   8445  2.00  
+LINK        MG    MG A 105                 O   HOH A 258     1555   8445  2.28  
+CRYST1   38.332   47.314   87.106  90.00  90.00  90.00 C 2 2 21      8          
+ORIGX1      1.000000  0.000000  0.000000        0.00000                         
+ORIGX2      0.000000  1.000000  0.000000        0.00000                         
+ORIGX3      0.000000  0.000000  1.000000        0.00000                         
+SCALE1      0.026088  0.000000  0.000000        0.00000                         
+SCALE2      0.000000  0.021135  0.000000        0.00000                         
+SCALE3      0.000000  0.000000  0.011480        0.00000                         
+ATOM      1  O5'  DG A   1      -3.911  -3.348 -11.865  1.00 45.14           O  
+ANISOU    1  O5'  DG A   1     6628   6409   4116   1444    532    323       O  
+ATOM      2  C5'  DG A   1      -4.350  -3.146 -10.552  1.00 40.97           C  
+ANISOU    2  C5'  DG A   1     5861   5958   3749   1419    581    242       C  
+ATOM      3  C4'  DG A   1      -4.573  -1.641 -10.272  1.00 36.69           C  
+ANISOU    3  C4'  DG A   1     4983   5565   3393    888    526    305       C  
+ATOM      4  O4'  DG A   1      -5.291  -1.033 -11.380  1.00 34.76           O  
+ANISOU    4  O4'  DG A   1     4694   5419   3093    538    760    401       O  
+ATOM      5  C3'  DG A   1      -5.427  -1.428  -9.071  1.00 34.09           C  
+ANISOU    5  C3'  DG A   1     4488   5278   3188    604    534    352       C  
+ATOM      6  O3'  DG A   1      -5.177  -0.175  -8.427  1.00 32.35           O  
+ANISOU    6  O3'  DG A   1     4001   5266   3023    440    323    135       O  
+ATOM      7  C2'  DG A   1      -6.829  -1.495  -9.676  1.00 33.28           C  
+ANISOU    7  C2'  DG A   1     4428   5252   2963    404    623    493       C  
+ATOM      8  C1'  DG A   1      -6.674  -0.947 -11.095  1.00 34.11           C  
+ANISOU    8  C1'  DG A   1     4515   5451   2995    411    631    536       C  
+ATOM      9  N9   DG A   1      -7.411  -1.719 -12.123  1.00 36.19           N  
+ANISOU    9  N9   DG A   1     4738   5920   3092    123    724    660       N  
+ATOM     10  C8   DG A   1      -7.385  -3.098 -12.286  1.00 37.50           C  
+ANISOU   10  C8   DG A   1     4940   6186   3120    116    648    617       C  
+ATOM     11  N7   DG A   1      -8.122  -3.520 -13.289  1.00 38.89           N  
+ANISOU   11  N7   DG A   1     5187   6379   3210     68    619    594       N  
+ATOM     12  C5   DG A   1      -8.655  -2.331 -13.833  1.00 39.00           C  
+ANISOU   12  C5   DG A   1     5177   6377   3265    194    610    665       C  
+ATOM     13  C6   DG A   1      -9.538  -2.142 -14.897  1.00 40.87           C  
+ANISOU   13  C6   DG A   1     5562   6563   3404    478    353    396       C  
+ATOM     14  O6   DG A   1      -9.994  -2.997 -15.659  1.00 43.26           O  
+ANISOU   14  O6   DG A   1     6063   6764   3609    536    237    217       O  
+ATOM     15  N1   DG A   1      -9.826  -0.784 -15.101  1.00 40.09           N  
+ANISOU   15  N1   DG A   1     5305   6497   3432    522    354    572       N  
+ATOM     16  C2   DG A   1      -9.338   0.230 -14.348  1.00 38.46           C  
+ANISOU   16  C2   DG A   1     4836   6313   3463    382    376    630       C  
+ATOM     17  N2   DG A   1      -9.726   1.457 -14.666  1.00 38.76           N  
+ANISOU   17  N2   DG A   1     4753   6373   3602    301    248    647       N  
+ATOM     18  N3   DG A   1      -8.565   0.054 -13.294  1.00 36.71           N  
+ANISOU   18  N3   DG A   1     4451   6187   3310    288    466    778       N  
+ATOM     19  C4   DG A   1      -8.253  -1.232 -13.100  1.00 37.28           C  
+ANISOU   19  C4   DG A   1     4745   6170   3250    144    680    646       C  
+ATOM     20  H5'  DG A   1      -3.685  -3.491  -9.936  1.00 49.18           H  
+ATOM     21 H5''  DG A   1      -5.184  -3.624 -10.417  1.00 49.18           H  
+ATOM     22  H4'  DG A   1      -3.726  -1.176 -10.186  1.00 44.04           H  
+ATOM     23  H3'  DG A   1      -5.275  -2.141  -8.431  1.00 40.92           H  
+ATOM     24  H2'  DG A   1      -7.151  -2.410  -9.696  1.00 39.94           H  
+ATOM     25 H2''  DG A   1      -7.450  -0.953  -9.165  1.00 39.94           H  
+ATOM     26  H1'  DG A   1      -6.969  -0.023 -11.125  1.00 40.94           H  
+ATOM     27  H8   DG A   1      -6.894  -3.667 -11.739  1.00 45.01           H  
+ATOM     28  H1   DG A   1     -10.350  -0.581 -15.752  1.00 48.12           H  
+ATOM     29  H21  DG A   1      -9.473   2.126 -14.188  1.00 46.53           H  
+ATOM     30  H22  DG A   1     -10.230   1.584 -15.351  1.00 46.53           H  
+ATOM     31 HO5'  DG A   1      -3.419  -4.004 -12.061  1.00 54.19           H  
+ATOM     32  P    DT A   2      -3.947   0.098  -7.440  1.00 32.56           P  
+ANISOU   32  P    DT A   2     4055   5291   3028    342    139    262       P  
+ATOM     33  OP1  DT A   2      -3.350   1.440  -7.795  1.00 33.91           O  
+ANISOU   33  OP1  DT A   2     4206   5443   3234    479     24      9       O  
+ATOM     34  OP2  DT A   2      -3.151  -1.140  -7.370  1.00 33.21           O1-
+ANISOU   34  OP2  DT A   2     4496   5157   2967   1054   -231    167       O1-
+ATOM     35  O5'  DT A   2      -4.703   0.199  -6.063  1.00 30.71           O  
+ANISOU   35  O5'  DT A   2     3450   5486   2732    -13    -77    349       O  
+ATOM     36  C5'  DT A   2      -3.927   0.450  -4.904  1.00 29.63           C  
+ANISOU   36  C5'  DT A   2     3138   5458   2661   -283    -98    332       C  
+ATOM     37  C4'  DT A   2      -4.816   0.830  -3.756  1.00 29.19           C  
+ANISOU   37  C4'  DT A   2     3239   5294   2558   -378     85    243       C  
+ATOM     38  O4'  DT A   2      -5.493   2.048  -4.025  1.00 29.47           O  
+ANISOU   38  O4'  DT A   2     3598   5090   2511   -738     82    161       O  
+ATOM     39  C3'  DT A   2      -5.885  -0.162  -3.437  1.00 29.50           C  
+ANISOU   39  C3'  DT A   2     3525   5193   2490   -202    -57    309       C  
+ATOM     40  O3'  DT A   2      -5.392  -1.132  -2.534  1.00 31.28           O  
+ANISOU   40  O3'  DT A   2     3782   5537   2565    571   -130    286       O  
+ATOM     41  C2'  DT A   2      -6.961   0.688  -2.803  1.00 27.98           C  
+ANISOU   41  C2'  DT A   2     3550   4764   2318   -475    -52    329       C  
+ATOM     42  C1'  DT A   2      -6.788   2.001  -3.492  1.00 27.18           C  
+ANISOU   42  C1'  DT A   2     3445   4447   2434   -722     76    161       C  
+ATOM     43  N1   DT A   2      -7.787   2.211  -4.621  1.00 25.02           N  
+ANISOU   43  N1   DT A   2     3582   3506   2419   -947    116     48       N  
+ATOM     44  C2   DT A   2      -9.024   2.665  -4.280  1.00 24.83           C  
+ANISOU   44  C2   DT A   2     3848   3106   2480  -1078    175    105       C  
+ATOM     45  O2   DT A   2      -9.375   2.777  -3.120  1.00 26.25           O  
+ANISOU   45  O2   DT A   2     4117   3385   2474   -879    195    207       O  
+ATOM     46  N3   DT A   2      -9.872   2.903  -5.317  1.00 24.54           N  
+ANISOU   46  N3   DT A   2     4159   2742   2422   -957    193     50       N  
+ATOM     47  C4   DT A   2      -9.564   2.808  -6.667  1.00 24.21           C  
+ANISOU   47  C4   DT A   2     3955   2754   2488   -864    170    153       C  
+ATOM     48  O4   DT A   2     -10.357   3.125  -7.561  1.00 24.95           O  
+ANISOU   48  O4   DT A   2     3971   2805   2706   -662    258    223       O  
+ATOM     49  C5   DT A   2      -8.258   2.297  -6.969  1.00 24.02           C  
+ANISOU   49  C5   DT A   2     3805   2928   2395   -776    110     97       C  
+ATOM     50  C7   DT A   2      -7.875   2.076  -8.411  1.00 24.20           C  
+ANISOU   50  C7   DT A   2     3746   3063   2386   -792    310     96       C  
+ATOM     51  C6   DT A   2      -7.402   2.047  -5.919  1.00 23.92           C  
+ANISOU   51  C6   DT A   2     3632   3085   2373   -915     56    137       C  
+ATOM     52  H5'  DT A   2      -3.305   1.172  -5.083  1.00 35.57           H  
+ATOM     53 H5''  DT A   2      -3.425  -0.348  -4.673  1.00 35.57           H  
+ATOM     54  H4'  DT A   2      -4.261   0.967  -2.973  1.00 35.04           H  
+ATOM     55  H3'  DT A   2      -6.214  -0.578  -4.250  1.00 35.41           H  
+ATOM     56  H2'  DT A   2      -7.843   0.318  -2.967  1.00 33.59           H  
+ATOM     57 H2''  DT A   2      -6.826   0.771  -1.847  1.00 33.59           H  
+ATOM     58  H1'  DT A   2      -6.864   2.712  -2.836  1.00 32.62           H  
+ATOM     59  H3   DT A   2     -10.676   3.135  -5.117  1.00 29.46           H  
+ATOM     60  H71  DT A   2      -6.912   1.976  -8.470  1.00 29.05           H  
+ATOM     61  H72  DT A   2      -8.311   1.272  -8.734  1.00 29.05           H  
+ATOM     62  H73  DT A   2      -8.161   2.841  -8.935  1.00 29.05           H  
+ATOM     63  H6   DT A   2      -6.537   1.757  -6.101  1.00 28.72           H  
+ATOM     64  P    DT A   3      -5.940  -2.623  -2.574  1.00 31.87           P  
+ANISOU   64  P    DT A   3     4099   5374   2637   1186    -81    172       P  
+ATOM     65  OP1  DT A   3      -5.241  -3.346  -1.514  1.00 33.90           O1-
+ANISOU   65  OP1  DT A   3     4570   5429   2883   1344    -46    448       O1-
+ATOM     66  OP2  DT A   3      -5.908  -3.104  -3.944  1.00 33.51           O  
+ANISOU   66  OP2  DT A   3     4554   5370   2807   1315     37    108       O  
+ATOM     67  O5'  DT A   3      -7.473  -2.525  -2.130  1.00 29.81           O  
+ANISOU   67  O5'  DT A   3     3936   4977   2412    763   -254    250       O  
+ATOM     68  C5'  DT A   3      -7.834  -2.138  -0.810  1.00 27.89           C  
+ANISOU   68  C5'  DT A   3     3809   4386   2400    576   -210    394       C  
+ATOM     69  C4'  DT A   3      -9.346  -1.985  -0.725  1.00 26.47           C  
+ANISOU   69  C4'  DT A   3     3667   3900   2490    551    -97    350       C  
+ATOM     70  O4'  DT A   3      -9.761  -0.844  -1.533  1.00 26.04           O  
+ANISOU   70  O4'  DT A   3     3586   3708   2600    406   -118    296       O  
+ATOM     71  C3'  DT A   3     -10.126  -3.170  -1.290  1.00 26.64           C  
+ANISOU   71  C3'  DT A   3     3838   3716   2568    348   -206    580       C  
+ATOM     72  O3'  DT A   3     -10.388  -4.149  -0.292  1.00 28.25           O  
+ANISOU   72  O3'  DT A   3     4383   3748   2602    674   -132    658       O  
+ATOM     73  C2'  DT A   3     -11.408  -2.530  -1.814  1.00 26.27           C  
+ANISOU   73  C2'  DT A   3     3603   3576   2803    242     58    430       C  
+ATOM     74  C1'  DT A   3     -11.013  -1.123  -2.186  1.00 25.33           C  
+ANISOU   74  C1'  DT A   3     3526   3386   2713    308   -145    380       C  
+ATOM     75  N1   DT A   3     -10.865  -0.915  -3.613  1.00 23.94           N  
+ANISOU   75  N1   DT A   3     3457   2972   2667    281   -263    275       N  
+ATOM     76  C2   DT A   3     -11.891  -0.330  -4.303  1.00 24.56           C  
+ANISOU   76  C2   DT A   3     3604   2983   2742    162   -226    197       C  
+ATOM     77  O2   DT A   3     -12.912  -0.021  -3.777  1.00 26.08           O  
+ANISOU   77  O2   DT A   3     3631   3321   2960    395   -125    271       O  
+ATOM     78  N3   DT A   3     -11.637  -0.121  -5.650  1.00 23.45           N  
+ANISOU   78  N3   DT A   3     3689   2635   2587   -286   -314    210       N  
+ATOM     79  C4   DT A   3     -10.493  -0.454  -6.327  1.00 23.39           C  
+ANISOU   79  C4   DT A   3     3758   2643   2485   -389   -438    143       C  
+ATOM     80  O4   DT A   3     -10.330  -0.188  -7.527  1.00 25.04           O  
+ANISOU   80  O4   DT A   3     4366   2762   2388   -429   -382    166       O  
+ATOM     81  C5   DT A   3      -9.465  -1.081  -5.542  1.00 23.24           C  
+ANISOU   81  C5   DT A   3     3540   2767   2525   -312   -347    154       C  
+ATOM     82  C7   DT A   3      -8.186  -1.477  -6.208  1.00 24.63           C  
+ANISOU   82  C7   DT A   3     3650   3012   2697   -230   -288     47       C  
+ATOM     83  C6   DT A   3      -9.698  -1.279  -4.241  1.00 24.41           C  
+ANISOU   83  C6   DT A   3     3599   3073   2603    222   -383    197       C  
+ATOM     84  H5'  DT A   3      -7.408  -1.295  -0.590  1.00 33.47           H  
+ATOM     85 H5''  DT A   3      -7.539  -2.814  -0.180  1.00 33.47           H  
+ATOM     86  H4'  DT A   3      -9.603  -1.832   0.198  1.00 31.77           H  
+ATOM     87  H3'  DT A   3      -9.622  -3.566  -2.018  1.00 31.98           H  
+ATOM     88  H2'  DT A   3     -11.740  -3.010  -2.589  1.00 31.54           H  
+ATOM     89 H2''  DT A   3     -12.094  -2.524  -1.129  1.00 31.54           H  
+ATOM     90  H1'  DT A   3     -11.680  -0.507  -1.844  1.00 30.41           H  
+ATOM     91  H3   DT A   3     -12.260   0.257  -6.106  1.00 28.15           H  
+ATOM     92  H71  DT A   3      -8.347  -1.593  -7.158  1.00 29.57           H  
+ATOM     93  H72  DT A   3      -7.527  -0.780  -6.067  1.00 29.57           H  
+ATOM     94  H73  DT A   3      -7.874  -2.311  -5.822  1.00 29.57           H  
+ATOM     95  H6   DT A   3      -9.034  -1.685  -3.733  1.00 29.30           H  
+ATOM     96  P    DG A   4      -9.988  -5.685  -0.517  1.00 31.83           P  
+ANISOU   96  P    DG A   4     5330   4134   2630    899   -186    511       P  
+ATOM     97  OP1  DG A   4     -10.016  -6.100  -1.948  1.00 33.35           O1-
+ANISOU   97  OP1  DG A   4     5896   4034   2740    753   -387    711       O1-
+ATOM     98  OP2  DG A   4     -10.861  -6.331   0.419  1.00 32.57           O  
+ANISOU   98  OP2  DG A   4     5389   4494   2493    523    -37     35       O  
+ATOM     99  O5'  DG A   4      -8.535  -5.775  -0.058  1.00 31.27           O  
+ANISOU   99  O5'  DG A   4     5232   4252   2399   1109    -34    279       O  
+ATOM    100  C5'  DG A   4      -8.167  -5.540   1.282  1.00 31.00           C  
+ANISOU  100  C5'  DG A   4     4901   4422   2455   1394   -274    488       C  
+ATOM    101  C4'  DG A   4      -6.655  -5.468   1.279  1.00 32.06           C  
+ANISOU  101  C4'  DG A   4     4954   4612   2614   1690    114    796       C  
+ATOM    102  O4'  DG A   4      -6.197  -4.817   2.481  1.00 30.43           O  
+ANISOU  102  O4'  DG A   4     4796   4275   2492   1574    451    946       O  
+ATOM    103  C3'  DG A   4      -5.941  -6.803   1.248  1.00 33.42           C  
+ANISOU  103  C3'  DG A   4     5255   4878   2565   2094    536    845       C  
+ATOM    104  O3'  DG A   4      -4.707  -6.635   0.521  1.00 37.25           O  
+ANISOU  104  O3'  DG A   4     5857   5659   2636   2557    765   1006       O  
+ATOM    105  C2'  DG A   4      -5.729  -7.095   2.739  1.00 31.31           C  
+ANISOU  105  C2'  DG A   4     5034   4465   2397   1972    457    819       C  
+ATOM    106  C1'  DG A   4      -5.462  -5.690   3.273  1.00 29.96           C  
+ANISOU  106  C1'  DG A   4     4759   4220   2405   1605    412    784       C  
+ATOM    107  N9   DG A   4      -5.861  -5.514   4.664  1.00 26.54           N  
+ANISOU  107  N9   DG A   4     4165   3679   2240   1431    303    660       N  
+ATOM    108  C8   DG A   4      -5.055  -5.088   5.693  1.00 26.57           C  
+ANISOU  108  C8   DG A   4     4210   3621   2264   1478    139    599       C  
+ATOM    109  N7   DG A   4      -5.672  -5.044   6.846  1.00 24.88           N  
+ANISOU  109  N7   DG A   4     3915   3263   2275   1364    229    491       N  
+ATOM    110  C5   DG A   4      -6.926  -5.535   6.584  1.00 23.23           C  
+ANISOU  110  C5   DG A   4     3767   2797   2263   1454     29    446       C  
+ATOM    111  C6   DG A   4      -8.043  -5.753   7.463  1.00 21.86           C  
+ANISOU  111  C6   DG A   4     3745   2494   2068   1005    -11    250       C  
+ATOM    112  O6   DG A   4      -8.113  -5.606   8.686  1.00 22.48           O  
+ANISOU  112  O6   DG A   4     3703   2742   2097    645   -115     13       O  
+ATOM    113  N1   DG A   4      -9.147  -6.241   6.780  1.00 23.12           N  
+ANISOU  113  N1   DG A   4     3958   2774   2052    733   -121    255       N  
+ATOM    114  C2   DG A   4      -9.186  -6.474   5.434  1.00 24.39           C  
+ANISOU  114  C2   DG A   4     4255   2831   2183    619     68    251       C  
+ATOM    115  N2   DG A   4     -10.324  -6.924   4.994  1.00 25.29           N  
+ANISOU  115  N2   DG A   4     4605   2879   2126    502     64     17       N  
+ATOM    116  N3   DG A   4      -8.162  -6.309   4.632  1.00 24.85           N  
+ANISOU  116  N3   DG A   4     4266   2954   2222    879     64    239       N  
+ATOM    117  C4   DG A   4      -7.079  -5.821   5.259  1.00 24.56           C  
+ANISOU  117  C4   DG A   4     4040   2998   2293   1267    163    513       C  
+ATOM    118  H5'  DG A   4      -8.472  -6.264   1.851  1.00 37.21           H  
+ATOM    119 H5''  DG A   4      -8.547  -4.706   1.599  1.00 37.21           H  
+ATOM    120  H4'  DG A   4      -6.373  -4.946   0.511  1.00 38.48           H  
+ATOM    121  H3'  DG A   4      -6.481  -7.508   0.858  1.00 40.11           H  
+ATOM    122  H2'  DG A   4      -6.518  -7.489   3.143  1.00 37.58           H  
+ATOM    123 H2''  DG A   4      -4.973  -7.684   2.884  1.00 37.58           H  
+ATOM    124  H1'  DG A   4      -4.520  -5.482   3.181  1.00 35.96           H  
+ATOM    125  H8   DG A   4      -4.163  -4.853   5.581  1.00 31.90           H  
+ATOM    126  H1   DG A   4      -9.857  -6.409   7.236  1.00 27.75           H  
+ATOM    127  H21  DG A   4     -10.417  -7.120   4.161  1.00 30.36           H  
+ATOM    128  H22  DG A   4     -10.985  -7.026   5.535  1.00 30.36           H  
+ATOM    129  P    DG A   5      -3.638  -7.809   0.245  1.00 40.51           P  
+ANISOU  129  P    DG A   5     6336   6160   2896   2718    943   1014       P  
+ATOM    130  OP1  DG A   5      -2.830  -7.404  -0.920  1.00 41.65           O  
+ANISOU  130  OP1  DG A   5     6626   6313   2886   2931    902   1078       O  
+ATOM    131  OP2  DG A   5      -4.489  -9.052   0.205  1.00 41.00           O1-
+ANISOU  131  OP2  DG A   5     6693   5943   2943   2446   1132    735       O1-
+ATOM    132  O5'  DG A   5      -2.760  -7.823   1.575  1.00 38.84           O  
+ANISOU  132  O5'  DG A   5     5726   6015   3018   2570    863   1270       O  
+ATOM    133  C5'  DG A   5      -2.057  -6.685   1.920  1.00 37.00           C  
+ANISOU  133  C5'  DG A   5     5061   5909   3087   2300    871   1462       C  
+ATOM    134  C4'  DG A   5      -1.359  -6.877   3.238  1.00 36.65           C  
+ANISOU  134  C4'  DG A   5     4780   5892   3252   2072    962   1524       C  
+ATOM    135  O4'  DG A   5      -2.328  -6.802   4.323  1.00 35.64           O  
+ANISOU  135  O4'  DG A   5     4686   5663   3192   1936   1050   1546       O  
+ATOM    136  C3'  DG A   5      -0.644  -8.210   3.439  1.00 37.34           C  
+ANISOU  136  C3'  DG A   5     4742   5978   3467   1838   1021   1567       C  
+ATOM    137  O3'  DG A   5       0.531  -7.975   4.128  1.00 38.90           O  
+ANISOU  137  O3'  DG A   5     4741   6182   3855   1633   1133   1685       O  
+ATOM    138  C2'  DG A   5      -1.644  -8.992   4.249  1.00 35.72           C  
+ANISOU  138  C2'  DG A   5     4693   5647   3232   2036    896   1442       C  
+ATOM    139  C1'  DG A   5      -2.149  -7.926   5.171  1.00 33.67           C  
+ANISOU  139  C1'  DG A   5     4391   5336   3065   2084    788   1332       C  
+ATOM    140  N9   DG A   5      -3.414  -8.233   5.817  1.00 31.29           N  
+ANISOU  140  N9   DG A   5     4528   4732   2630   1753    582    971       N  
+ATOM    141  C8   DG A   5      -4.428  -8.969   5.326  1.00 30.18           C  
+ANISOU  141  C8   DG A   5     4443   4442   2583   1802    405    796       C  
+ATOM    142  N7   DG A   5      -5.463  -9.025   6.079  1.00 29.32           N  
+ANISOU  142  N7   DG A   5     4648   4073   2420   1522    478    757       N  
+ATOM    143  C5   DG A   5      -5.046  -8.407   7.242  1.00 27.95           C  
+ANISOU  143  C5   DG A   5     4431   3736   2454   1474    360    672       C  
+ATOM    144  C6   DG A   5      -5.714  -8.190   8.461  1.00 25.57           C  
+ANISOU  144  C6   DG A   5     3905   3257   2555   1276    351    408       C  
+ATOM    145  O6   DG A   5      -6.824  -8.566   8.810  1.00 25.09           O  
+ANISOU  145  O6   DG A   5     3854   3159   2521   1069    108    177       O  
+ATOM    146  N1   DG A   5      -4.907  -7.529   9.382  1.00 26.13           N  
+ANISOU  146  N1   DG A   5     3893   3301   2734   1195    222    557       N  
+ATOM    147  C2   DG A   5      -3.658  -7.041   9.108  1.00 26.92           C  
+ANISOU  147  C2   DG A   5     3988   3388   2851   1192    371    647       C  
+ATOM    148  N2   DG A   5      -3.038  -6.410  10.097  1.00 27.61           N  
+ANISOU  148  N2   DG A   5     3856   3513   3120    996    269    630       N  
+ATOM    149  N3   DG A   5      -3.049  -7.198   7.956  1.00 29.18           N  
+ANISOU  149  N3   DG A   5     4361   3924   2801   1342    527    619       N  
+ATOM    150  C4   DG A   5      -3.795  -7.893   7.091  1.00 28.92           C  
+ANISOU  150  C4   DG A   5     4345   4093   2550   1546    518    740       C  
+ATOM    151  H5'  DG A   5      -2.670  -5.937   1.987  1.00 44.41           H  
+ATOM    152 H5''  DG A   5      -1.399  -6.494   1.233  1.00 44.41           H  
+ATOM    153  H4'  DG A   5      -0.709  -6.164   3.333  1.00 43.99           H  
+ATOM    154  H3'  DG A   5      -0.472  -8.667   2.601  1.00 44.82           H  
+ATOM    155  H2'  DG A   5      -2.353  -9.353   3.694  1.00 42.87           H  
+ATOM    156 H2''  DG A   5      -1.224  -9.718   4.736  1.00 42.87           H  
+ATOM    157  H1'  DG A   5      -1.500  -7.742   5.868  1.00 40.41           H  
+ATOM    158  H8   DG A   5      -4.382  -9.402   4.504  1.00 36.23           H  
+ATOM    159  H1   DG A   5      -5.214  -7.420  10.177  1.00 31.37           H  
+ATOM    160  H21  DG A   5      -2.242  -6.107   9.981  1.00 33.14           H  
+ATOM    161  H22  DG A   5      -3.433  -6.305  10.854  1.00 33.14           H  
+ATOM    162  P    DG A   6       1.910  -8.770   3.858  1.00 39.41           P  
+ANISOU  162  P    DG A   6     4804   6088   4083   1397   1148   1618       P  
+ATOM    163  OP1  DG A   6       2.754  -7.971   4.814  1.00 40.02           O  
+ANISOU  163  OP1  DG A   6     4890   6076   4238   1098   1125   1629       O  
+ATOM    164  OP2  DG A   6       2.131  -8.930   2.384  1.00 39.99           O1-
+ANISOU  164  OP2  DG A   6     4854   6199   4142   1353   1591   1654       O1-
+ATOM    165  O5'  DG A   6       1.719 -10.245   4.454  1.00 35.09           O  
+ANISOU  165  O5'  DG A   6     4394   5162   3776   1186    811   1217       O  
+ATOM    166  C5'  DG A   6       1.441 -10.451   5.781  1.00 29.89           C  
+ANISOU  166  C5'  DG A   6     3652   4228   3477    747    815    817       C  
+ATOM    167  C4'  DG A   6       2.688 -10.642   6.536  1.00 26.55           C  
+ANISOU  167  C4'  DG A   6     3594   3249   3246    366    591    447       C  
+ATOM    168  O4'  DG A   6       2.314 -10.739   7.891  1.00 25.09           O  
+ANISOU  168  O4'  DG A   6     3825   2620   3089    194    524    244       O  
+ATOM    169  C3'  DG A   6       3.482 -11.905   6.221  1.00 26.05           C  
+ANISOU  169  C3'  DG A   6     3579   3168   3149    311    460    232       C  
+ATOM    170  O3'  DG A   6       4.861 -11.662   6.402  1.00 27.86           O  
+ANISOU  170  O3'  DG A   6     3850   3580   3155    243    479    318       O  
+ATOM    171  C2'  DG A   6       2.901 -12.899   7.217  1.00 24.43           C  
+ANISOU  171  C2'  DG A   6     3624   2636   3021    389    311     81       C  
+ATOM    172  C1'  DG A   6       2.688 -12.014   8.431  1.00 23.27           C  
+ANISOU  172  C1'  DG A   6     3577   2378   2888    520    308    136       C  
+ATOM    173  N9   DG A   6       1.639 -12.376   9.354  1.00 21.14           N  
+ANISOU  173  N9   DG A   6     3382   2066   2586    510     89     37       N  
+ATOM    174  C8   DG A   6       1.660 -12.161  10.720  1.00 20.84           C  
+ANISOU  174  C8   DG A   6     3369   2054   2493    325    -63    -80       C  
+ATOM    175  N7   DG A   6       0.547 -12.472  11.329  1.00 20.70           N  
+ANISOU  175  N7   DG A   6     3360   2092   2414    334   -162    -22       N  
+ATOM    176  C5   DG A   6      -0.277 -12.890  10.307  1.00 19.89           C  
+ANISOU  176  C5   DG A   6     3063   2139   2355    768    -96    -56       C  
+ATOM    177  C6   DG A   6      -1.604 -13.369  10.377  1.00 20.70           C  
+ANISOU  177  C6   DG A   6     3328   2214   2322    405   -130     57       C  
+ATOM    178  O6   DG A   6      -2.309 -13.450  11.371  1.00 22.09           O  
+ANISOU  178  O6   DG A   6     3651   2500   2242    477   -102     18       O  
+ATOM    179  N1   DG A   6      -2.117 -13.689   9.106  1.00 21.07           N  
+ANISOU  179  N1   DG A   6     3399   2274   2331    334   -115    194       N  
+ATOM    180  C2   DG A   6      -1.411 -13.589   7.943  1.00 21.47           C  
+ANISOU  180  C2   DG A   6     3453   2366   2340    427   -223    121       C  
+ATOM    181  N2   DG A   6      -2.089 -13.887   6.834  1.00 21.77           N  
+ANISOU  181  N2   DG A   6     3414   2647   2212    398   -118    186       N  
+ATOM    182  N3   DG A   6      -0.153 -13.161   7.858  1.00 21.29           N  
+ANISOU  182  N3   DG A   6     3390   2306   2394    394   -182      5       N  
+ATOM    183  C4   DG A   6       0.373 -12.858   9.075  1.00 20.63           C  
+ANISOU  183  C4   DG A   6     3276   2120   2442    635    -48     19       C  
+ATOM    184  H5'  DG A   6       0.883 -11.239   5.875  1.00 35.88           H  
+ATOM    185 H5''  DG A   6       0.964  -9.683   6.134  1.00 35.88           H  
+ATOM    186  H4'  DG A   6       3.289  -9.895   6.389  1.00 31.88           H  
+ATOM    187  H3'  DG A   6       3.323 -12.218   5.317  1.00 31.27           H  
+ATOM    188  H2'  DG A   6       2.065 -13.276   6.900  1.00 29.32           H  
+ATOM    189 H2''  DG A   6       3.521 -13.620   7.406  1.00 29.32           H  
+ATOM    190  H1'  DG A   6       3.524 -12.004   8.923  1.00 27.94           H  
+ATOM    191  H8   DG A   6       2.403 -11.823  11.167  1.00 25.01           H  
+ATOM    192  H1   DG A   6      -2.930 -13.966   9.059  1.00 25.29           H  
+ATOM    193  H21  DG A   6      -1.714 -13.803   6.065  1.00 26.14           H  
+ATOM    194  H22  DG A   6      -2.902 -14.163   6.888  1.00 26.14           H  
+ATOM    195  P    DG A   7       5.958 -12.754   6.029  1.00 29.98           P  
+ANISOU  195  P    DG A   7     4027   4048   3315    150    627    321       P  
+ATOM    196  OP1  DG A   7       7.220 -12.044   5.755  1.00 32.35           O  
+ANISOU  196  OP1  DG A   7     4498   4185   3608    173    599    545       O  
+ATOM    197  OP2  DG A   7       5.392 -13.763   5.080  1.00 31.12           O1-
+ANISOU  197  OP2  DG A   7     4471   4136   3216    341    694    304       O1-
+ATOM    198  O5'  DG A   7       6.173 -13.564   7.379  1.00 27.52           O  
+ANISOU  198  O5'  DG A   7     3568   3682   3207    352    359     19       O  
+ATOM    199  C5'  DG A   7       6.748 -12.916   8.496  1.00 26.10           C  
+ANISOU  199  C5'  DG A   7     3276   3368   3275    289    156    124       C  
+ATOM    200  C4'  DG A   7       6.526 -13.768   9.686  1.00 25.37           C  
+ANISOU  200  C4'  DG A   7     3255   3026   3359    377    154    155       C  
+ATOM    201  O4'  DG A   7       5.108 -13.920   9.921  1.00 24.45           O  
+ANISOU  201  O4'  DG A   7     3234   2817   3237    245     60    168       O  
+ATOM    202  C3'  DG A   7       7.068 -15.190   9.531  1.00 25.80           C  
+ANISOU  202  C3'  DG A   7     3382   2831   3589    389     20      8       C  
+ATOM    203  O3'  DG A   7       8.116 -15.386  10.431  1.00 28.64           O  
+ANISOU  203  O3'  DG A   7     3609   3112   4159    310    -62   -118       O  
+ATOM    204  C2'  DG A   7       5.880 -16.102   9.834  1.00 24.73           C  
+ANISOU  204  C2'  DG A   7     3307   2734   3357    438     15    -38       C  
+ATOM    205  C1'  DG A   7       4.894 -15.166  10.543  1.00 22.95           C  
+ANISOU  205  C1'  DG A   7     3176   2500   3044    353     92     -8       C  
+ATOM    206  N9   DG A   7       3.502 -15.520  10.400  1.00 21.14           N  
+ANISOU  206  N9   DG A   7     3188   2185   2659    228    -19    -39       N  
+ATOM    207  C8   DG A   7       2.864 -15.897   9.254  1.00 20.61           C  
+ANISOU  207  C8   DG A   7     3120   2287   2425    296     21     81       C  
+ATOM    208  N7   DG A   7       1.613 -16.125   9.410  1.00 20.81           N  
+ANISOU  208  N7   DG A   7     3251   2152   2505    310    -37     22       N  
+ATOM    209  C5   DG A   7       1.375 -15.886  10.746  1.00 20.73           C  
+ANISOU  209  C5   DG A   7     3166   2202   2506    321    -88    152       C  
+ATOM    210  C6   DG A   7       0.192 -15.970  11.501  1.00 20.44           C  
+ANISOU  210  C6   DG A   7     3007   2362   2396    214   -191    190       C  
+ATOM    211  O6   DG A   7      -0.943 -16.306  11.160  1.00 21.06           O  
+ANISOU  211  O6   DG A   7     3065   2509   2430    371   -324     43       O  
+ATOM    212  N1   DG A   7       0.419 -15.606  12.850  1.00 20.47           N  
+ANISOU  212  N1   DG A   7     3091   2382   2304     75   -193    120       N  
+ATOM    213  C2   DG A   7       1.590 -15.148  13.358  1.00 20.62           C  
+ANISOU  213  C2   DG A   7     2947   2501   2386    254   -188    159       C  
+ATOM    214  N2   DG A   7       1.589 -14.855  14.657  1.00 22.43           N  
+ANISOU  214  N2   DG A   7     3253   2872   2396    263   -119    -89       N  
+ATOM    215  N3   DG A   7       2.702 -15.090  12.665  1.00 21.84           N  
+ANISOU  215  N3   DG A   7     3085   2647   2566    190   -163    114       N  
+ATOM    216  C4   DG A   7       2.519 -15.457  11.364  1.00 20.52           C  
+ANISOU  216  C4   DG A   7     2922   2285   2590    198    -64     72       C  
+ATOM    217  H5'  DG A   7       6.331 -12.050   8.626  1.00 31.34           H  
+ATOM    218 H5''  DG A   7       7.699 -12.790   8.352  1.00 31.34           H  
+ATOM    219  H4'  DG A   7       6.919 -13.347  10.467  1.00 30.45           H  
+ATOM    220  H3'  DG A   7       7.348 -15.336   8.614  1.00 30.97           H  
+ATOM    221  H2'  DG A   7       5.497 -16.462   9.019  1.00 29.69           H  
+ATOM    222 H2''  DG A   7       6.141 -16.837  10.411  1.00 29.69           H  
+ATOM    223  H1'  DG A   7       5.089 -15.130  11.492  1.00 27.55           H  
+ATOM    224  H8   DG A   7       3.297 -15.981   8.435  1.00 24.75           H  
+ATOM    225  H1   DG A   7      -0.243 -15.683  13.394  1.00 24.57           H  
+ATOM    226  H21  DG A   7       2.320 -14.626  15.047  1.00 26.92           H  
+ATOM    227  H22  DG A   7       0.857 -14.895  15.106  1.00 26.92           H  
+ATOM    228  P    DT A   8       9.406 -16.189   9.980  1.00 33.68           P  
+ANISOU  228  P    DT A   8     4281   3653   4863    586    -28     -4       P  
+ATOM    229  OP1  DT A   8      10.227 -16.154  11.212  1.00 35.67           O  
+ANISOU  229  OP1  DT A   8     4524   3906   5123    481   -194   -206       O  
+ATOM    230  OP2  DT A   8       9.802 -15.766   8.662  1.00 33.90           O1-
+ANISOU  230  OP2  DT A   8     3993   3784   5105    925    320   -106       O1-
+ATOM    231  O5'  DT A   8       8.890 -17.670   9.709  1.00 30.74           O  
+ANISOU  231  O5'  DT A   8     3879   3324   4478    618      0     -9       O  
+ATOM    232  C5'  DT A   8       9.637 -18.504   8.902  1.00 29.49           C  
+ANISOU  232  C5'  DT A   8     3942   3158   4104    578    129     87       C  
+ATOM    233  C4'  DT A   8       9.115 -19.902   9.001  1.00 29.24           C  
+ANISOU  233  C4'  DT A   8     4161   3181   3769    665     64    120       C  
+ATOM    234  O4'  DT A   8       9.288 -20.394  10.361  1.00 29.99           O  
+ANISOU  234  O4'  DT A   8     4296   3422   3675    656    -64     75       O  
+ATOM    235  C3'  DT A   8       7.650 -20.009   8.699  1.00 29.17           C  
+ANISOU  235  C3'  DT A   8     4250   3193   3640    837     61    154       C  
+ATOM    236  O3'  DT A   8       7.445 -20.220   7.321  1.00 28.91           O  
+ANISOU  236  O3'  DT A   8     4264   3144   3575   1147    288     91       O  
+ATOM    237  C2'  DT A   8       7.218 -21.196   9.526  1.00 29.11           C  
+ANISOU  237  C2'  DT A   8     4271   3206   3582    656    -62    125       C  
+ATOM    238  C1'  DT A   8       8.166 -21.175  10.734  1.00 29.55           C  
+ANISOU  238  C1'  DT A   8     4272   3382   3575    629    -33     -7       C  
+ATOM    239  N1   DT A   8       7.593 -20.612  11.927  1.00 29.97           N  
+ANISOU  239  N1   DT A   8     4459   3490   3441    484     11   -110       N  
+ATOM    240  C2   DT A   8       6.978 -21.447  12.793  1.00 29.69           C  
+ANISOU  240  C2   DT A   8     4415   3580   3287    370    121   -112       C  
+ATOM    241  O2   DT A   8       6.836 -22.609  12.557  1.00 30.04           O  
+ANISOU  241  O2   DT A   8     4472   3748   3192    264    149     49       O  
+ATOM    242  N3   DT A   8       6.505 -20.844  13.936  1.00 30.53           N  
+ANISOU  242  N3   DT A   8     4474   3763   3362    273    116   -326       N  
+ATOM    243  C4   DT A   8       6.574 -19.512  14.255  1.00 31.85           C  
+ANISOU  243  C4   DT A   8     4826   3871   3406    238    143   -415       C  
+ATOM    244  O4   DT A   8       6.104 -19.076  15.306  1.00 33.35           O  
+ANISOU  244  O4   DT A   8     5157   4027   3487    200    278   -607       O  
+ATOM    245  C5   DT A   8       7.259 -18.689  13.308  1.00 32.15           C  
+ANISOU  245  C5   DT A   8     4994   3719   3502    227     -9   -470       C  
+ATOM    246  C7   DT A   8       7.422 -17.246  13.578  1.00 33.67           C  
+ANISOU  246  C7   DT A   8     5458   3708   3627    169    -80   -454       C  
+ATOM    247  C6   DT A   8       7.752 -19.266  12.209  1.00 31.16           C  
+ANISOU  247  C6   DT A   8     4778   3632   3429    401    -47   -269       C  
+ATOM    248  H5'  DT A   8      10.565 -18.483   9.185  1.00 35.40           H  
+ATOM    249 H5''  DT A   8       9.581 -18.201   7.982  1.00 35.40           H  
+ATOM    250  H4'  DT A   8       9.614 -20.488   8.410  1.00 35.10           H  
+ATOM    251  H3'  DT A   8       7.187 -19.209   8.993  1.00 35.01           H  
+ATOM    252  H2'  DT A   8       6.295 -21.104   9.808  1.00 34.94           H  
+ATOM    253 H2''  DT A   8       7.314 -22.021   9.025  1.00 34.94           H  
+ATOM    254  H1'  DT A   8       8.453 -22.083  10.920  1.00 35.48           H  
+ATOM    255  H3   DT A   8       6.125 -21.357  14.512  1.00 36.64           H  
+ATOM    256  H71  DT A   8       8.365 -17.023  13.545  1.00 40.41           H  
+ATOM    257  H72  DT A   8       6.939 -16.742  12.905  1.00 40.41           H  
+ATOM    258  H73  DT A   8       7.066 -17.048  14.458  1.00 40.41           H  
+ATOM    259  H6   DT A   8       8.223 -18.739  11.604  1.00 37.40           H  
+ATOM    260  P    DT A   9       6.355 -19.386   6.488  1.00 29.49           P  
+ANISOU  260  P    DT A   9     4696   3092   3416   1052    294    223       P  
+ATOM    261  OP1  DT A   9       6.688 -19.666   5.055  1.00 31.28           O1-
+ANISOU  261  OP1  DT A   9     5229   3365   3292   1178    450    -66       O1-
+ATOM    262  OP2  DT A   9       6.336 -17.973   6.992  1.00 29.13           O  
+ANISOU  262  OP2  DT A   9     4541   3270   3257    792     19    424       O  
+ATOM    263  O5'  DT A   9       4.937 -19.982   6.863  1.00 30.24           O  
+ANISOU  263  O5'  DT A   9     4678   2824   3989   1118    174    -86       O  
+ATOM    264  C5'  DT A   9       4.556 -21.271   6.388  1.00 31.18           C  
+ANISOU  264  C5'  DT A   9     4445   2931   4470   1085    -47   -192       C  
+ATOM    265  C4'  DT A   9       3.060 -21.288   6.210  1.00 33.36           C  
+ANISOU  265  C4'  DT A   9     4584   3249   4842    956   -236   -213       C  
+ATOM    266  O4'  DT A   9       2.427 -21.298   7.513  1.00 33.15           O  
+ANISOU  266  O4'  DT A   9     4552   2939   5107    956   -201   -106       O  
+ATOM    267  C3'  DT A   9       2.554 -20.076   5.456  1.00 34.70           C  
+ANISOU  267  C3'  DT A   9     4572   3759   4854   1119   -378   -372       C  
+ATOM    268  O3'  DT A   9       1.520 -20.417   4.461  1.00 37.84           O  
+ANISOU  268  O3'  DT A   9     4944   4684   4749   1144   -288   -749       O  
+ATOM    269  C2'  DT A   9       2.060 -19.171   6.579  1.00 33.67           C  
+ANISOU  269  C2'  DT A   9     4511   3231   5051   1106   -298   -237       C  
+ATOM    270  C1'  DT A   9       1.553 -20.182   7.618  1.00 32.22           C  
+ANISOU  270  C1'  DT A   9     4200   2868   5172    983   -186     60       C  
+ATOM    271  N1   DT A   9       1.587 -19.726   9.000  1.00 31.62           N  
+ANISOU  271  N1   DT A   9     4050   2562   5403    730     24    463       N  
+ATOM    272  C2   DT A   9       0.437 -19.682   9.699  1.00 31.18           C  
+ANISOU  272  C2   DT A   9     3873   2428   5546    694    -66    640       C  
+ATOM    273  O2   DT A   9      -0.636 -19.891   9.216  1.00 32.91           O  
+ANISOU  273  O2   DT A   9     4020   2808   5675    549   -318    694       O  
+ATOM    274  N3   DT A   9       0.558 -19.311  10.987  1.00 30.58           N  
+ANISOU  274  N3   DT A   9     3758   2358   5504    493     78   1009       N  
+ATOM    275  C4   DT A   9       1.683 -19.044  11.671  1.00 31.34           C  
+ANISOU  275  C4   DT A   9     3969   2467   5474    612     92   1020       C  
+ATOM    276  O4   DT A   9       1.651 -18.664  12.822  1.00 32.58           O  
+ANISOU  276  O4   DT A   9     4222   2640   5517    736    117   1027       O  
+ATOM    277  C5   DT A   9       2.884 -19.136  10.906  1.00 30.95           C  
+ANISOU  277  C5   DT A   9     3816   2541   5405    551    202    885       C  
+ATOM    278  C7   DT A   9       4.206 -18.874  11.554  1.00 30.93           C  
+ANISOU  278  C7   DT A   9     3689   2646   5416    534    375    833       C  
+ATOM    279  C6   DT A   9       2.778 -19.517   9.612  1.00 31.85           C  
+ANISOU  279  C6   DT A   9     4007   2676   5418    624    125    600       C  
+ATOM    280  H5'  DT A   9       4.819 -21.950   7.029  1.00 37.42           H  
+ATOM    281 H5''  DT A   9       4.991 -21.451   5.540  1.00 37.42           H  
+ATOM    282  H4'  DT A   9       2.764 -22.090   5.753  1.00 40.04           H  
+ATOM    283  H3'  DT A   9       3.288 -19.652   4.985  1.00 41.65           H  
+ATOM    284  H2'  DT A   9       2.780 -18.629   6.937  1.00 40.41           H  
+ATOM    285 H2''  DT A   9       1.346 -18.589   6.276  1.00 40.41           H  
+ATOM    286  H1'  DT A   9       0.640 -20.423   7.396  1.00 38.67           H  
+ATOM    287  H3   DT A   9      -0.176 -19.235  11.427  1.00 36.71           H  
+ATOM    288  H71  DT A   9       4.159 -18.037  12.041  1.00 37.12           H  
+ATOM    289  H72  DT A   9       4.408 -19.601  12.164  1.00 37.12           H  
+ATOM    290  H73  DT A   9       4.889 -18.820  10.867  1.00 37.12           H  
+ATOM    291  H6   DT A   9       3.557 -19.641   9.120  1.00 38.23           H  
+ATOM    292  P    DG A  10       1.366 -19.539   3.140  1.00 40.16           P  
+ANISOU  292  P    DG A  10     5341   5411   4506   1107   -238  -1002       P  
+ATOM    293  OP1  DG A  10       2.137 -20.259   2.136  1.00 42.47           O  
+ANISOU  293  OP1  DG A  10     5986   5585   4565   1028   -204  -1258       O  
+ATOM    294  OP2  DG A  10       1.529 -18.074   3.300  1.00 40.50           O1-
+ANISOU  294  OP2  DG A  10     5424   5514   4450   1078   -388   -528       O1-
+ATOM    295  O5'  DG A  10      -0.145 -19.750   2.814  1.00 37.90           O  
+ANISOU  295  O5'  DG A  10     5135   5207   4058    742   -484   -923       O  
+ATOM    296  C5'  DG A  10      -1.084 -19.377   3.739  1.00 34.81           C  
+ANISOU  296  C5'  DG A  10     4827   4789   3609    480   -448   -911       C  
+ATOM    297  C4'  DG A  10      -2.454 -19.538   3.143  1.00 32.17           C  
+ANISOU  297  C4'  DG A  10     4626   4280   3316    310   -411   -762       C  
+ATOM    298  O4'  DG A  10      -3.372 -19.877   4.181  1.00 29.43           O  
+ANISOU  298  O4'  DG A  10     4500   3631   3051    265   -422   -702       O  
+ATOM    299  C3'  DG A  10      -3.035 -18.316   2.490  1.00 31.33           C  
+ANISOU  299  C3'  DG A  10     4468   4298   3140    308   -452   -632       C  
+ATOM    300  O3'  DG A  10      -3.913 -18.770   1.449  1.00 33.05           O  
+ANISOU  300  O3'  DG A  10     4556   4822   3179    447   -559   -816       O  
+ATOM    301  C2'  DG A  10      -3.758 -17.631   3.621  1.00 28.96           C  
+ANISOU  301  C2'  DG A  10     4280   3650   3073    312   -374   -544       C  
+ATOM    302  C1'  DG A  10      -4.283 -18.797   4.398  1.00 27.07           C  
+ANISOU  302  C1'  DG A  10     4146   3155   2984    279   -439   -548       C  
+ATOM    303  N9   DG A  10      -4.393 -18.622   5.852  1.00 25.03           N  
+ANISOU  303  N9   DG A  10     3921   2697   2891    277   -327   -272       N  
+ATOM    304  C8   DG A  10      -5.432 -19.066   6.605  1.00 24.03           C  
+ANISOU  304  C8   DG A  10     3816   2381   2934     63   -362   -263       C  
+ATOM    305  N7   DG A  10      -5.276 -18.889   7.845  1.00 23.60           N  
+ANISOU  305  N7   DG A  10     3704   2380   2884     78   -200   -150       N  
+ATOM    306  C5   DG A  10      -4.029 -18.290   7.966  1.00 22.35           C  
+ANISOU  306  C5   DG A  10     3388   2300   2801    353   -181    -42       C  
+ATOM    307  C6   DG A  10      -3.284 -17.904   9.119  1.00 22.49           C  
+ANISOU  307  C6   DG A  10     3516   2392   2638    470   -196     68       C  
+ATOM    308  O6   DG A  10      -3.630 -17.935  10.315  1.00 22.92           O  
+ANISOU  308  O6   DG A  10     3579   2573   2555    244    -73     94       O  
+ATOM    309  N1   DG A  10      -2.094 -17.329   8.785  1.00 22.08           N  
+ANISOU  309  N1   DG A  10     3392   2408   2590    396   -179     17       N  
+ATOM    310  C2   DG A  10      -1.607 -17.254   7.521  1.00 22.76           C  
+ANISOU  310  C2   DG A  10     3477   2508   2663    571   -132    -34       C  
+ATOM    311  N2   DG A  10      -0.434 -16.688   7.412  1.00 23.61           N  
+ANISOU  311  N2   DG A  10     3642   2694   2634    268     76     58       N  
+ATOM    312  N3   DG A  10      -2.265 -17.625   6.444  1.00 23.46           N  
+ANISOU  312  N3   DG A  10     3527   2587   2800    497   -235    -95       N  
+ATOM    313  C4   DG A  10      -3.454 -18.142   6.737  1.00 23.10           C  
+ANISOU  313  C4   DG A  10     3526   2407   2844    558   -260    -85       C  
+ATOM    314  H5'  DG A  10      -0.945 -18.450   3.991  1.00 41.78           H  
+ATOM    315 H5''  DG A  10      -1.004 -19.934   4.529  1.00 41.78           H  
+ATOM    316  H4'  DG A  10      -2.422 -20.250   2.485  1.00 38.61           H  
+ATOM    317  H3'  DG A  10      -2.356 -17.711   2.151  1.00 37.61           H  
+ATOM    318  H2'  DG A  10      -3.153 -17.091   4.154  1.00 34.76           H  
+ATOM    319 H2''  DG A  10      -4.477 -17.069   3.293  1.00 34.76           H  
+ATOM    320  H1'  DG A  10      -5.163 -18.996   4.042  1.00 32.49           H  
+ATOM    321  H8   DG A  10      -6.189 -19.465   6.240  1.00 28.85           H  
+ATOM    322  H1   DG A  10      -1.620 -16.990   9.418  1.00 26.51           H  
+ATOM    323  H21  DG A  10      -0.090 -16.558   6.635  1.00 28.34           H  
+ATOM    324  H22  DG A  10      -0.006 -16.447   8.118  1.00 28.34           H  
+ATOM    325  P    DG A  11      -4.744 -17.777   0.523  1.00 35.95           P  
+ANISOU  325  P    DG A  11     5012   5494   3154    494   -630   -620       P  
+ATOM    326  OP1  DG A  11      -5.298 -18.523  -0.631  1.00 37.99           O  
+ANISOU  326  OP1  DG A  11     5352   5912   3172    520   -592   -663       O  
+ATOM    327  OP2  DG A  11      -3.973 -16.544   0.334  1.00 38.31           O1-
+ANISOU  327  OP2  DG A  11     5566   5713   3278    341   -800   -493       O1-
+ATOM    328  O5'  DG A  11      -5.965 -17.287   1.406  1.00 34.20           O  
+ANISOU  328  O5'  DG A  11     4821   4942   3230    571   -731   -626       O  
+ATOM    329  C5'  DG A  11      -6.903 -18.221   1.762  1.00 32.71           C  
+ANISOU  329  C5'  DG A  11     4723   4309   3395    399   -865   -879       C  
+ATOM    330  C4'  DG A  11      -7.869 -17.633   2.764  1.00 31.24           C  
+ANISOU  330  C4'  DG A  11     4660   3743   3467    391  -1011   -868       C  
+ATOM    331  O4'  DG A  11      -7.231 -17.441   4.063  1.00 29.65           O  
+ANISOU  331  O4'  DG A  11     4501   3353   3411    221   -996   -781       O  
+ATOM    332  C3'  DG A  11      -8.382 -16.256   2.363  1.00 32.21           C  
+ANISOU  332  C3'  DG A  11     4907   3720   3613    566  -1199   -656       C  
+ATOM    333  O3'  DG A  11      -9.751 -16.213   2.595  1.00 35.51           O  
+ANISOU  333  O3'  DG A  11     5465   4001   4025    753  -1408   -799       O  
+ATOM    334  C2'  DG A  11      -7.651 -15.312   3.295  1.00 30.33           C  
+ANISOU  334  C2'  DG A  11     4628   3478   3418    380  -1051   -519       C  
+ATOM    335  C1'  DG A  11      -7.605 -16.185   4.554  1.00 27.36           C  
+ANISOU  335  C1'  DG A  11     4065   3126   3204    364   -988   -399       C  
+ATOM    336  N9   DG A  11      -6.666 -15.791   5.570  1.00 24.51           N  
+ANISOU  336  N9   DG A  11     3543   2846   2922    215   -702   -246       N  
+ATOM    337  C8   DG A  11      -5.514 -15.124   5.394  1.00 23.09           C  
+ANISOU  337  C8   DG A  11     3316   2704   2753    211   -573   -323       C  
+ATOM    338  N7   DG A  11      -4.857 -14.902   6.519  1.00 22.91           N  
+ANISOU  338  N7   DG A  11     3339   2634   2730    130   -527    -39       N  
+ATOM    339  C5   DG A  11      -5.716 -15.391   7.494  1.00 22.25           C  
+ANISOU  339  C5   DG A  11     3108   2590   2757    210   -408     23       C  
+ATOM    340  C6   DG A  11      -5.570 -15.394   8.903  1.00 22.36           C  
+ANISOU  340  C6   DG A  11     3074   2708   2716    312   -346     67       C  
+ATOM    341  O6   DG A  11      -4.637 -14.919   9.574  1.00 22.71           O  
+ANISOU  341  O6   DG A  11     3318   2794   2516    278   -330    168       O  
+ATOM    342  N1   DG A  11      -6.656 -15.991   9.521  1.00 23.51           N  
+ANISOU  342  N1   DG A  11     3268   2841   2826    140   -372    110       N  
+ATOM    343  C2   DG A  11      -7.720 -16.539   8.856  1.00 24.21           C  
+ANISOU  343  C2   DG A  11     3348   2876   2973     44   -340    270       C  
+ATOM    344  N2   DG A  11      -8.672 -17.091   9.605  1.00 25.37           N  
+ANISOU  344  N2   DG A  11     3438   3079   3122   -184   -192    233       N  
+ATOM    345  N3   DG A  11      -7.851 -16.554   7.550  1.00 24.24           N  
+ANISOU  345  N3   DG A  11     3459   2823   2929    220   -510    121       N  
+ATOM    346  C4   DG A  11      -6.822 -15.957   6.936  1.00 23.20           C  
+ANISOU  346  C4   DG A  11     3266   2690   2860    160   -484    -39       C  
+ATOM    347  H5'  DG A  11      -6.460 -18.990   2.153  1.00 39.26           H  
+ATOM    348 H5''  DG A  11      -7.390 -18.505   0.973  1.00 39.26           H  
+ATOM    349  H4'  DG A  11      -8.603 -18.252   2.895  1.00 37.50           H  
+ATOM    350  H3'  DG A  11      -8.152 -16.058   1.442  1.00 38.67           H  
+ATOM    351  H2'  DG A  11      -6.764 -15.094   2.970  1.00 36.41           H  
+ATOM    352 H2''  DG A  11      -8.145 -14.490   3.441  1.00 36.41           H  
+ATOM    353  H1'  DG A  11      -8.478 -16.197   4.975  1.00 32.85           H  
+ATOM    354  H8   DG A  11      -5.209 -14.845   4.561  1.00 27.72           H  
+ATOM    355  H1   DG A  11      -6.662 -16.019  10.380  1.00 28.23           H  
+ATOM    356  H21  DG A  11      -9.359 -17.449   9.233  1.00 30.46           H  
+ATOM    357  H22  DG A  11      -8.600 -17.089  10.462  1.00 30.46           H  
+ATOM    358  P    DG A  12     -10.650 -15.040   1.985  1.00 39.34           P  
+ANISOU  358  P    DG A  12     6219   4290   4437   1092  -1426   -924       P  
+ATOM    359  OP1  DG A  12     -12.013 -15.615   1.893  1.00 42.03           O  
+ANISOU  359  OP1  DG A  12     6511   4639   4819    896  -1261   -853       O  
+ATOM    360  OP2  DG A  12     -10.050 -14.561   0.696  1.00 40.75           O1-
+ANISOU  360  OP2  DG A  12     6579   4451   4453   1506  -1396   -771       O1-
+ATOM    361  O5'  DG A  12     -10.501 -13.868   3.092  1.00 37.29           O  
+ANISOU  361  O5'  DG A  12     6026   4045   4096   1085  -1349   -804       O  
+ATOM    362  C5'  DG A  12     -11.000 -12.576   2.839  1.00 36.27           C  
+ANISOU  362  C5'  DG A  12     5937   4003   3840    905  -1137   -689       C  
+ATOM    363  C4'  DG A  12     -12.446 -12.527   3.162  1.00 34.30           C  
+ANISOU  363  C4'  DG A  12     5559   3925   3547    881  -1182   -582       C  
+ATOM    364  O4'  DG A  12     -12.575 -12.660   4.600  1.00 32.96           O  
+ANISOU  364  O4'  DG A  12     5438   3655   3429    814  -1024   -432       O  
+ATOM    365  C3'  DG A  12     -13.102 -11.243   2.770  1.00 34.40           C  
+ANISOU  365  C3'  DG A  12     5499   4136   3437    819  -1231   -539       C  
+ATOM    366  O3'  DG A  12     -14.361 -11.544   2.207  1.00 37.02           O  
+ANISOU  366  O3'  DG A  12     5957   4607   3501    773  -1298   -688       O  
+ATOM    367  C2'  DG A  12     -13.175 -10.476   4.081  1.00 33.13           C  
+ANISOU  367  C2'  DG A  12     5411   3840   3338    777   -972   -414       C  
+ATOM    368  C1'  DG A  12     -13.217 -11.566   5.137  1.00 31.69           C  
+ANISOU  368  C1'  DG A  12     5231   3546   3262    701   -921   -300       C  
+ATOM    369  N9   DG A  12     -12.552 -11.255   6.381  1.00 29.37           N  
+ANISOU  369  N9   DG A  12     5097   3092   2970    673   -680    -95       N  
+ATOM    370  C8   DG A  12     -13.092 -11.448   7.611  1.00 28.56           C  
+ANISOU  370  C8   DG A  12     4902   3031   2918    494   -645     41       C  
+ATOM    371  N7   DG A  12     -12.310 -11.124   8.590  1.00 28.01           N  
+ANISOU  371  N7   DG A  12     4815   2957   2871    431   -497      4       N  
+ATOM    372  C5   DG A  12     -11.160 -10.682   7.949  1.00 26.41           C  
+ANISOU  372  C5   DG A  12     4728   2716   2591    706   -270    129       C  
+ATOM    373  C6   DG A  12      -9.972 -10.148   8.507  1.00 25.06           C  
+ANISOU  373  C6   DG A  12     4561   2569   2391    935    -76    111       C  
+ATOM    374  O6   DG A  12      -9.654 -10.018   9.706  1.00 25.41           O  
+ANISOU  374  O6   DG A  12     4505   2847   2303    775    -78    -66       O  
+ATOM    375  N1   DG A  12      -9.053  -9.820   7.521  1.00 25.38           N  
+ANISOU  375  N1   DG A  12     4962   2520   2161    733     -4    203       N  
+ATOM    376  C2   DG A  12      -9.276  -9.969   6.162  1.00 25.93           C  
+ANISOU  376  C2   DG A  12     5023   2580   2250    844   -124    143       C  
+ATOM    377  N2   DG A  12      -8.274  -9.639   5.360  1.00 26.32           N  
+ANISOU  377  N2   DG A  12     5214   2693   2094    745    -10    -29       N  
+ATOM    378  N3   DG A  12     -10.369 -10.424   5.659  1.00 27.93           N  
+ANISOU  378  N3   DG A  12     5262   2826   2524    688   -325     23       N  
+ATOM    379  C4   DG A  12     -11.288 -10.743   6.590  1.00 27.42           C  
+ANISOU  379  C4   DG A  12     4941   2787   2692    700   -381     77       C  
+ATOM    380  H5'  DG A  12     -10.869 -12.354   1.904  1.00 43.53           H  
+ATOM    381 H5''  DG A  12     -10.524 -11.931   3.386  1.00 43.53           H  
+ATOM    382  H4'  DG A  12     -12.932 -13.253   2.742  1.00 41.17           H  
+ATOM    383  H3'  DG A  12     -12.564 -10.727   2.149  1.00 41.30           H  
+ATOM    384  H2'  DG A  12     -12.396  -9.910   4.197  1.00 39.77           H  
+ATOM    385 H2''  DG A  12     -13.973  -9.926   4.118  1.00 39.77           H  
+ATOM    386  H1'  DG A  12     -14.150 -11.763   5.317  1.00 38.03           H  
+ATOM    387  H8   DG A  12     -13.949 -11.783   7.740  1.00 34.28           H  
+ATOM    388  H1   DG A  12      -8.294  -9.503   7.771  1.00 30.46           H  
+ATOM    389  H21  DG A  12      -8.356  -9.730   4.509  1.00 31.60           H  
+ATOM    390  H22  DG A  12      -7.541  -9.334   5.691  1.00 31.60           H  
+ATOM    391  P    DG A  13     -15.380 -10.427   1.701  1.00 40.35           P  
+ANISOU  391  P    DG A  13     6585   5193   3553    818  -1209   -487       P  
+ATOM    392  OP1  DG A  13     -16.204 -11.142   0.727  1.00 41.36           O  
+ANISOU  392  OP1  DG A  13     6657   5389   3669    913  -1465   -355       O  
+ATOM    393  OP2  DG A  13     -14.629  -9.236   1.294  1.00 41.11           O1-
+ANISOU  393  OP2  DG A  13     6860   5258   3500    813  -1003   -563       O1-
+ATOM    394  O5'  DG A  13     -16.123  -9.988   3.026  1.00 38.56           O  
+ANISOU  394  O5'  DG A  13     5994   5004   3655    878  -1101    -83       O  
+ATOM    395  C5'  DG A  13     -16.832 -10.931   3.797  1.00 36.43           C  
+ANISOU  395  C5'  DG A  13     5317   4814   3709    352  -1055     35       C  
+ATOM    396  C4'  DG A  13     -17.201 -10.366   5.173  1.00 34.67           C  
+ANISOU  396  C4'  DG A  13     4844   4635   3693     48  -1011    164       C  
+ATOM    397  O4'  DG A  13     -15.992 -10.065   5.913  1.00 33.11           O  
+ANISOU  397  O4'  DG A  13     4650   4410   3521    -67   -948    204       O  
+ATOM    398  C3'  DG A  13     -18.023  -9.067   5.158  1.00 34.16           C  
+ANISOU  398  C3'  DG A  13     4422   4772   3784   -170   -904    211       C  
+ATOM    399  O3'  DG A  13     -19.125  -9.223   6.019  1.00 36.04           O  
+ANISOU  399  O3'  DG A  13     4464   5173   4056   -474   -665    290       O  
+ATOM    400  C2'  DG A  13     -17.017  -8.018   5.587  1.00 33.06           C  
+ANISOU  400  C2'  DG A  13     4396   4596   3570   -124   -897    223       C  
+ATOM    401  C1'  DG A  13     -16.159  -8.816   6.539  1.00 31.75           C  
+ANISOU  401  C1'  DG A  13     4426   4327   3309      4   -832    176       C  
+ATOM    402  N9   DG A  13     -14.846  -8.253   6.786  1.00 28.46           N  
+ANISOU  402  N9   DG A  13     4029   3930   2857    213   -491     32       N  
+ATOM    403  C8   DG A  13     -13.946  -7.730   5.866  1.00 27.03           C  
+ANISOU  403  C8   DG A  13     3898   3746   2626    466   -475     -6       C  
+ATOM    404  N7   DG A  13     -12.805  -7.365   6.379  1.00 26.26           N  
+ANISOU  404  N7   DG A  13     3883   3518   2577    502   -369      2       N  
+ATOM    405  C5   DG A  13     -12.961  -7.655   7.753  1.00 25.48           C  
+ANISOU  405  C5   DG A  13     3623   3508   2552    500   -244    -57       C  
+ATOM    406  C6   DG A  13     -12.088  -7.441   8.838  1.00 24.24           C  
+ANISOU  406  C6   DG A  13     3475   3276   2459    571   -194    159       C  
+ATOM    407  O6   DG A  13     -10.940  -6.939   8.827  1.00 25.32           O  
+ANISOU  407  O6   DG A  13     3857   3435   2330    569   -164    212       O  
+ATOM    408  N1   DG A  13     -12.661  -7.869  10.040  1.00 24.50           N  
+ANISOU  408  N1   DG A  13     3479   3209   2621    453   -280    144       N  
+ATOM    409  C2   DG A  13     -13.902  -8.466  10.162  1.00 24.67           C  
+ANISOU  409  C2   DG A  13     3412   3253   2709    196   -294     40       C  
+ATOM    410  N2   DG A  13     -14.271  -8.774  11.394  1.00 25.83           N  
+ANISOU  410  N2   DG A  13     3549   3437   2829    -20   -259    102       N  
+ATOM    411  N3   DG A  13     -14.740  -8.637   9.169  1.00 26.52           N  
+ANISOU  411  N3   DG A  13     3650   3636   2790    370   -341    -12       N  
+ATOM    412  C4   DG A  13     -14.192  -8.248   7.992  1.00 26.55           C  
+ANISOU  412  C4   DG A  13     3740   3635   2714    262   -409    -29       C  
+ATOM    413  H5'  DG A  13     -16.282 -11.721   3.915  1.00 43.72           H  
+ATOM    414 H5''  DG A  13     -17.644 -11.178   3.327  1.00 43.72           H  
+ATOM    415  H4'  DG A  13     -17.703 -11.038   5.660  1.00 41.61           H  
+ATOM    416  H3'  DG A  13     -18.331  -8.831   4.269  1.00 41.00           H  
+ATOM    417  H2'  DG A  13     -16.503  -7.686   4.834  1.00 39.68           H  
+ATOM    418 H2''  DG A  13     -17.446  -7.271   6.032  1.00 39.68           H  
+ATOM    419  H1'  DG A  13     -16.616  -8.910   7.390  1.00 38.11           H  
+ATOM    420  H8   DG A  13     -14.141  -7.646   4.961  1.00 32.45           H  
+ATOM    421  H1   DG A  13     -12.205  -7.753  10.760  1.00 29.41           H  
+ATOM    422  H21  DG A  13     -15.060  -9.085  11.542  1.00 31.01           H  
+ATOM    423  H22  DG A  13     -13.724  -8.663  12.048  1.00 31.01           H  
+ATOM    424  P    DT A  14     -19.860  -8.017   6.763  1.00 38.13           P  
+ANISOU  424  P    DT A  14     4527   5524   4436   -446   -445    320       P  
+ATOM    425  OP1  DT A  14     -21.051  -8.618   7.394  1.00 39.27           O  
+ANISOU  425  OP1  DT A  14     4663   5683   4575   -474   -253    249       O  
+ATOM    426  OP2  DT A  14     -20.024  -6.834   5.934  1.00 38.92           O1-
+ANISOU  426  OP2  DT A  14     4506   5721   4562   -126   -411    379       O1-
+ATOM    427  O5'  DT A  14     -18.820  -7.705   7.903  1.00 36.20           O  
+ANISOU  427  O5'  DT A  14     4415   5188   4152   -372   -376    356       O  
+ATOM    428  C5'  DT A  14     -18.927  -6.579   8.699  1.00 34.20           C  
+ANISOU  428  C5'  DT A  14     4164   4904   3925    -99   -275    355       C  
+ATOM    429  C4'  DT A  14     -17.626  -6.394   9.426  1.00 32.22           C  
+ANISOU  429  C4'  DT A  14     4009   4579   3656    108   -128    271       C  
+ATOM    430  O4'  DT A  14     -16.591  -6.170   8.415  1.00 30.72           O  
+ANISOU  430  O4'  DT A  14     3712   4399   3562     95   -139    187       O  
+ATOM    431  C3'  DT A  14     -17.565  -5.203  10.368  1.00 32.04           C  
+ANISOU  431  C3'  DT A  14     4052   4520   3603    344     24    261       C  
+ATOM    432  O3'  DT A  14     -17.154  -5.656  11.601  1.00 33.78           O  
+ANISOU  432  O3'  DT A  14     4362   4825   3647    227    220    263       O  
+ATOM    433  C2'  DT A  14     -16.537  -4.280   9.708  1.00 30.04           C  
+ANISOU  433  C2'  DT A  14     3791   4221   3402    530     -2    213       C  
+ATOM    434  C1'  DT A  14     -15.662  -5.274   8.972  1.00 28.45           C  
+ANISOU  434  C1'  DT A  14     3565   3970   3275    434   -120    249       C  
+ATOM    435  N1   DT A  14     -14.863  -4.757   7.881  1.00 26.55           N  
+ANISOU  435  N1   DT A  14     3690   3614   2784    491   -137    162       N  
+ATOM    436  C2   DT A  14     -13.584  -4.432   8.130  1.00 23.95           C  
+ANISOU  436  C2   DT A  14     3423   3132   2545    564    -88     77       C  
+ATOM    437  O2   DT A  14     -13.062  -4.542   9.212  1.00 24.37           O  
+ANISOU  437  O2   DT A  14     3678   3135   2446    374   -212    117       O  
+ATOM    438  N3   DT A  14     -12.867  -3.990   7.056  1.00 24.53           N  
+ANISOU  438  N3   DT A  14     3626   3168   2524    650   -193    -27       N  
+ATOM    439  C4   DT A  14     -13.335  -3.803   5.809  1.00 26.35           C  
+ANISOU  439  C4   DT A  14     3790   3493   2728    554   -287     65       C  
+ATOM    440  O4   DT A  14     -12.592  -3.395   4.954  1.00 27.33           O  
+ANISOU  440  O4   DT A  14     4046   3541   2796    445   -212    319       O  
+ATOM    441  C5   DT A  14     -14.734  -4.142   5.595  1.00 26.93           C  
+ANISOU  441  C5   DT A  14     3739   3682   2810    726   -256    155       C  
+ATOM    442  C7   DT A  14     -15.341  -3.943   4.217  1.00 28.42           C  
+ANISOU  442  C7   DT A  14     3856   4045   2897    584   -258     68       C  
+ATOM    443  C6   DT A  14     -15.440  -4.588   6.641  1.00 26.24           C  
+ANISOU  443  C6   DT A  14     3548   3654   2769    824   -331    178       C  
+ATOM    444  H5'  DT A  14     -19.648  -6.693   9.338  1.00 41.05           H  
+ATOM    445 H5''  DT A  14     -19.111  -5.801   8.149  1.00 41.05           H  
+ATOM    446  H4'  DT A  14     -17.418  -7.186   9.947  1.00 38.68           H  
+ATOM    447  H3'  DT A  14     -18.416  -4.740  10.421  1.00 38.46           H  
+ATOM    448  H2'  DT A  14     -16.960  -3.657   9.096  1.00 36.06           H  
+ATOM    449 H2''  DT A  14     -16.031  -3.781  10.368  1.00 36.06           H  
+ATOM    450  H1'  DT A  14     -15.052  -5.685   9.604  1.00 34.15           H  
+ATOM    451  H3   DT A  14     -12.035  -3.815   7.189  1.00 29.44           H  
+ATOM    452  H71  DT A  14     -15.774  -4.766   3.941  1.00 34.11           H  
+ATOM    453  H72  DT A  14     -15.992  -3.225   4.260  1.00 34.11           H  
+ATOM    454  H73  DT A  14     -14.636  -3.713   3.592  1.00 34.11           H  
+ATOM    455  H6   DT A  14     -16.341  -4.789   6.529  1.00 31.50           H  
+ATOM    456  P    DT A  15     -17.267  -4.773  12.955  1.00 35.20           P  
+ANISOU  456  P    DT A  15     4503   5170   3700    187    322    300       P  
+ATOM    457  OP1  DT A  15     -17.407  -5.723  14.093  1.00 37.62           O  
+ANISOU  457  OP1  DT A  15     4971   5491   3833    104    352    338       O  
+ATOM    458  OP2  DT A  15     -18.252  -3.716  12.790  1.00 37.27           O1-
+ANISOU  458  OP2  DT A  15     4701   5485   3974    147     73    121       O1-
+ATOM    459  O5'  DT A  15     -15.837  -4.091  13.129  1.00 33.45           O  
+ANISOU  459  O5'  DT A  15     4513   4656   3540    367    235    410       O  
+ATOM    460  C5'  DT A  15     -14.702  -4.917  13.508  1.00 31.70           C  
+ANISOU  460  C5'  DT A  15     4479   4345   3219    408    253    613       C  
+ATOM    461  C4'  DT A  15     -13.492  -4.047  13.746  1.00 30.15           C  
+ANISOU  461  C4'  DT A  15     4442   4097   2917    432    336    533       C  
+ATOM    462  O4'  DT A  15     -13.043  -3.547  12.479  1.00 28.76           O  
+ANISOU  462  O4'  DT A  15     4425   3821   2682    619    519    581       O  
+ATOM    463  C3'  DT A  15     -13.778  -2.841  14.591  1.00 30.31           C  
+ANISOU  463  C3'  DT A  15     4304   4306   2905    334    404    419       C  
+ATOM    464  O3'  DT A  15     -12.711  -2.676  15.460  1.00 31.41           O  
+ANISOU  464  O3'  DT A  15     4318   4670   2949    152    313    264       O  
+ATOM    465  C2'  DT A  15     -13.935  -1.712  13.588  1.00 29.27           C  
+ANISOU  465  C2'  DT A  15     4302   4084   2736    563    512    310       C  
+ATOM    466  C1'  DT A  15     -12.963  -2.153  12.519  1.00 27.74           C  
+ANISOU  466  C1'  DT A  15     4169   3700   2671    582    699    447       C  
+ATOM    467  N1   DT A  15     -13.195  -1.673  11.142  1.00 27.42           N  
+ANISOU  467  N1   DT A  15     4080   3590   2748    619    804    360       N  
+ATOM    468  C2   DT A  15     -12.094  -1.599  10.303  1.00 26.88           C  
+ANISOU  468  C2   DT A  15     3935   3537   2739    466    623    156       C  
+ATOM    469  O2   DT A  15     -10.950  -1.845  10.684  1.00 28.04           O  
+ANISOU  469  O2   DT A  15     4075   3857   2720    252    351   -197       O  
+ATOM    470  N3   DT A  15     -12.372  -1.234   9.042  1.00 27.53           N  
+ANISOU  470  N3   DT A  15     4252   3392   2815    490    564    410       N  
+ATOM    471  C4   DT A  15     -13.616  -0.965   8.524  1.00 27.03           C  
+ANISOU  471  C4   DT A  15     4107   3368   2797    550    731    488       C  
+ATOM    472  O4   DT A  15     -13.759  -0.671   7.330  1.00 26.92           O  
+ANISOU  472  O4   DT A  15     4282   3186   2761    820    735    505       O  
+ATOM    473  C5   DT A  15     -14.727  -1.129   9.427  1.00 27.82           C  
+ANISOU  473  C5   DT A  15     4131   3548   2891    533    644    565       C  
+ATOM    474  C7   DT A  15     -16.095  -0.855   8.939  1.00 29.29           C  
+ANISOU  474  C7   DT A  15     4199   3882   3047    444    582    657       C  
+ATOM    475  C6   DT A  15     -14.468  -1.452  10.687  1.00 27.67           C  
+ANISOU  475  C6   DT A  15     4120   3620   2775    679    770    294       C  
+ATOM    476  H5'  DT A  15     -14.511  -5.550  12.798  1.00 38.05           H  
+ATOM    477 H5''  DT A  15     -14.914  -5.406  14.319  1.00 38.05           H  
+ATOM    478  H4'  DT A  15     -12.776  -4.558  14.154  1.00 36.19           H  
+ATOM    479  H3'  DT A  15     -14.617  -2.922  15.071  1.00 36.38           H  
+ATOM    480  H2'  DT A  15     -14.842  -1.656  13.249  1.00 35.14           H  
+ATOM    481 H2''  DT A  15     -13.687  -0.855  13.969  1.00 35.14           H  
+ATOM    482  H1'  DT A  15     -12.089  -1.838  12.797  1.00 33.30           H  
+ATOM    483  H3   DT A  15     -11.705  -1.162   8.504  1.00 33.04           H  
+ATOM    484  H71  DT A  15     -16.730  -1.332   9.496  1.00 35.16           H  
+ATOM    485  H72  DT A  15     -16.263   0.099   8.989  1.00 35.16           H  
+ATOM    486  H73  DT A  15     -16.170  -1.156   8.021  1.00 35.16           H  
+ATOM    487  H6   DT A  15     -15.177  -1.530  11.284  1.00 33.22           H  
+ATOM    488  P    DG A  16     -12.908  -2.048  16.923  1.00 33.43           P  
+ANISOU  488  P    DG A  16     4872   4848   2982    108    387    109       P  
+ATOM    489  OP1  DG A  16     -13.945  -1.020  16.845  1.00 33.75           O  
+ANISOU  489  OP1  DG A  16     4961   4896   2966     61    128    239       O  
+ATOM    490  OP2  DG A  16     -11.554  -1.730  17.405  1.00 34.58           O1-
+ANISOU  490  OP2  DG A  16     5034   4923   3184    292    394     -4       O1-
+ATOM    491  O5'  DG A  16     -13.526  -3.233  17.792  1.00 31.80           O  
+ANISOU  491  O5'  DG A  16     4547   4677   2857    300    514    -31       O  
+ATOM    492  C5'  DG A  16     -12.715  -4.250  18.385  1.00 31.36           C  
+ANISOU  492  C5'  DG A  16     4533   4638   2743    290    706   -100       C  
+ATOM    493  C4'  DG A  16     -13.566  -5.446  18.679  1.00 31.11           C  
+ANISOU  493  C4'  DG A  16     4511   4594   2717    267    641    -23       C  
+ATOM    494  O4'  DG A  16     -14.004  -6.070  17.466  1.00 29.93           O  
+ANISOU  494  O4'  DG A  16     4387   4380   2605    346    645     61       O  
+ATOM    495  C3'  DG A  16     -12.915  -6.562  19.462  1.00 32.11           C  
+ANISOU  495  C3'  DG A  16     4797   4697   2704    204    593    129       C  
+ATOM    496  O3'  DG A  16     -13.932  -7.287  20.143  1.00 34.99           O  
+ANISOU  496  O3'  DG A  16     5300   5072   2922    208    682    144       O  
+ATOM    497  C2'  DG A  16     -12.272  -7.378  18.366  1.00 30.12           C  
+ANISOU  497  C2'  DG A  16     4504   4378   2562    314    477     80       C  
+ATOM    498  C1'  DG A  16     -13.347  -7.336  17.299  1.00 28.96           C  
+ANISOU  498  C1'  DG A  16     4182   4211   2610    365    455     45       C  
+ATOM    499  N9   DG A  16     -12.894  -7.391  15.931  1.00 27.06           N  
+ANISOU  499  N9   DG A  16     3859   3882   2541    322    275     94       N  
+ATOM    500  C8   DG A  16     -13.528  -8.004  14.894  1.00 26.53           C  
+ANISOU  500  C8   DG A  16     3718   3689   2675    220    285    105       C  
+ATOM    501  N7   DG A  16     -12.935  -7.884  13.769  1.00 25.82           N  
+ANISOU  501  N7   DG A  16     3699   3607   2505    134    107    249       N  
+ATOM    502  C5   DG A  16     -11.883  -7.037  14.009  1.00 24.76           C  
+ANISOU  502  C5   DG A  16     3563   3559   2284    310     71    114       C  
+ATOM    503  C6   DG A  16     -10.931  -6.512  13.119  1.00 23.93           C  
+ANISOU  503  C6   DG A  16     3529   3401   2161    278    -82    226       C  
+ATOM    504  O6   DG A  16     -10.865  -6.633  11.888  1.00 23.98           O  
+ANISOU  504  O6   DG A  16     3594   3338   2179    322   -143     38       O  
+ATOM    505  N1   DG A  16     -10.024  -5.723  13.781  1.00 23.21           N  
+ANISOU  505  N1   DG A  16     3503   3290   2027    227    -89    139       N  
+ATOM    506  C2   DG A  16     -10.036  -5.469  15.121  1.00 24.57           C  
+ANISOU  506  C2   DG A  16     3542   3662   2131    432    -22     36       C  
+ATOM    507  N2   DG A  16      -9.081  -4.686  15.557  1.00 25.47           N  
+ANISOU  507  N2   DG A  16     3666   3940   2070    432   -129   -144       N  
+ATOM    508  N3   DG A  16     -10.932  -5.928  15.943  1.00 25.49           N  
+ANISOU  508  N3   DG A  16     3687   3861   2136    289     39    -48       N  
+ATOM    509  C4   DG A  16     -11.822  -6.711  15.335  1.00 25.61           C  
+ANISOU  509  C4   DG A  16     3615   3790   2324    173     94     66       C  
+ATOM    510  H5'  DG A  16     -12.323  -3.917  19.207  1.00 37.64           H  
+ATOM    511 H5''  DG A  16     -12.004  -4.497  17.774  1.00 37.64           H  
+ATOM    512  H4'  DG A  16     -14.337  -5.124  19.171  1.00 37.35           H  
+ATOM    513  H3'  DG A  16     -12.241  -6.237  20.079  1.00 38.54           H  
+ATOM    514  H2'  DG A  16     -11.446  -6.974  18.058  1.00 36.16           H  
+ATOM    515 H2''  DG A  16     -12.090  -8.286  18.656  1.00 36.16           H  
+ATOM    516  H1'  DG A  16     -13.944  -8.085  17.455  1.00 34.76           H  
+ATOM    517  H8   DG A  16     -14.326  -8.471  14.996  1.00 31.85           H  
+ATOM    518  H1   DG A  16      -9.400  -5.360  13.314  1.00 27.86           H  
+ATOM    519  H21  DG A  16      -9.044  -4.475  16.390  1.00 30.57           H  
+ATOM    520  H22  DG A  16      -8.489  -4.384  15.010  1.00 30.57           H  
+ATOM    521  P    DG A  17     -13.601  -8.599  21.002  1.00 37.53           P  
+ANISOU  521  P    DG A  17     5725   5485   3052      6    779    449       P  
+ATOM    522  OP1  DG A  17     -14.652  -8.707  22.015  1.00 39.20           O  
+ANISOU  522  OP1  DG A  17     5945   5624   3325    -35    944    424       O  
+ATOM    523  OP2  DG A  17     -12.201  -8.455  21.431  1.00 38.43           O1-
+ANISOU  523  OP2  DG A  17     6037   5636   2930    146    561    490       O1-
+ATOM    524  O5'  DG A  17     -13.587  -9.791  19.920  1.00 35.97           O  
+ANISOU  524  O5'  DG A  17     5058   5332   3276   -153    693    527       O  
+ATOM    525  C5'  DG A  17     -14.773 -10.230  19.365  1.00 34.72           C  
+ANISOU  525  C5'  DG A  17     4569   5190   3434    -26    762    504       C  
+ATOM    526  C4'  DG A  17     -14.531 -11.243  18.287  1.00 33.54           C  
+ANISOU  526  C4'  DG A  17     4290   4912   3541    -99    689    542       C  
+ATOM    527  O4'  DG A  17     -13.813 -10.608  17.189  1.00 31.42           O  
+ANISOU  527  O4'  DG A  17     3948   4532   3457   -167    536    534       O  
+ATOM    528  C3'  DG A  17     -13.697 -12.443  18.707  1.00 35.05           C  
+ANISOU  528  C3'  DG A  17     4585   5015   3717    -27    713    532       C  
+ATOM    529  O3'  DG A  17     -14.251 -13.621  18.141  1.00 39.20           O  
+ANISOU  529  O3'  DG A  17     5307   5436   4150    -26    918    746       O  
+ATOM    530  C2'  DG A  17     -12.376 -12.128  18.100  1.00 32.28           C  
+ANISOU  530  C2'  DG A  17     4220   4620   3427     26    597    469       C  
+ATOM    531  C1'  DG A  17     -12.825 -11.495  16.780  1.00 29.31           C  
+ANISOU  531  C1'  DG A  17     3759   4180   3197   -200    434    432       C  
+ATOM    532  N9   DG A  17     -11.792 -10.796  16.061  1.00 26.17           N  
+ANISOU  532  N9   DG A  17     3589   3555   2798   -316    148    271       N  
+ATOM    533  C8   DG A  17     -10.769 -10.070  16.592  1.00 25.26           C  
+ANISOU  533  C8   DG A  17     3470   3453   2674   -242    142    259       C  
+ATOM    534  N7   DG A  17      -9.955  -9.575  15.689  1.00 25.06           N  
+ANISOU  534  N7   DG A  17     3615   3442   2465   -340     59    212       N  
+ATOM    535  C5   DG A  17     -10.467 -10.024  14.476  1.00 24.50           C  
+ANISOU  535  C5   DG A  17     3579   3228   2502   -130   -106    216       C  
+ATOM    536  C6   DG A  17     -10.008  -9.817  13.156  1.00 24.17           C  
+ANISOU  536  C6   DG A  17     3520   3056   2607    -10    -75    339       C  
+ATOM    537  O6   DG A  17      -9.035  -9.148  12.783  1.00 24.09           O  
+ANISOU  537  O6   DG A  17     3533   3024   2594     72   -189    373       O  
+ATOM    538  N1   DG A  17     -10.836 -10.426  12.231  1.00 24.38           N  
+ANISOU  538  N1   DG A  17     3475   3078   2711     -6    -40    255       N  
+ATOM    539  C2   DG A  17     -11.944 -11.165  12.508  1.00 25.00           C  
+ANISOU  539  C2   DG A  17     3579   3128   2792     84   -199    142       C  
+ATOM    540  N2   DG A  17     -12.581 -11.698  11.453  1.00 26.60           N  
+ANISOU  540  N2   DG A  17     3796   3305   3006   -196   -200    106       N  
+ATOM    541  N3   DG A  17     -12.392 -11.392  13.746  1.00 25.82           N  
+ANISOU  541  N3   DG A  17     3690   3304   2816    -43     64     97       N  
+ATOM    542  C4   DG A  17     -11.592 -10.804  14.679  1.00 25.29           C  
+ANISOU  542  C4   DG A  17     3630   3328   2652   -165    -80    188       C  
+ATOM    543  H5'  DG A  17     -15.247  -9.472  18.988  1.00 41.68           H  
+ATOM    544 H5''  DG A  17     -15.319 -10.630  20.060  1.00 41.68           H  
+ATOM    545  H4'  DG A  17     -15.381 -11.568  17.954  1.00 40.26           H  
+ATOM    546  H3'  DG A  17     -13.633 -12.510  19.672  1.00 42.07           H  
+ATOM    547  H2'  DG A  17     -11.867 -11.507  18.644  1.00 38.75           H  
+ATOM    548 H2''  DG A  17     -11.846 -12.928  17.955  1.00 38.75           H  
+ATOM    549  H1'  DG A  17     -13.179 -12.159  16.168  1.00 35.18           H  
+ATOM    550  H8   DG A  17     -10.658  -9.938  17.506  1.00 30.32           H  
+ATOM    551  H1   DG A  17     -10.630 -10.328  11.401  1.00 29.27           H  
+ATOM    552  H21  DG A  17     -13.278 -12.187  11.574  1.00 31.93           H  
+ATOM    553  H22  DG A  17     -12.291 -11.551  10.657  1.00 31.93           H  
+ATOM    554  P    DG A  18     -14.124 -15.063  18.832  1.00 41.86           P  
+ANISOU  554  P    DG A  18     5815   5672   4418    -10    978    989       P  
+ATOM    555  OP1  DG A  18     -14.918 -15.917  17.917  1.00 42.60           O  
+ANISOU  555  OP1  DG A  18     5879   5793   4515    -86    871    955       O  
+ATOM    556  OP2  DG A  18     -14.468 -14.946  20.278  1.00 42.80           O1-
+ANISOU  556  OP2  DG A  18     6112   5778   4370    183    862   1206       O1-
+ATOM    557  O5'  DG A  18     -12.568 -15.466  18.705  1.00 40.28           O  
+ANISOU  557  O5'  DG A  18     5469   5375   4460    -21    856   1036       O  
+ATOM    558  C5'  DG A  18     -11.963 -15.630  17.409  1.00 37.93           C  
+ANISOU  558  C5'  DG A  18     4955   5106   4350    -96    758   1030       C  
+ATOM    559  C4'  DG A  18     -12.233 -17.012  16.867  1.00 35.90           C  
+ANISOU  559  C4'  DG A  18     4505   4855   4280    -99    651    888       C  
+ATOM    560  O4'  DG A  18     -11.714 -17.097  15.535  1.00 34.71           O  
+ANISOU  560  O4'  DG A  18     4359   4690   4138    -24    519    679       O  
+ATOM    561  C3'  DG A  18     -11.594 -18.159  17.650  1.00 35.86           C  
+ANISOU  561  C3'  DG A  18     4452   4776   4396   -230    704    931       C  
+ATOM    562  O3'  DG A  18     -12.524 -19.269  17.675  1.00 38.28           O  
+ANISOU  562  O3'  DG A  18     4820   4938   4786   -297    925   1021       O  
+ATOM    563  C2'  DG A  18     -10.304 -18.428  16.858  1.00 34.25           C  
+ANISOU  563  C2'  DG A  18     4296   4583   4136    -39    434    830       C  
+ATOM    564  C1'  DG A  18     -10.739 -18.119  15.436  1.00 32.78           C  
+ANISOU  564  C1'  DG A  18     4135   4384   3934    -35    380    734       C  
+ATOM    565  N9   DG A  18      -9.721 -17.646  14.488  1.00 29.77           N  
+ANISOU  565  N9   DG A  18     3862   3920   3532     28    206    605       N  
+ATOM    566  C8   DG A  18      -9.769 -17.850  13.135  1.00 29.08           C  
+ANISOU  566  C8   DG A  18     3829   3830   3390      8    111    475       C  
+ATOM    567  N7   DG A  18      -8.815 -17.268  12.468  1.00 27.78           N  
+ANISOU  567  N7   DG A  18     3634   3698   3222     27    105    496       N  
+ATOM    568  C5   DG A  18      -8.090 -16.619  13.436  1.00 26.53           C  
+ANISOU  568  C5   DG A  18     3485   3538   3057     67     94    456       C  
+ATOM    569  C6   DG A  18      -6.952 -15.830  13.316  1.00 26.06           C  
+ANISOU  569  C6   DG A  18     3520   3532   2852    152    171    358       C  
+ATOM    570  O6   DG A  18      -6.339 -15.495  12.308  1.00 26.24           O  
+ANISOU  570  O6   DG A  18     3519   3700   2750    226    -33    410       O  
+ATOM    571  N1   DG A  18      -6.532 -15.350  14.544  1.00 25.25           N  
+ANISOU  571  N1   DG A  18     3416   3429   2748    270    141    401       N  
+ATOM    572  C2   DG A  18      -7.166 -15.574  15.746  1.00 26.84           C  
+ANISOU  572  C2   DG A  18     3705   3711   2784    180    -10    464       C  
+ATOM    573  N2   DG A  18      -6.559 -15.026  16.809  1.00 27.59           N  
+ANISOU  573  N2   DG A  18     3818   3970   2696    241     46    498       N  
+ATOM    574  N3   DG A  18      -8.207 -16.338  15.893  1.00 26.83           N  
+ANISOU  574  N3   DG A  18     3702   3566   2924    142    113    633       N  
+ATOM    575  C4   DG A  18      -8.641 -16.824  14.701  1.00 27.12           C  
+ANISOU  575  C4   DG A  18     3543   3598   3162     25    111    576       C  
+ATOM    576  H5'  DG A  18     -11.005 -15.496  17.483  1.00 45.53           H  
+ATOM    577 H5''  DG A  18     -12.328 -14.970  16.799  1.00 45.53           H  
+ATOM    578  H4'  DG A  18     -13.191 -17.165  16.842  1.00 43.09           H  
+ATOM    579  H3'  DG A  18     -11.348 -17.908  18.554  1.00 43.04           H  
+ATOM    580  H2'  DG A  18      -9.584 -17.844  17.143  1.00 41.12           H  
+ATOM    581 H2''  DG A  18     -10.018 -19.351  16.948  1.00 41.12           H  
+ATOM    582  H1'  DG A  18     -11.103 -18.946  15.083  1.00 39.34           H  
+ATOM    583  H8   DG A  18     -10.429 -18.363  12.726  1.00 34.91           H  
+ATOM    584  H1   DG A  18      -5.817 -14.872  14.558  1.00 30.31           H  
+ATOM    585  H21  DG A  18      -6.857 -15.177  17.601  1.00 33.12           H  
+ATOM    586  H22  DG A  18      -5.870 -14.522  16.698  1.00 33.12           H  
+ATOM    587  P    DG A  19     -12.165 -20.705  18.287  1.00 40.47           P  
+ANISOU  587  P    DG A  19     5222   5078   5075   -425   1124   1154       P  
+ATOM    588  OP1  DG A  19     -13.471 -21.384  18.590  1.00 41.20           O  
+ANISOU  588  OP1  DG A  19     5226   5211   5218   -335   1120   1101       O  
+ATOM    589  OP2  DG A  19     -11.102 -20.483  19.288  1.00 40.41           O1-
+ANISOU  589  OP2  DG A  19     5246   5057   5053   -450   1225   1246       O1-
+ATOM    590  O5'  DG A  19     -11.435 -21.473  17.129  1.00 39.89           O  
+ANISOU  590  O5'  DG A  19     5342   4730   5084   -695    848   1245       O  
+ATOM    591  C5'  DG A  19     -12.151 -21.864  16.024  1.00 38.78           C  
+ANISOU  591  C5'  DG A  19     5120   4490   5126   -916    477   1172       C  
+ATOM    592  C4'  DG A  19     -11.227 -22.450  14.986  1.00 37.70           C  
+ANISOU  592  C4'  DG A  19     4953   4266   5105  -1026    123   1094       C  
+ATOM    593  O4'  DG A  19     -10.308 -21.437  14.521  1.00 35.46           O  
+ANISOU  593  O4'  DG A  19     4613   4021   4838   -985     42   1042       O  
+ATOM    594  C3'  DG A  19     -10.354 -23.600  15.519  1.00 38.66           C  
+ANISOU  594  C3'  DG A  19     5177   4222   5290  -1106   -131   1072       C  
+ATOM    595  O3'  DG A  19     -10.540 -24.762  14.723  1.00 42.60           O  
+ANISOU  595  O3'  DG A  19     5878   4525   5780  -1193   -368    952       O  
+ATOM    596  C2'  DG A  19      -8.917 -23.045  15.429  1.00 36.18           C  
+ANISOU  596  C2'  DG A  19     4856   3932   4958  -1049   -159   1053       C  
+ATOM    597  C1'  DG A  19      -9.044 -22.023  14.336  1.00 34.28           C  
+ANISOU  597  C1'  DG A  19     4610   3817   4597   -874    -48    935       C  
+ATOM    598  N9   DG A  19      -8.015 -21.007  14.390  1.00 30.61           N  
+ANISOU  598  N9   DG A  19     4168   3500   3963   -731    -45    748       N  
+ATOM    599  C8   DG A  19      -7.460 -20.417  15.516  1.00 29.10           C  
+ANISOU  599  C8   DG A  19     4027   3371   3658   -682   -101    696       C  
+ATOM    600  N7   DG A  19      -6.537 -19.542  15.262  1.00 27.57           N  
+ANISOU  600  N7   DG A  19     3922   3126   3428   -594   -244    568       N  
+ATOM    601  C5   DG A  19      -6.473 -19.530  13.870  1.00 26.77           C  
+ANISOU  601  C5   DG A  19     3807   3047   3316   -647   -195    538       C  
+ATOM    602  C6   DG A  19      -5.608 -18.805  13.023  1.00 25.38           C  
+ANISOU  602  C6   DG A  19     3669   2975   3000   -501   -209    501       C  
+ATOM    603  O6   DG A  19      -4.761 -17.970  13.306  1.00 25.63           O  
+ANISOU  603  O6   DG A  19     3887   3120   2732   -254   -345    487       O  
+ATOM    604  N1   DG A  19      -5.864 -19.089  11.667  1.00 24.41           N  
+ANISOU  604  N1   DG A  19     3366   2918   2992   -535   -262    554       N  
+ATOM    605  C2   DG A  19      -6.777 -20.031  11.224  1.00 25.11           C  
+ANISOU  605  C2   DG A  19     3581   2797   3162   -550   -235    517       C  
+ATOM    606  N2   DG A  19      -6.888 -20.179   9.871  1.00 25.53           N  
+ANISOU  606  N2   DG A  19     3797   2681   3222   -603   -270    410       N  
+ATOM    607  N3   DG A  19      -7.579 -20.715  12.029  1.00 26.89           N  
+ANISOU  607  N3   DG A  19     3801   2984   3432   -481   -135    456       N  
+ATOM    608  C4   DG A  19      -7.357 -20.447  13.323  1.00 28.34           C  
+ANISOU  608  C4   DG A  19     4060   3147   3561   -628    -94    725       C  
+ATOM    609  H5'  DG A  19     -12.611 -21.096  15.650  1.00 46.55           H  
+ATOM    610 H5''  DG A  19     -12.807 -22.529  16.285  1.00 46.55           H  
+ATOM    611  H4'  DG A  19     -11.743 -22.757  14.224  1.00 45.25           H  
+ATOM    612  H3'  DG A  19     -10.569 -23.781  16.447  1.00 46.40           H  
+ATOM    613  H2'  DG A  19      -8.642 -22.638  16.265  1.00 43.43           H  
+ATOM    614 H2''  DG A  19      -8.283 -23.741  15.192  1.00 43.43           H  
+ATOM    615  H1'  DG A  19      -9.016 -22.443  13.462  1.00 41.14           H  
+ATOM    616  H8   DG A  19      -7.728 -20.630  16.381  1.00 34.93           H  
+ATOM    617  H1   DG A  19      -5.424 -18.647  11.074  1.00 29.31           H  
+ATOM    618  H21  DG A  19      -7.477 -20.713   9.544  1.00 30.65           H  
+ATOM    619  H22  DG A  19      -6.369 -19.737   9.346  1.00 30.65           H  
+ATOM    620  P    DT A  20     -10.731 -26.192  15.411  1.00 46.39           P  
+ANISOU  620  P    DT A  20     6665   4725   6237  -1257   -581    755       P  
+ATOM    621  OP1  DT A  20     -10.994 -27.100  14.276  1.00 47.27           O  
+ANISOU  621  OP1  DT A  20     6788   4896   6277   -982   -833    618       O  
+ATOM    622  OP2  DT A  20     -11.611 -26.011  16.611  1.00 46.79           O1-
+ANISOU  622  OP2  DT A  20     6882   4644   6252  -1210   -549    868       O1-
+ATOM    623  O5'  DT A  20      -9.292 -26.555  16.006  1.00 47.27           O  
+ANISOU  623  O5'  DT A  20     6836   4728   6398  -1459   -635    889       O  
+ATOM    624  C5'  DT A  20      -9.174 -27.353  17.145  1.00 47.91           C  
+ANISOU  624  C5'  DT A  20     6984   4718   6502  -1577   -562   1038       C  
+ATOM    625  C4'  DT A  20      -7.728 -27.617  17.454  1.00 49.10           C  
+ANISOU  625  C4'  DT A  20     7278   4806   6572  -1397   -469   1187       C  
+ATOM    626  O4'  DT A  20      -7.116 -28.359  16.365  1.00 51.05           O  
+ANISOU  626  O4'  DT A  20     7623   4966   6806  -1346   -460   1145       O  
+ATOM    627  C3'  DT A  20      -6.893 -26.354  17.603  1.00 48.53           C  
+ANISOU  627  C3'  DT A  20     7218   4806   6416  -1132   -377   1336       C  
+ATOM    628  O3'  DT A  20      -6.976 -25.904  18.936  1.00 46.11           O  
+ANISOU  628  O3'  DT A  20     6832   4740   5948   -794   -191   1524       O  
+ATOM    629  C2'  DT A  20      -5.497 -26.829  17.213  1.00 50.63           C  
+ANISOU  629  C2'  DT A  20     7556   4977   6705  -1144   -440   1245       C  
+ATOM    630  C1'  DT A  20      -5.769 -27.935  16.189  1.00 52.81           C  
+ANISOU  630  C1'  DT A  20     7909   5201   6954  -1080   -481   1133       C  
+ATOM    631  N1   DT A  20      -5.608 -27.497  14.784  1.00 56.33           N  
+ANISOU  631  N1   DT A  20     8507   5570   7328   -733   -554   1007       N  
+ATOM    632  C2   DT A  20      -4.379 -27.650  14.159  1.00 58.45           C  
+ANISOU  632  C2   DT A  20     8822   5874   7513   -492   -573    934       C  
+ATOM    633  O2   DT A  20      -3.390 -28.144  14.706  1.00 59.47           O  
+ANISOU  633  O2   DT A  20     8941   6074   7582   -436   -557    862       O  
+ATOM    634  N3   DT A  20      -4.350 -27.214  12.872  1.00 59.08           N  
+ANISOU  634  N3   DT A  20     8944   5917   7588   -423   -593    956       N  
+ATOM    635  C4   DT A  20      -5.389 -26.654  12.160  1.00 59.57           C  
+ANISOU  635  C4   DT A  20     9067   5953   7615   -437   -643    959       C  
+ATOM    636  O4   DT A  20      -5.252 -26.295  11.008  1.00 60.51           O  
+ANISOU  636  O4   DT A  20     9213   6106   7674   -410   -678    979       O  
+ATOM    637  C5   DT A  20      -6.647 -26.519  12.871  1.00 58.66           C  
+ANISOU  637  C5   DT A  20     8969   5757   7562   -522   -634    926       C  
+ATOM    638  C7   DT A  20      -7.847 -25.915  12.206  1.00 58.49           C  
+ANISOU  638  C7   DT A  20     8972   5680   7570   -432   -658    906       C  
+ATOM    639  C6   DT A  20      -6.693 -26.938  14.128  1.00 57.56           C  
+ANISOU  639  C6   DT A  20     8769   5641   7460   -653   -600    938       C  
+ATOM    640  H5'  DT A  20      -9.629 -28.197  16.994  1.00 57.51           H  
+ATOM    641 H5''  DT A  20      -9.586 -26.902  17.898  1.00 57.51           H  
+ATOM    642  H4'  DT A  20      -7.664 -28.153  18.260  1.00 58.93           H  
+ATOM    643  H3'  DT A  20      -7.176 -25.657  16.991  1.00 58.25           H  
+ATOM    644  H2'  DT A  20      -4.981 -26.108  16.819  1.00 60.77           H  
+ATOM    645 H2''  DT A  20      -5.019 -27.176  17.982  1.00 60.77           H  
+ATOM    646  H1'  DT A  20      -5.175 -28.679  16.374  1.00 63.38           H  
+ATOM    647  H3   DT A  20      -3.602 -27.297  12.456  1.00 70.91           H  
+ATOM    648  H71  DT A  20      -8.561 -26.572  12.186  1.00 70.20           H  
+ATOM    649  H72  DT A  20      -8.128 -25.135  12.709  1.00 70.20           H  
+ATOM    650  H73  DT A  20      -7.610 -25.657  11.301  1.00 70.20           H  
+ATOM    651  H6   DT A  20      -7.493 -26.853  14.593  1.00 69.08           H  
+ATOM    652  P    DT A  21      -6.991 -24.361  19.338  1.00 44.52           P  
+ANISOU  652  P    DT A  21     6526   4874   5515   -389    -26   1584       P  
+ATOM    653  OP1  DT A  21      -6.978 -24.480  20.843  1.00 46.96           O1-
+ANISOU  653  OP1  DT A  21     6906   5366   5569   -299    -56   1415       O1-
+ATOM    654  OP2  DT A  21      -8.063 -23.665  18.597  1.00 45.01           O  
+ANISOU  654  OP2  DT A  21     6453   5120   5527   -380   -184   1385       O  
+ATOM    655  O5'  DT A  21      -5.559 -23.844  18.879  1.00 41.34           O  
+ANISOU  655  O5'  DT A  21     6025   4351   5330   -192    -65   1533       O  
+ATOM    656  C5'  DT A  21      -4.441 -24.162  19.649  1.00 40.00           C  
+ANISOU  656  C5'  DT A  21     5857   4133   5208    -97     41   1211       C  
+ATOM    657  C4'  DT A  21      -3.582 -22.945  19.860  1.00 38.28           C  
+ANISOU  657  C4'  DT A  21     5581   3885   5081    -19     69    859       C  
+ATOM    658  O4'  DT A  21      -2.934 -22.595  18.599  1.00 37.39           O  
+ANISOU  658  O4'  DT A  21     5438   3649   5120     65     46    763       O  
+ATOM    659  C3'  DT A  21      -4.327 -21.696  20.310  1.00 37.37           C  
+ANISOU  659  C3'  DT A  21     5360   3994   4845      3    130    725       C  
+ATOM    660  O3'  DT A  21      -3.492 -20.950  21.254  1.00 37.46           O  
+ANISOU  660  O3'  DT A  21     5375   4394   4465    111    199    688       O  
+ATOM    661  C2'  DT A  21      -4.576 -20.961  18.981  1.00 36.08           C  
+ANISOU  661  C2'  DT A  21     5195   3551   4961   -224    193    729       C  
+ATOM    662  C1'  DT A  21      -3.347 -21.312  18.146  1.00 35.89           C  
+ANISOU  662  C1'  DT A  21     5195   3330   5111   -103    190    710       C  
+ATOM    663  N1   DT A  21      -3.566 -21.384  16.620  1.00 34.75           N  
+ANISOU  663  N1   DT A  21     4973   2999   5232    -72    279    721       N  
+ATOM    664  C2   DT A  21      -2.880 -20.538  15.767  1.00 34.74           C  
+ANISOU  664  C2   DT A  21     5029   2834   5336     91    131    652       C  
+ATOM    665  O2   DT A  21      -2.156 -19.688  16.117  1.00 35.82           O  
+ANISOU  665  O2   DT A  21     5261   2936   5414    410     36    580       O  
+ATOM    666  N3   DT A  21      -3.135 -20.698  14.458  1.00 34.86           N  
+ANISOU  666  N3   DT A  21     5046   2816   5384    102    239    605       N  
+ATOM    667  C4   DT A  21      -3.927 -21.639  13.876  1.00 35.32           C  
+ANISOU  667  C4   DT A  21     5107   2919   5393    251    266    710       C  
+ATOM    668  O4   DT A  21      -4.083 -21.681  12.661  1.00 36.17           O  
+ANISOU  668  O4   DT A  21     5292   3014   5436    392    316    634       O  
+ATOM    669  C5   DT A  21      -4.603 -22.512  14.791  1.00 35.18           C  
+ANISOU  669  C5   DT A  21     5074   2969   5326     27    374    814       C  
+ATOM    670  C7   DT A  21      -5.499 -23.578  14.274  1.00 35.75           C  
+ANISOU  670  C7   DT A  21     5294   2984   5305   -150    424    967       C  
+ATOM    671  C6   DT A  21      -4.382 -22.348  16.102  1.00 34.87           C  
+ANISOU  671  C6   DT A  21     4982   2986   5281    -11    392    766       C  
+ATOM    672  H5'  DT A  21      -3.923 -24.846  19.196  1.00 48.01           H  
+ATOM    673 H5''  DT A  21      -4.730 -24.503  20.510  1.00 48.01           H  
+ATOM    674  H4'  DT A  21      -2.899 -23.145  20.519  1.00 45.95           H  
+ATOM    675  H3'  DT A  21      -5.181 -21.907  20.720  1.00 44.86           H  
+ATOM    676  H2'  DT A  21      -5.388 -21.276  18.555  1.00 43.30           H  
+ATOM    677 H2''  DT A  21      -4.642 -20.003  19.119  1.00 43.30           H  
+ATOM    678  H1'  DT A  21      -2.662 -20.646  18.313  1.00 43.08           H  
+ATOM    679  H3   DT A  21      -2.754 -20.140  13.926  1.00 41.84           H  
+ATOM    680  H71  DT A  21      -5.559 -24.287  14.934  1.00 42.91           H  
+ATOM    681  H72  DT A  21      -6.378 -23.201  14.112  1.00 42.91           H  
+ATOM    682  H73  DT A  21      -5.131 -23.926  13.447  1.00 42.91           H  
+ATOM    683  H6   DT A  21      -4.809 -22.924  16.694  1.00 41.86           H  
+ATOM    684  P    DG A  22      -4.102 -19.917  22.321  1.00 36.86           P  
+ANISOU  684  P    DG A  22     5243   4686   4075     73     88    820       P  
+ATOM    685  OP1  DG A  22      -4.003 -20.568  23.638  1.00 38.05           O  
+ANISOU  685  OP1  DG A  22     5375   4874   4207    -81     98    984       O  
+ATOM    686  OP2  DG A  22      -5.397 -19.412  21.856  1.00 36.35           O1-
+ANISOU  686  OP2  DG A  22     4909   4854   4048    142    189    818       O1-
+ATOM    687  O5'  DG A  22      -2.995 -18.773  22.313  1.00 32.93           O  
+ANISOU  687  O5'  DG A  22     4736   4287   3487    174     12    828       O  
+ATOM    688  C5'  DG A  22      -2.676 -18.050  21.157  1.00 30.68           C  
+ANISOU  688  C5'  DG A  22     4441   4091   3124    216    269    660       C  
+ATOM    689  C4'  DG A  22      -1.922 -16.837  21.564  1.00 28.44           C  
+ANISOU  689  C4'  DG A  22     4125   3944   2738    598     89    400       C  
+ATOM    690  O4'  DG A  22      -1.057 -16.434  20.476  1.00 27.22           O  
+ANISOU  690  O4'  DG A  22     4059   3875   2407    650   -114    167       O  
+ATOM    691  C3'  DG A  22      -2.766 -15.619  21.912  1.00 27.75           C  
+ANISOU  691  C3'  DG A  22     3917   4074   2553    614    156    214       C  
+ATOM    692  O3'  DG A  22      -2.119 -14.858  22.905  1.00 29.07           O  
+ANISOU  692  O3'  DG A  22     4194   4340   2512    806    224    331       O  
+ATOM    693  C2'  DG A  22      -2.851 -14.912  20.552  1.00 27.21           C  
+ANISOU  693  C2'  DG A  22     3849   3932   2556    490    188    231       C  
+ATOM    694  C1'  DG A  22      -1.491 -15.176  19.966  1.00 25.80           C  
+ANISOU  694  C1'  DG A  22     3836   3611   2356    478     48    169       C  
+ATOM    695  N9   DG A  22      -1.449 -15.276  18.517  1.00 24.68           N  
+ANISOU  695  N9   DG A  22     3624   3440   2312    371    -44     81       N  
+ATOM    696  C8   DG A  22      -0.466 -14.778  17.754  1.00 23.67           C  
+ANISOU  696  C8   DG A  22     3472   3166   2354    495    -38     96       C  
+ATOM    697  N7   DG A  22      -0.613 -15.039  16.492  1.00 23.26           N  
+ANISOU  697  N7   DG A  22     3460   3120   2259    226    -34    132       N  
+ATOM    698  C5   DG A  22      -1.741 -15.844  16.440  1.00 22.70           C  
+ANISOU  698  C5   DG A  22     3335   2958   2331     42     55    338       C  
+ATOM    699  C6   DG A  22      -2.387 -16.428  15.347  1.00 22.23           C  
+ANISOU  699  C6   DG A  22     3383   2735   2330     72    -70    488       C  
+ATOM    700  O6   DG A  22      -2.030 -16.451  14.140  1.00 22.44           O  
+ANISOU  700  O6   DG A  22     3556   2650   2318    -67    -74    353       O  
+ATOM    701  N1   DG A  22      -3.525 -17.122  15.721  1.00 23.39           N  
+ANISOU  701  N1   DG A  22     3574   2935   2377     38     99    526       N  
+ATOM    702  C2   DG A  22      -3.998 -17.247  16.992  1.00 23.88           C  
+ANISOU  702  C2   DG A  22     3434   3105   2534   -197    200    528       C  
+ATOM    703  N2   DG A  22      -5.088 -17.985  17.146  1.00 25.47           N  
+ANISOU  703  N2   DG A  22     3603   3369   2704    -77     85    504       N  
+ATOM    704  N3   DG A  22      -3.411 -16.699  18.026  1.00 24.41           N  
+ANISOU  704  N3   DG A  22     3526   3313   2434     12    107    382       N  
+ATOM    705  C4   DG A  22      -2.311 -15.961  17.673  1.00 23.47           C  
+ANISOU  705  C4   DG A  22     3388   3190   2341     25    -87    339       C  
+ATOM    706  H5'  DG A  22      -3.488 -17.794  20.693  1.00 36.82           H  
+ATOM    707 H5''  DG A  22      -2.132 -18.595  20.566  1.00 36.82           H  
+ATOM    708  H4'  DG A  22      -1.377 -17.048  22.339  1.00 34.14           H  
+ATOM    709  H3'  DG A  22      -3.654 -15.859  22.219  1.00 33.31           H  
+ATOM    710  H2'  DG A  22      -3.553 -15.292  20.000  1.00 32.66           H  
+ATOM    711 H2''  DG A  22      -3.012 -13.962  20.657  1.00 32.66           H  
+ATOM    712  H1'  DG A  22      -0.905 -14.461  20.261  1.00 30.97           H  
+ATOM    713  H8   DG A  22       0.251 -14.294  18.095  1.00 28.41           H  
+ATOM    714  H1   DG A  22      -3.972 -17.508  15.096  1.00 28.07           H  
+ATOM    715  H21  DG A  22      -5.417 -18.108  17.931  1.00 30.57           H  
+ATOM    716  H22  DG A  22      -5.467 -18.341  16.460  1.00 30.57           H  
+ATOM    717  P  A DG A  23      -2.795 -13.636  23.672  0.49 30.50           P  
+ANISOU  717  P  A DG A  23     4434   4458   2696    673    100    255       P  
+ATOM    718  P  B DG A  23      -2.828 -13.514  23.408  0.51 28.89           P  
+ANISOU  718  P  B DG A  23     4254   4386   2336    921    259    605       P  
+ATOM    719  OP1A DG A  23      -2.325 -13.571  25.066  0.49 30.93           O  
+ANISOU  719  OP1A DG A  23     4596   4386   2771    575     20    262       O  
+ATOM    720  OP1B DG A  23      -2.160 -13.202  24.694  0.51 27.61           O  
+ANISOU  720  OP1B DG A  23     3930   4354   2206    618    731    712       O  
+ATOM    721  OP2A DG A  23      -4.243 -13.625  23.386  0.49 30.85           O1-
+ANISOU  721  OP2A DG A  23     4479   4604   2639    639    -98    307       O1-
+ATOM    722  OP2B DG A  23      -4.301 -13.708  23.444  0.51 29.11           O1-
+ANISOU  722  OP2B DG A  23     4254   4609   2198    789    -18    684       O1-
+ATOM    723  O5'A DG A  23      -2.093 -12.407  22.983  0.49 29.93           O  
+ANISOU  723  O5'A DG A  23     4390   4324   2656    280   -276    -19       O  
+ATOM    724  O5'B DG A  23      -2.350 -12.414  22.367  0.51 27.63           O  
+ANISOU  724  O5'B DG A  23     4224   4010   2263   1084      2    614       O  
+ATOM    725  C5'A DG A  23      -2.781 -11.682  22.142  0.49 29.27           C  
+ANISOU  725  C5'A DG A  23     4354   4129   2638    -34   -379    -55       C  
+ATOM    726  C5'B DG A  23      -3.038 -11.221  22.160  0.51 26.40           C  
+ANISOU  726  C5'B DG A  23     4040   3653   2336    788    -83    214       C  
+ATOM    727  C4'A DG A  23      -1.876 -11.095  21.072  0.49 28.18           C  
+ANISOU  727  C4'A DG A  23     4147   3961   2597   -486   -682     -4       C  
+ATOM    728  C4'B DG A  23      -2.272 -10.408  21.151  0.51 24.33           C  
+ANISOU  728  C4'B DG A  23     3640   3217   2388    636   -535    208       C  
+ATOM    729  O4'A DG A  23      -1.789 -11.973  19.837  0.49 26.83           O  
+ANISOU  729  O4'A DG A  23     3840   3747   2606   -687   -790     -5       O  
+ATOM    730  O4'B DG A  23      -1.545 -11.320  20.266  0.51 24.28           O  
+ANISOU  730  O4'B DG A  23     3431   3196   2597    238   -383    184       O  
+ATOM    731  C3'A DG A  23      -2.432  -9.781  20.631  0.49 28.28           C  
+ANISOU  731  C3'A DG A  23     4034   3997   2713   -455   -735     -1       C  
+ATOM    732  C3'B DG A  23      -3.094  -9.517  20.242  0.51 25.11           C  
+ANISOU  732  C3'B DG A  23     3858   3210   2470    523   -520     84       C  
+ATOM    733  O3'A DG A  23      -1.488  -8.849  20.393  0.49 28.97           O  
+ANISOU  733  O3'A DG A  23     4060   4125   2822   -608   -816    172       O  
+ATOM    734  O3'B DG A  23      -3.305  -8.241  20.902  0.51 26.62           O  
+ANISOU  734  O3'B DG A  23     4327   3301   2487    776   -474   -200       O  
+ATOM    735  C2'A DG A  23      -3.149 -10.166  19.389  0.49 26.74           C  
+ANISOU  735  C2'A DG A  23     3661   3881   2619   -416   -786   -167       C  
+ATOM    736  C2'B DG A  23      -2.192  -9.403  19.023  0.51 23.48           C  
+ANISOU  736  C2'B DG A  23     3435   3056   2431    172   -503    152       C  
+ATOM    737  C1'A DG A  23      -2.256 -11.239  18.776  0.49 24.62           C  
+ANISOU  737  C1'A DG A  23     3333   3534   2487   -502   -645   -112       C  
+ATOM    738  C1'B DG A  23      -1.573 -10.802  18.930  0.51 22.88           C  
+ANISOU  738  C1'B DG A  23     3281   3007   2406     34   -396     72       C  
+ATOM    739  N9 A DG A  23      -2.962 -12.097  17.842  0.49 20.87           N  
+ANISOU  739  N9 A DG A  23     2829   2975   2125   -666   -493    -57       N  
+ATOM    740  N9 B DG A  23      -2.344 -11.637  17.993  0.51 21.17           N  
+ANISOU  740  N9 B DG A  23     2973   2875   2194    -36   -325    169       N  
+ATOM    741  C8 A DG A  23      -4.111 -12.804  18.052  0.49 19.92           C  
+ANISOU  741  C8 A DG A  23     2865   2619   2084   -742   -317     61       C  
+ATOM    742  C8 B DG A  23      -3.574 -12.194  18.182  0.51 20.98           C  
+ANISOU  742  C8 B DG A  23     2969   2859   2142   -131   -322    102       C  
+ATOM    743  N7 A DG A  23      -4.528 -13.452  16.978  0.49 19.18           N  
+ANISOU  743  N7 A DG A  23     2757   2445   2083   -592   -249   -105       N  
+ATOM    744  N7 B DG A  23      -4.035 -12.817  17.117  0.51 21.01           N  
+ANISOU  744  N7 B DG A  23     2912   2836   2235   -101    -94     81       N  
+ATOM    745  C5 A DG A  23      -3.590 -13.134  16.027  0.49 19.01           C  
+ANISOU  745  C5 A DG A  23     2682   2458   2083   -618   -268   -239       C  
+ATOM    746  C5 B DG A  23      -3.041 -12.664  16.182  0.51 20.58           C  
+ANISOU  746  C5 B DG A  23     2838   2787   2197    -82    -80    176       C  
+ATOM    747  C6 A DG A  23      -3.511 -13.506  14.652  0.49 19.29           C  
+ANISOU  747  C6 A DG A  23     2688   2538   2105   -254   -233   -332       C  
+ATOM    748  C6 B DG A  23      -3.011 -13.074  14.822  0.51 20.13           C  
+ANISOU  748  C6 B DG A  23     2712   2674   2261   -192   -183    142       C  
+ATOM    749  O6 A DG A  23      -4.281 -14.252  13.967  0.49 19.11           O  
+ANISOU  749  O6 A DG A  23     2641   2560   2061   -117   -216   -454       O  
+ATOM    750  O6 B DG A  23      -3.860 -13.758  14.203  0.51 20.91           O  
+ANISOU  750  O6 B DG A  23     2792   2656   2498   -254   -193    238       O  
+ATOM    751  N1 A DG A  23      -2.398 -12.924  14.037  0.49 18.52           N  
+ANISOU  751  N1 A DG A  23     2391   2437   2209   -149   -165   -352       N  
+ATOM    752  N1 B DG A  23      -1.829 -12.679  14.187  0.51 19.80           N  
+ANISOU  752  N1 B DG A  23     2631   2644   2250     52   -119     40       N  
+ATOM    753  C2 A DG A  23      -1.492 -12.115  14.678  0.49 18.62           C  
+ANISOU  753  C2 A DG A  23     2249   2601   2224     -1   -210   -308       C  
+ATOM    754  C2 B DG A  23      -0.842 -11.930  14.794  0.51 19.30           C  
+ANISOU  754  C2 B DG A  23     2445   2730   2157    301   -280    189       C  
+ATOM    755  N2 A DG A  23      -0.478 -11.651  13.967  0.49 18.49           N  
+ANISOU  755  N2 A DG A  23     2070   2632   2322    249   -177   -312       N  
+ATOM    756  N2 B DG A  23       0.219 -11.647  14.051  0.51 20.41           N  
+ANISOU  756  N2 B DG A  23     2424   3043   2288    278   -312    142       N  
+ATOM    757  N3 A DG A  23      -1.589 -11.771  15.936  0.49 18.78           N  
+ANISOU  757  N3 A DG A  23     2356   2684   2094   -303   -365   -181       N  
+ATOM    758  N3 B DG A  23      -0.869 -11.527  16.074  0.51 19.79           N  
+ANISOU  758  N3 B DG A  23     2608   2818   2092    434   -144    219       N  
+ATOM    759  C4 A DG A  23      -2.638 -12.292  16.539  0.49 19.16           C  
+ANISOU  759  C4 A DG A  23     2527   2739   2013   -541   -514   -106       C  
+ATOM    760  C4 B DG A  23      -2.026 -11.881  16.673  0.51 20.10           C  
+ANISOU  760  C4 B DG A  23     2776   2719   2140    124   -201    315       C  
+ATOM    761  H5'A DG A  23      -3.217 -10.961  22.623  0.49 35.14           H  
+ATOM    762  H5'B DG A  23      -3.109 -10.732  22.994  0.51 31.69           H  
+ATOM    763 H5''A DG A  23      -3.457 -12.235  21.721  0.49 35.14           H  
+ATOM    764 H5''B DG A  23      -3.929 -11.408  21.825  0.51 31.69           H  
+ATOM    765  H4'A DG A  23      -0.957 -11.036  21.378  0.49 33.82           H  
+ATOM    766  H4'B DG A  23      -1.643  -9.841  21.624  0.51 29.21           H  
+ATOM    767  H3'A DG A  23      -3.030  -9.443  21.317  0.49 33.94           H  
+ATOM    768  H3'B DG A  23      -3.941  -9.919  19.996  0.51 30.14           H  
+ATOM    769  H2'A DG A  23      -4.030 -10.519  19.590  0.49 32.10           H  
+ATOM    770  H2'B DG A  23      -2.703  -9.192  18.226  0.51 28.19           H  
+ATOM    771 H2''A DG A  23      -3.242  -9.407  18.791  0.49 32.10           H  
+ATOM    772 H2''B DG A  23      -1.511  -8.725  19.151  0.51 28.19           H  
+ATOM    773  H1'A DG A  23      -1.499 -10.843  18.316  0.49 29.55           H  
+ATOM    774  H1'B DG A  23      -0.645 -10.797  18.648  0.51 27.47           H  
+ATOM    775  H8 A DG A  23      -4.555 -12.828  18.869  0.49 23.91           H  
+ATOM    776  H8 B DG A  23      -4.042 -12.139  18.984  0.51 25.18           H  
+ATOM    777  H1 A DG A  23      -2.273 -13.083  13.201  0.49 22.24           H  
+ATOM    778  H1 B DG A  23      -1.710 -12.916  13.369  0.51 23.78           H  
+ATOM    779  H21A DG A  23       0.103 -11.133  14.334  0.49 22.19           H  
+ATOM    780  H21B DG A  23       0.878 -11.211  14.391  0.51 24.50           H  
+ATOM    781  H22A DG A  23      -0.399 -11.867  13.139  0.49 22.19           H  
+ATOM    782  H22B DG A  23       0.248 -11.900  13.230  0.51 24.50           H  
+ATOM    783  P  A DG A  24      -1.801  -7.325  20.767  0.49 31.83           P  
+ANISOU  783  P  A DG A  24     4675   4290   3130   -256   -600    367       P  
+ATOM    784  P  B DG A  24      -4.773  -7.610  21.074  0.51 27.77           P  
+ANISOU  784  P  B DG A  24     4444   3484   2623    787   -518   -286       P  
+ATOM    785  OP1A DG A  24      -0.655  -6.494  20.385  0.49 30.88           O1-
+ANISOU  785  OP1A DG A  24     4307   4305   3120   -266   -627    582       O1-
+ATOM    786  OP1B DG A  24      -4.885  -7.119  22.461  0.51 28.87           O  
+ANISOU  786  OP1B DG A  24     4644   3729   2596    461   -451   -306       O  
+ATOM    787  OP2A DG A  24      -2.081  -7.440  22.212  0.49 32.86           O  
+ANISOU  787  OP2A DG A  24     4996   4330   3158     15   -606    323       O  
+ATOM    788  OP2B DG A  24      -5.789  -8.535  20.542  0.51 26.63           O1-
+ANISOU  788  OP2B DG A  24     3816   3615   2686    741   -392   -466       O1-
+ATOM    789  O5'A DG A  24      -3.216  -6.901  20.139  0.49 33.41           O  
+ANISOU  789  O5'A DG A  24     4952   4306   3438   -424   -503    426       O  
+ATOM    790  O5'B DG A  24      -4.705  -6.293  20.198  0.51 27.02           O  
+ANISOU  790  O5'B DG A  24     4040   3506   2722    923   -931    -82       O  
+ATOM    791  C5'A DG A  24      -3.439  -6.678  18.794  0.49 33.37           C  
+ANISOU  791  C5'A DG A  24     4836   4331   3513   -445   -598    493       C  
+ATOM    792  C5'B DG A  24      -4.604  -6.354  18.809  0.51 27.72           C  
+ANISOU  792  C5'B DG A  24     3983   3621   2928    794   -709    -14       C  
+ATOM    793  C4'A DG A  24      -2.819  -5.379  18.242  0.49 33.10           C  
+ANISOU  793  C4'A DG A  24     4678   4405   3493   -371   -776    500       C  
+ATOM    794  C4'B DG A  24      -3.596  -5.320  18.365  0.51 28.11           C  
+ANISOU  794  C4'B DG A  24     3849   3768   3062    413   -852    151       C  
+ATOM    795  O4'A DG A  24      -2.647  -5.547  16.807  0.49 32.68           O  
+ANISOU  795  O4'A DG A  24     4528   4405   3484   -330   -700    493       O  
+ATOM    796  O4'B DG A  24      -3.159  -5.649  17.048  0.51 28.55           O  
+ANISOU  796  O4'B DG A  24     3818   3887   3144    126   -614    205       O  
+ATOM    797  C3'A DG A  24      -3.642  -4.085  18.408  0.49 33.37           C  
+ANISOU  797  C3'A DG A  24     4708   4506   3466   -325   -964    366       C  
+ATOM    798  C3'B DG A  24      -4.098  -3.887  18.293  0.51 29.22           C  
+ANISOU  798  C3'B DG A  24     3964   4009   3129     87  -1058     83       C  
+ATOM    799  O3'A DG A  24      -2.769  -2.939  18.623  0.49 34.57           O  
+ANISOU  799  O3'A DG A  24     4845   4718   3574   -285  -1234    225       O  
+ATOM    800  O3'B DG A  24      -3.027  -2.985  18.600  0.51 32.28           O  
+ANISOU  800  O3'B DG A  24     4451   4427   3386   -172  -1333     79       O  
+ATOM    801  C2'A DG A  24      -4.384  -3.989  17.083  0.49 31.95           C  
+ANISOU  801  C2'A DG A  24     4483   4326   3332   -283   -855    422       C  
+ATOM    802  C2'B DG A  24      -4.576  -3.770  16.855  0.51 27.77           C  
+ANISOU  802  C2'B DG A  24     3751   3822   2978    134   -912    157       C  
+ATOM    803  C1'A DG A  24      -3.351  -4.537  16.121  0.49 30.76           C  
+ANISOU  803  C1'A DG A  24     4263   4185   3239   -155   -692    421       C  
+ATOM    804  C1'B DG A  24      -3.568  -4.649  16.131  0.51 26.73           C  
+ANISOU  804  C1'B DG A  24     3564   3668   2922    195   -678    272       C  
+ATOM    805  N9 A DG A  24      -3.891  -5.106  14.896  0.49 28.22           N  
+ANISOU  805  N9 A DG A  24     3938   3850   2935    -75   -424    305       N  
+ATOM    806  N9 B DG A  24      -4.058  -5.309  14.911  0.51 25.17           N  
+ANISOU  806  N9 B DG A  24     3460   3400   2704     88   -389    419       N  
+ATOM    807  C8 A DG A  24      -3.418  -4.874  13.639  0.49 27.03           C  
+ANISOU  807  C8 A DG A  24     3708   3674   2889    180   -291    400       C  
+ATOM    808  C8 B DG A  24      -3.432  -5.295  13.674  0.51 23.95           C  
+ANISOU  808  C8 B DG A  24     3248   3141   2709    374   -323    661       C  
+ATOM    809  N7 A DG A  24      -4.040  -5.529  12.727  0.49 25.69           N  
+ANISOU  809  N7 A DG A  24     3552   3499   2710    100   -173    276       N  
+ATOM    810  N7 B DG A  24      -4.013  -6.004  12.791  0.51 22.83           N  
+ANISOU  810  N7 B DG A  24     3162   2948   2564    264   -152    715       N  
+ATOM    811  C5 A DG A  24      -5.020  -6.242  13.415  0.49 25.25           C  
+ANISOU  811  C5 A DG A  24     3488   3499   2606     70   -141    135       C  
+ATOM    812  C5 B DG A  24      -5.132  -6.537  13.464  0.51 22.46           C  
+ANISOU  812  C5 B DG A  24     3095   2969   2470    389    -81    527       C  
+ATOM    813  C6 A DG A  24      -5.995  -7.151  12.936  0.49 24.69           C  
+ANISOU  813  C6 A DG A  24     3437   3500   2445     36   -225    127       C  
+ATOM    814  C6 B DG A  24      -6.134  -7.412  12.986  0.51 22.34           C  
+ANISOU  814  C6 B DG A  24     3260   2848   2380    624   -114    547       C  
+ATOM    815  O6 A DG A  24      -6.245  -7.491  11.754  0.49 25.13           O  
+ANISOU  815  O6 A DG A  24     3666   3444   2438    -76   -242    -44       O  
+ATOM    816  O6 B DG A  24      -6.276  -7.878  11.845  0.51 22.60           O  
+ANISOU  816  O6 B DG A  24     3531   2602   2455    814    -16    520       O  
+ATOM    817  N1 A DG A  24      -6.770  -7.653  13.986  0.49 24.19           N  
+ANISOU  817  N1 A DG A  24     3427   3439   2323     41   -233    165       N  
+ATOM    818  N1 B DG A  24      -7.077  -7.692  13.978  0.51 22.40           N  
+ANISOU  818  N1 B DG A  24     3319   2991   2201    449    -71    537       N  
+ATOM    819  C2 A DG A  24      -6.588  -7.351  15.322  0.49 24.56           C  
+ANISOU  819  C2 A DG A  24     3442   3540   2351    129   -312    146       C  
+ATOM    820  C2 B DG A  24      -7.006  -7.248  15.287  0.51 22.66           C  
+ANISOU  820  C2 B DG A  24     3245   3214   2150    396    -87    447       C  
+ATOM    821  N2 A DG A  24      -7.428  -7.936  16.174  0.49 23.59           N  
+ANISOU  821  N2 A DG A  24     3286   3505   2174    450   -428     49       N  
+ATOM    822  N2 B DG A  24      -7.988  -7.637  16.097  0.51 22.13           N  
+ANISOU  822  N2 B DG A  24     3234   3293   1882    490   -167    353       N  
+ATOM    823  N3 A DG A  24      -5.677  -6.516  15.751  0.49 25.74           N  
+ANISOU  823  N3 A DG A  24     3624   3646   2510    -47   -381    165       N  
+ATOM    824  N3 B DG A  24      -6.077  -6.421  15.724  0.51 23.08           N  
+ANISOU  824  N3 B DG A  24     3195   3333   2241    126   -227    383       N  
+ATOM    825  C4 A DG A  24      -4.925  -6.002  14.760  0.49 26.26           C  
+ANISOU  825  C4 A DG A  24     3640   3647   2689    -58   -298    161       C  
+ATOM    826  C4 B DG A  24      -5.159  -6.123  14.772  0.51 23.43           C  
+ANISOU  826  C4 B DG A  24     3201   3215   2485    194   -192    422       C  
+ATOM    827  H5'A DG A  24      -4.397  -6.643  18.646  0.49 40.06           H  
+ATOM    828  H5'B DG A  24      -5.467  -6.169  18.407  0.51 33.27           H  
+ATOM    829 H5''A DG A  24      -3.069  -7.425  18.297  0.49 40.06           H  
+ATOM    830 H5''B DG A  24      -4.312  -7.238  18.538  0.51 33.27           H  
+ATOM    831  H4'A DG A  24      -1.966  -5.229  18.680  0.49 39.73           H  
+ATOM    832  H4'B DG A  24      -2.840  -5.336  18.973  0.51 33.74           H  
+ATOM    833  H3'A DG A  24      -4.266  -4.177  19.145  0.49 40.06           H  
+ATOM    834  H3'B DG A  24      -4.844  -3.744  18.896  0.51 35.08           H  
+ATOM    835  H2'A DG A  24      -5.191  -4.528  17.086  0.49 38.36           H  
+ATOM    836  H2'B DG A  24      -5.480  -4.104  16.751  0.51 33.33           H  
+ATOM    837 H2''A DG A  24      -4.618  -3.072  16.871  0.49 38.36           H  
+ATOM    838 H2''B DG A  24      -4.540  -2.853  16.541  0.51 33.33           H  
+ATOM    839  H1'A DG A  24      -2.745  -3.816  15.888  0.49 36.92           H  
+ATOM    840  H1'B DG A  24      -2.811  -4.092  15.891  0.51 32.08           H  
+ATOM    841  H8 A DG A  24      -2.712  -4.297  13.460  0.49 32.45           H  
+ATOM    842  H8 B DG A  24      -2.656  -4.811  13.505  0.51 28.75           H  
+ATOM    843  H1 A DG A  24      -7.409  -8.192  13.785  0.49 29.03           H  
+ATOM    844  H1 B DG A  24      -7.753  -8.176  13.759  0.51 26.89           H  
+ATOM    845  H21A DG A  24      -7.375  -7.766  17.016  0.49 28.32           H  
+ATOM    846  H21B DG A  24      -8.016  -7.348  16.907  0.51 26.57           H  
+ATOM    847  H22A DG A  24      -8.024  -8.484  15.883  0.49 28.32           H  
+ATOM    848  H22B DG A  24      -8.593  -8.176  15.811  0.51 26.57           H  
+ATOM    849  P    DG A  25      -3.321  -1.434  18.819  1.00 35.73           P  
+ANISOU  849  P    DG A  25     5000   4933   3641   -376  -1252     12       P  
+ATOM    850  OP1  DG A  25      -2.173  -0.807  19.492  1.00 37.09           O  
+ANISOU  850  OP1  DG A  25     5174   5094   3826   -401  -1351    -81       O  
+ATOM    851  OP2  DG A  25      -4.722  -1.308  19.259  1.00 37.30           O1-
+ANISOU  851  OP2  DG A  25     5490   5044   3637   -563  -1130   -305       O1-
+ATOM    852  O5'  DG A  25      -3.393  -0.906  17.322  1.00 34.08           O  
+ANISOU  852  O5'  DG A  25     4452   4744   3752   -129  -1032    172       O  
+ATOM    853  C5'  DG A  25      -2.213  -0.893  16.542  1.00 32.32           C  
+ANISOU  853  C5'  DG A  25     3918   4519   3843   -102   -891    269       C  
+ATOM    854  C4'  DG A  25      -2.498  -0.497  15.111  1.00 31.33           C  
+ANISOU  854  C4'  DG A  25     3804   4238   3864   -285   -808    341       C  
+ATOM    855  O4'  DG A  25      -3.267  -1.536  14.519  1.00 30.51           O  
+ANISOU  855  O4'  DG A  25     3811   4007   3773   -365   -676    209       O  
+ATOM    856  C3'  DG A  25      -3.338   0.757  14.973  1.00 32.00           C  
+ANISOU  856  C3'  DG A  25     4121   4131   3906   -254   -738    389       C  
+ATOM    857  O3'  DG A  25      -2.803   1.574  13.976  1.00 34.20           O  
+ANISOU  857  O3'  DG A  25     4697   4152   4147   -396   -569    621       O  
+ATOM    858  C2'  DG A  25      -4.713   0.237  14.552  1.00 30.89           C  
+ANISOU  858  C2'  DG A  25     3976   4018   3743   -217   -696    220       C  
+ATOM    859  C1'  DG A  25      -4.298  -0.961  13.749  1.00 29.22           C  
+ANISOU  859  C1'  DG A  25     3770   3808   3526   -156   -536    246       C  
+ATOM    860  N9   DG A  25      -5.357  -1.938  13.521  1.00 26.75           N  
+ANISOU  860  N9   DG A  25     3611   3533   3019    117   -382    148       N  
+ATOM    861  C8   DG A  25      -6.324  -2.294  14.395  1.00 24.92           C  
+ANISOU  861  C8   DG A  25     3372   3370   2728    236   -154     34       C  
+ATOM    862  N7   DG A  25      -7.131  -3.218  13.956  1.00 24.01           N  
+ANISOU  862  N7   DG A  25     3321   3248   2556    236     -9     20       N  
+ATOM    863  C5   DG A  25      -6.660  -3.483  12.671  1.00 23.98           C  
+ANISOU  863  C5   DG A  25     3394   3120   2597    246     28    155       C  
+ATOM    864  C6   DG A  25      -7.183  -4.332  11.693  1.00 23.70           C  
+ANISOU  864  C6   DG A  25     3427   3094   2483    231     28    386       C  
+ATOM    865  O6   DG A  25      -8.152  -5.076  11.767  1.00 24.76           O  
+ANISOU  865  O6   DG A  25     3858   3187   2364    285    164    284       O  
+ATOM    866  N1   DG A  25      -6.402  -4.289  10.520  1.00 22.18           N  
+ANISOU  866  N1   DG A  25     3134   2767   2527    408    188    463       N  
+ATOM    867  C2   DG A  25      -5.304  -3.473  10.322  1.00 23.94           C  
+ANISOU  867  C2   DG A  25     3454   2965   2676    373    137    377       C  
+ATOM    868  N2   DG A  25      -4.733  -3.541   9.110  1.00 24.79           N  
+ANISOU  868  N2   DG A  25     3642   3019   2758    304    336    288       N  
+ATOM    869  N3   DG A  25      -4.815  -2.667  11.253  1.00 25.12           N  
+ANISOU  869  N3   DG A  25     3458   3284   2803    209   -119    321       N  
+ATOM    870  C4   DG A  25      -5.593  -2.673  12.365  1.00 24.66           C  
+ANISOU  870  C4   DG A  25     3360   3232   2778    174   -183    210       C  
+ATOM    871  H5'  DG A  25      -1.815  -1.778  16.554  1.00 38.79           H  
+ATOM    872 H5''  DG A  25      -1.586  -0.260  16.927  1.00 38.79           H  
+ATOM    873  H4'  DG A  25      -1.671  -0.379  14.619  1.00 37.61           H  
+ATOM    874  H3'  DG A  25      -3.393   1.211  15.829  1.00 38.41           H  
+ATOM    875 HO3'  DG A  25      -2.741   2.402  14.100  1.00 41.06           H  
+ATOM    876  H2'  DG A  25      -5.258  -0.009  15.316  1.00 37.08           H  
+ATOM    877 H2''  DG A  25      -5.197   0.884  14.015  1.00 37.08           H  
+ATOM    878  H1'  DG A  25      -3.968  -0.696  12.877  1.00 35.08           H  
+ATOM    879  H8   DG A  25      -6.407  -1.912  15.239  1.00 29.92           H  
+ATOM    880  H1   DG A  25      -6.626  -4.813   9.876  1.00 26.63           H  
+ATOM    881  H21  DG A  25      -4.044  -3.059   8.932  1.00 29.76           H  
+ATOM    882  H22  DG A  25      -5.057  -4.067   8.511  1.00 29.76           H  
+TER     883       DG A  25                                                      
+HETATM  884  C13 YSQ A 104     -11.102 -14.589  10.302  1.00 30.85           C  
+ANISOU  884  C13 YSQ A 104     4336   3594   3793    553   -302      4       C  
+HETATM  885  C17 YSQ A 104      -9.391 -13.640   8.849  1.00 30.20           C  
+ANISOU  885  C17 YSQ A 104     4680   3188   3606    986   -342     21       C  
+HETATM  886  C20 YSQ A 104      -8.437 -13.109   6.241  1.00 31.98           C  
+ANISOU  886  C20 YSQ A 104     5540   3032   3580    973     18    -13       C  
+HETATM  887  C21 YSQ A 104      -9.653 -13.782   6.385  1.00 31.94           C  
+ANISOU  887  C21 YSQ A 104     5288   3248   3601    869   -119    -81       C  
+HETATM  888  C22 YSQ A 104     -12.014 -15.139   6.753  1.00 34.19           C  
+ANISOU  888  C22 YSQ A 104     5129   3944   3918    671   -761   -129       C  
+HETATM  889  C28 YSQ A 104      -2.483  -9.496  12.097  1.00 31.32           C  
+ANISOU  889  C28 YSQ A 104     4345   2641   4913   1258   -186    436       C  
+HETATM  890  C02 YSQ A 104      -5.362 -10.211  15.792  1.00 31.92           C  
+ANISOU  890  C02 YSQ A 104     4491   3726   3909   1074   -489   -177       C  
+HETATM  891  C03 YSQ A 104      -6.574 -10.962  16.321  1.00 31.93           C  
+ANISOU  891  C03 YSQ A 104     4282   4112   3738    948   -242   -118       C  
+HETATM  892  C04 YSQ A 104      -6.814 -10.965  17.704  1.00 32.08           C  
+ANISOU  892  C04 YSQ A 104     4102   4427   3660   1045     11   -123       C  
+HETATM  893  C05 YSQ A 104      -7.911 -11.703  18.166  1.00 32.87           C  
+ANISOU  893  C05 YSQ A 104     4221   4608   3658    992     62    -31       C  
+HETATM  894  C06 YSQ A 104      -8.706 -12.394  17.238  1.00 32.61           C  
+ANISOU  894  C06 YSQ A 104     4137   4618   3634    940    173     53       C  
+HETATM  895  C07 YSQ A 104      -8.376 -12.366  15.885  1.00 31.87           C  
+ANISOU  895  C07 YSQ A 104     4111   4343   3654    934     76    115       C  
+HETATM  896  C08 YSQ A 104      -9.260 -13.091  14.888  1.00 31.10           C  
+ANISOU  896  C08 YSQ A 104     4019   4152   3644    831     98    258       C  
+HETATM  897  C11 YSQ A 104      -9.157 -13.449  11.410  1.00 29.06           C  
+ANISOU  897  C11 YSQ A 104     4061   3335   3647    653     89    139       C  
+HETATM  898  C12 YSQ A 104      -9.890 -13.908  10.170  1.00 29.89           C  
+ANISOU  898  C12 YSQ A 104     4330   3317   3711    724   -182     69       C  
+HETATM  899  C14 YSQ A 104     -11.772 -14.960   9.142  1.00 31.33           C  
+ANISOU  899  C14 YSQ A 104     4444   3620   3839    649   -522   -150       C  
+HETATM  900  C16 YSQ A 104     -10.121 -14.040   7.725  1.00 31.09           C  
+ANISOU  900  C16 YSQ A 104     4872   3303   3638    917   -319   -139       C  
+HETATM  901  C18 YSQ A 104      -8.163 -12.953   8.644  1.00 30.20           C  
+ANISOU  901  C18 YSQ A 104     4971   2972   3529   1125   -203     91       C  
+HETATM  902  C19 YSQ A 104      -7.696 -12.692   7.351  1.00 31.53           C  
+ANISOU  902  C19 YSQ A 104     5387   2995   3599   1138     31     34       C  
+HETATM  903  C27 YSQ A 104      -3.741 -10.010  12.720  1.00 31.44           C  
+ANISOU  903  C27 YSQ A 104     4586   2721   4640   1274   -298    139       C  
+HETATM  904  C29 YSQ A 104      -2.180  -9.733  10.715  1.00 31.71           C  
+ANISOU  904  C29 YSQ A 104     4336   2652   5061   1185    -54    640       C  
+HETATM  905  C30 YSQ A 104      -0.985  -9.272  10.246  1.00 32.53           C  
+ANISOU  905  C30 YSQ A 104     4530   2742   5088    966    176    810       C  
+HETATM  906  C31 YSQ A 104      -0.593  -9.470   8.905  1.00 32.11           C  
+ANISOU  906  C31 YSQ A 104     4596   2491   5115   1263    127    835       C  
+HETATM  907  C32 YSQ A 104      -1.475 -10.107   8.053  1.00 31.54           C  
+ANISOU  907  C32 YSQ A 104     4374   2460   5149   1229    106    793       C  
+HETATM  908  C33 YSQ A 104      -2.676 -10.581   8.509  1.00 31.97           C  
+ANISOU  908  C33 YSQ A 104     4464   2507   5177   1128    124    743       C  
+HETATM  909  C34 YSQ A 104      -3.054 -10.392   9.830  1.00 31.76           C  
+ANISOU  909  C34 YSQ A 104     4480   2477   5112   1149     40    707       C  
+HETATM  910  C36 YSQ A 104      -0.392  -8.396  12.354  1.00 34.09           C  
+ANISOU  910  C36 YSQ A 104     4550   3292   5112    737    118    752       C  
+HETATM  911  C37 YSQ A 104      -1.584  -8.829  12.929  1.00 33.59           C  
+ANISOU  911  C37 YSQ A 104     4552   3143   5066    958    -84    642       C  
+HETATM  912  C38 YSQ A 104       1.148  -8.142  10.563  1.00 36.05           C  
+ANISOU  912  C38 YSQ A 104     4892   3594   5212    420    229    953       C  
+HETATM  913  N09 YSQ A 104      -8.811 -13.063  13.545  1.00 30.47           N  
+ANISOU  913  N09 YSQ A 104     4087   3872   3618    656     -7    117       N  
+HETATM  914  N10 YSQ A 104      -9.654 -13.639  12.567  1.00 29.32           N  
+ANISOU  914  N10 YSQ A 104     3994   3589   3557    694    -93    178       N  
+HETATM  915  N15 YSQ A 104     -11.288 -14.708   7.924  1.00 32.05           N  
+ANISOU  915  N15 YSQ A 104     4778   3605   3794    768   -606   -174       N  
+HETATM  916  N24 YSQ A 104      -7.346 -11.649  15.469  1.00 31.12           N  
+ANISOU  916  N24 YSQ A 104     4064   4142   3620   1045   -128     68       N  
+HETATM  917  N25 YSQ A 104      -5.115 -10.355  14.405  1.00 31.79           N  
+ANISOU  917  N25 YSQ A 104     4746   3168   4164   1296   -465     -2       N  
+HETATM  918  N26 YSQ A 104      -3.946  -9.790  13.928  1.00 31.21           N  
+ANISOU  918  N26 YSQ A 104     4581   2947   4332   1176   -449    165       N  
+HETATM  919  N35 YSQ A 104      -0.130  -8.622  11.076  1.00 34.70           N  
+ANISOU  919  N35 YSQ A 104     4709   3334   5140    657    145    911       N  
+HETATM  920  O01 YSQ A 104      -4.615  -9.588  16.518  1.00 32.31           O  
+ANISOU  920  O01 YSQ A 104     4505   3931   3840    805   -882   -478       O  
+HETATM  921  O23 YSQ A 104     -10.279 -13.660  15.114  1.00 31.77           O  
+ANISOU  921  O23 YSQ A 104     4054   4358   3659    730    229    431       O  
+HETATM  922 H131 YSQ A 104     -11.509 -14.820  11.279  1.00 37.03           H  
+HETATM  923 H201 YSQ A 104      -8.060 -12.905   5.247  1.00 38.39           H  
+HETATM  924 H211 YSQ A 104     -10.224 -14.099   5.521  1.00 38.34           H  
+HETATM  925 H222 YSQ A 104     -11.377 -15.776   6.146  1.00 41.04           H  
+HETATM  926 H223 YSQ A 104     -12.315 -14.270   6.174  1.00 41.04           H  
+HETATM  927 H221 YSQ A 104     -12.896 -15.693   7.058  1.00 41.04           H  
+HETATM  928 H041 YSQ A 104      -6.176 -10.419  18.388  1.00 38.51           H  
+HETATM  929 H051 YSQ A 104      -8.144 -11.740  19.224  1.00 39.45           H  
+HETATM  930 H061 YSQ A 104      -9.575 -12.948  17.573  1.00 39.14           H  
+HETATM  931 H111 YSQ A 104      -8.198 -12.952  11.313  1.00 34.89           H  
+HETATM  932 H141 YSQ A 104     -12.723 -15.473   9.231  1.00 37.60           H  
+HETATM  933 H181 YSQ A 104      -7.582 -12.628   9.500  1.00 36.25           H  
+HETATM  934 H191 YSQ A 104      -6.759 -12.167   7.210  1.00 37.85           H  
+HETATM  935 H271 YSQ A 104      -4.460 -10.562  12.132  1.00 37.74           H  
+HETATM  936 H311 YSQ A 104       0.373  -9.132   8.554  1.00 38.55           H  
+HETATM  937 H321 YSQ A 104      -1.212 -10.232   7.011  1.00 37.86           H  
+HETATM  938 H331 YSQ A 104      -3.337 -11.109   7.832  1.00 38.38           H  
+HETATM  939 H341 YSQ A 104      -4.015 -10.748  10.178  1.00 38.13           H  
+HETATM  940 H361 YSQ A 104       0.331  -7.867  12.961  1.00 40.92           H  
+HETATM  941 H371 YSQ A 104      -1.802  -8.657  13.976  1.00 40.31           H  
+HETATM  942 H382 YSQ A 104       0.974  -7.483   9.718  1.00 43.27           H  
+HETATM  943 H381 YSQ A 104       1.750  -8.989  10.245  1.00 43.27           H  
+HETATM  944 H383 YSQ A 104       1.671  -7.600  11.345  1.00 43.27           H  
+HETATM  945 H091 YSQ A 104      -7.934 -12.652  13.299  1.00 36.57           H  
+HETATM  946 H251 YSQ A 104      -5.750 -10.839  13.803  1.00 38.16           H  
+HETATM  947 MG    MG A 105     -13.687  -7.306  -2.231  1.00 38.45          MG  
+ANISOU  947 MG    MG A 105     5386   5919   3302     78   -105    119      MG  
+HETATM  948  K     K A 102      -8.667  -7.600  10.549  1.00 22.77           K  
+ANISOU  948  K     K A 102     3408   2986   2257    433    -14    135       K  
+HETATM  949  K     K A 101     -10.450  -4.492  10.110  1.00 24.08           K  
+ANISOU  949  K     K A 101     3746   2988   2414    627    -60    154       K  
+HETATM  950  K     K A 103      -3.621 -15.776  11.997  1.00 22.73           K  
+ANISOU  950  K     K A 103     3432   2939   2264    289    -53    159       K  
+HETATM  951  N1  SPM A 106     -14.689 -10.928  -2.271  1.00 57.74           N  
+ANISOU  951  N1  SPM A 106     9035   6947   5955  -1034  -1002   -493       N  
+HETATM  952  C2  SPM A 106     -14.703 -12.368  -2.615  1.00 57.01           C  
+ANISOU  952  C2  SPM A 106     8940   6828   5894  -1085  -1009   -509       C  
+HETATM  953  C3  SPM A 106     -14.073 -13.218  -1.498  1.00 55.95           C  
+ANISOU  953  C3  SPM A 106     8764   6664   5830  -1090   -943   -484       C  
+HETATM  954  C4  SPM A 106     -12.683 -12.656  -1.136  1.00 54.07           C  
+ANISOU  954  C4  SPM A 106     8398   6454   5692  -1084   -852   -451       C  
+HETATM  955  N5  SPM A 106     -11.987 -12.107  -2.332  1.00 51.60           N  
+ANISOU  955  N5  SPM A 106     7874   6199   5532   -952   -770   -365       N  
+HETATM  956  C6  SPM A 106     -11.034 -11.105  -1.827  1.00 48.88           C  
+ANISOU  956  C6  SPM A 106     7292   5921   5358   -738   -587   -275       C  
+HETATM  957  C7  SPM A 106     -10.175 -10.470  -2.927  1.00 45.71           C  
+ANISOU  957  C7  SPM A 106     6661   5568   5140   -453   -393   -168       C  
+HETATM  958  C8  SPM A 106      -9.318  -9.383  -2.251  1.00 42.35           C  
+ANISOU  958  C8  SPM A 106     5979   5208   4902   -167   -241    -89       C  
+HETATM  959  C9  SPM A 106      -8.419  -8.609  -3.222  1.00 39.76           C  
+ANISOU  959  C9  SPM A 106     5532   4827   4746     35   -113     46       C  
+HETATM  960  N10 SPM A 106      -7.490  -7.745  -2.494  1.00 37.92           N  
+ANISOU  960  N10 SPM A 106     5318   4480   4610    222     40    119       N  
+HETATM  961  C11 SPM A 106      -6.592  -7.027  -3.368  1.00 36.99           C  
+ANISOU  961  C11 SPM A 106     5347   4101   4608    347    -35    231       C  
+HETATM  962  C12 SPM A 106      -5.403  -6.514  -2.575  1.00 36.29           C  
+ANISOU  962  C12 SPM A 106     5394   3866   4529    506    -59    267       C  
+HETATM  963  C13 SPM A 106      -4.295  -6.001  -3.483  1.00 36.11           C  
+ANISOU  963  C13 SPM A 106     5318   3855   4547    653   -136    270       C  
+HETATM  964  N14 SPM A 106      -3.317  -5.256  -2.686  1.00 36.64           N  
+ANISOU  964  N14 SPM A 106     5364   3936   4621    742   -299    296       N  
+HETATM  965 HN11 SPM A 106     -15.290 -10.749  -1.640  1.00 69.29           H  
+HETATM  966 HN12 SPM A 106     -14.856 -10.433  -2.996  1.00 69.29           H  
+HETATM  967  H21 SPM A 106     -15.620 -12.652  -2.749  1.00 68.43           H  
+HETATM  968  H22 SPM A 106     -14.200 -12.501  -3.434  1.00 68.43           H  
+HETATM  969  H31 SPM A 106     -13.981 -14.134  -1.803  1.00 67.15           H  
+HETATM  970  H32 SPM A 106     -14.644 -13.195  -0.714  1.00 67.15           H  
+HETATM  971  H41 SPM A 106     -12.790 -11.948  -0.481  1.00 64.89           H  
+HETATM  972  H42 SPM A 106     -12.144 -13.368  -0.757  1.00 64.89           H  
+HETATM  973  H61 SPM A 106     -11.533 -10.402  -1.383  1.00 58.67           H  
+HETATM  974  H62 SPM A 106     -10.445 -11.536  -1.188  1.00 58.67           H  
+HETATM  975  H71 SPM A 106     -10.742 -10.074  -3.606  1.00 54.87           H  
+HETATM  976  H72 SPM A 106      -9.604 -11.141  -3.333  1.00 54.87           H  
+HETATM  977  H81 SPM A 106      -9.912  -8.752  -1.816  1.00 50.83           H  
+HETATM  978  H82 SPM A 106      -8.754  -9.808  -1.586  1.00 50.83           H  
+HETATM  979  H91 SPM A 106      -8.974  -8.062  -3.801  1.00 47.72           H  
+HETATM  980  H92 SPM A 106      -7.914  -9.239  -3.759  1.00 47.72           H  
+HETATM  981 H111 SPM A 106      -6.279  -7.621  -4.068  1.00 44.40           H  
+HETATM  982 H112 SPM A 106      -7.061  -6.277  -3.766  1.00 44.40           H  
+HETATM  983 H121 SPM A 106      -5.054  -7.237  -2.031  1.00 43.56           H  
+HETATM  984 H122 SPM A 106      -5.698  -5.791  -2.000  1.00 43.56           H  
+HETATM  985 H131 SPM A 106      -3.857  -6.751  -3.914  1.00 43.34           H  
+HETATM  986 H132 SPM A 106      -4.675  -5.416  -4.157  1.00 43.34           H  
+HETATM  987 HN41 SPM A 106      -3.727  -4.597  -2.256  1.00 43.98           H  
+HETATM  988 HN42 SPM A 106      -2.949  -5.815  -2.097  1.00 43.98           H  
+HETATM  989  O   HOH A 201       4.319 -21.040   2.262  1.00 46.26           O  
+HETATM  990  O   HOH A 202     -12.890  -5.233   1.298  1.00 36.51           O  
+HETATM  991  O   HOH A 203      -3.677 -13.889  27.111  1.00 36.13           O  
+HETATM  992  O   HOH A 204       1.323 -16.299   5.021  1.00 39.69           O  
+HETATM  993  O   HOH A 205     -18.958  -4.961   4.696  1.00 45.82           O  
+HETATM  994  O   HOH A 206      -6.950 -10.560  21.424  1.00 41.24           O  
+HETATM  995  O   HOH A 207       6.711 -15.358   3.551  1.00 35.46           O  
+HETATM  996  O   HOH A 208     -12.362  -5.690  -2.944  1.00 41.45           O  
+HETATM  997  O   HOH A 209      -4.268  -4.213 -14.327  1.00 53.84           O  
+HETATM  998  O   HOH A 210      -4.471  -2.283   0.769  1.00 38.42           O  
+HETATM  999  O   HOH A 211      -4.131  -3.164  -5.894  1.00 47.46           O  
+HETATM 1000  O   HOH A 212     -14.578  -6.987   2.676  1.00 31.75           O  
+HETATM 1001  O   HOH A 213     -11.053 -24.711  18.848  1.00 50.79           O  
+HETATM 1002  O   HOH A 214      -2.247  -1.967  10.907  1.00 43.74           O  
+HETATM 1003  O   HOH A 215       2.291 -10.266  15.060  1.00 43.47           O  
+HETATM 1004  O   HOH A 216       4.418 -16.209   6.295  1.00 26.08           O  
+HETATM 1005  O   HOH A 217       0.319 -19.103  15.203  1.00 44.02           O  
+HETATM 1006  O   HOH A 218     -12.176  -2.874   2.329  1.00 27.87           O  
+HETATM 1007  O   HOH A 219     -12.668  -8.050  -0.693  1.00 40.57           O  
+HETATM 1008  O   HOH A 220     -14.350   1.474  15.780  1.00 32.90           O  
+HETATM 1009  O   HOH A 221      -8.409 -20.930  18.742  1.00 35.94           O  
+HETATM 1010  O   HOH A 222      -6.686 -18.239  19.714  1.00 36.40           O  
+HETATM 1011  O   HOH A 223       8.193 -16.306   5.778  1.00 32.94           O  
+HETATM 1012  O   HOH A 224     -12.131 -15.207  13.540  1.00 39.57           O  
+HETATM 1013  O   HOH A 225      -7.397  -4.806  -5.561  1.00 38.04           O  
+HETATM 1014  O   HOH A 226      -9.876  -4.796  -4.400  1.00 30.94           O  
+HETATM 1015  O   HOH A 227     -10.677  -8.313   2.363  1.00 30.17           O  
+HETATM 1016  O   HOH A 228     -10.137  -9.557  19.915  1.00 32.69           O  
+HETATM 1017  O   HOH A 229      -7.985  -7.488  19.119  1.00 34.00           O  
+HETATM 1018  O   HOH A 230      -6.918  -1.139  17.499  1.00 34.64           O  
+HETATM 1019  O   HOH A 231      -9.076  -2.947  18.061  1.00 34.47           O  
+HETATM 1020  O   HOH A 232      -0.794  -5.548   7.424  1.00 37.81           O  
+HETATM 1021  O   HOH A 233      -1.958 -18.817  12.508  1.00 26.71           O  
+HETATM 1022  O   HOH A 234     -15.632  -0.113  -2.836  1.00 42.33           O  
+HETATM 1023  O   HOH A 235     -16.521  -4.777  16.869  1.00 46.39           O  
+HETATM 1024  O   HOH A 236       4.550 -12.960  13.358  1.00 39.79           O  
+HETATM 1025  O   HOH A 237      -1.164  -9.214  24.322  1.00 45.02           O  
+HETATM 1026  O   HOH A 238      -9.573 -18.579   6.365  1.00 37.90           O  
+HETATM 1027  O   HOH A 239     -16.524 -10.924   9.437  1.00 44.46           O  
+HETATM 1028  O   HOH A 240     -15.263 -11.563  14.268  1.00 43.29           O  
+HETATM 1029  O   HOH A 241      -5.770 -13.110  20.946  1.00 30.70           O  
+HETATM 1030  O   HOH A 242     -15.777  -0.752   5.198  1.00 37.29           O  
+HETATM 1031  O   HOH A 243     -11.237  -1.237 -17.659  1.00 41.90           O  
+HETATM 1032  O   HOH A 244      -6.194 -20.603  25.608  1.00 45.04           O  
+HETATM 1033  O   HOH A 245     -16.747  -1.974  16.951  1.00 48.94           O  
+HETATM 1034  O   HOH A 246     -15.688  -8.048  -1.224  1.00 52.57           O  
+HETATM 1035  O   HOH A 247      -4.674 -23.467  23.982  1.00 41.68           O  
+HETATM 1036  O   HOH A 248       4.300 -16.986   3.714  1.00 39.87           O  
+HETATM 1037  O   HOH A 249     -11.291 -18.492   9.071  1.00 42.83           O  
+HETATM 1038  O   HOH A 250     -10.448 -20.733  11.068  1.00 42.18           O  
+HETATM 1039  O   HOH A 251      -7.273 -15.341  19.769  1.00 32.82           O  
+HETATM 1040  O   HOH A 252      -1.403 -13.707   3.820  1.00 33.73           O  
+HETATM 1041  O   HOH A 253      -3.913 -14.176   2.464  1.00 37.86           O  
+HETATM 1042  O   HOH A 254      -8.002 -10.194   2.137  1.00 26.16           O  
+HETATM 1043  O   HOH A 255     -17.627  -0.344  12.573  1.00 52.12           O  
+HETATM 1044  O   HOH A 256      -2.570   3.415  -2.755  1.00 45.59           O  
+HETATM 1045  O   HOH A 257     -13.798   1.293  -0.646  1.00 35.85           O  
+HETATM 1046  O   HOH A 258       4.731 -18.142   1.028  1.00 42.37           O  
+HETATM 1047  O   HOH A 259       4.733 -10.540  11.246  1.00 40.94           O  
+HETATM 1048  O   HOH A 260      -2.991   0.000   0.000  0.50 38.65           O  
+HETATM 1049  O   HOH A 261       1.043 -18.355  18.055  1.00 45.53           O  
+HETATM 1050  O   HOH A 262      -2.492 -17.332  25.955  1.00 46.46           O  
+HETATM 1051  O   HOH A 263      -5.799  -4.641  -7.938  1.00 43.62           O  
+CONECT  112  948  949                                                           
+CONECT  145  948                                                                
+CONECT  178  950                                                                
+CONECT  211  950                                                                
+CONECT  308  950                                                                
+CONECT  341  950                                                                
+CONECT  374  948                                                                
+CONECT  407  948  949                                                           
+CONECT  437  949                                                                
+CONECT  469  949                                                                
+CONECT  504  948  949                                                           
+CONECT  537  948                                                                
+CONECT  570  950                                                                
+CONECT  603  950                                                                
+CONECT  700  950                                                                
+CONECT  749  950                                                                
+CONECT  750  950                                                                
+CONECT  815  948                                                                
+CONECT  816  948                                                                
+CONECT  865  948  949                                                           
+CONECT  884  898  899  922                                                      
+CONECT  885  898  900  901                                                      
+CONECT  886  887  902  923                                                      
+CONECT  887  886  900  924                                                      
+CONECT  888  915  925  926  927                                                 
+CONECT  889  903  904  911                                                      
+CONECT  890  891  917  920                                                      
+CONECT  891  890  892  916                                                      
+CONECT  892  891  893  928                                                      
+CONECT  893  892  894  929                                                      
+CONECT  894  893  895  930                                                      
+CONECT  895  894  896  916                                                      
+CONECT  896  895  913  921                                                      
+CONECT  897  898  914  931                                                      
+CONECT  898  884  885  897                                                      
+CONECT  899  884  915  932                                                      
+CONECT  900  885  887  915                                                      
+CONECT  901  885  902  933                                                      
+CONECT  902  886  901  934                                                      
+CONECT  903  889  918  935                                                      
+CONECT  904  889  905  909                                                      
+CONECT  905  904  906  919                                                      
+CONECT  906  905  907  936                                                      
+CONECT  907  906  908  937                                                      
+CONECT  908  907  909  938                                                      
+CONECT  909  904  908  939                                                      
+CONECT  910  911  919  940                                                      
+CONECT  911  889  910  941                                                      
+CONECT  912  919  942  943  944                                                 
+CONECT  913  896  914  945                                                      
+CONECT  914  897  913                                                           
+CONECT  915  888  899  900                                                      
+CONECT  916  891  895                                                           
+CONECT  917  890  918  946                                                      
+CONECT  918  903  917                                                           
+CONECT  919  905  910  912                                                      
+CONECT  920  890                                                                
+CONECT  921  896                                                                
+CONECT  922  884                                                                
+CONECT  923  886                                                                
+CONECT  924  887                                                                
+CONECT  925  888                                                                
+CONECT  926  888                                                                
+CONECT  927  888                                                                
+CONECT  928  892                                                                
+CONECT  929  893                                                                
+CONECT  930  894                                                                
+CONECT  931  897                                                                
+CONECT  932  899                                                                
+CONECT  933  901                                                                
+CONECT  934  902                                                                
+CONECT  935  903                                                                
+CONECT  936  906                                                                
+CONECT  937  907                                                                
+CONECT  938  908                                                                
+CONECT  939  909                                                                
+CONECT  940  910                                                                
+CONECT  941  911                                                                
+CONECT  942  912                                                                
+CONECT  943  912                                                                
+CONECT  944  912                                                                
+CONECT  945  913                                                                
+CONECT  946  917                                                                
+CONECT  947  996 1007 1034                                                      
+CONECT  948  112  145  374  407                                                 
+CONECT  948  504  537  815  816                                                 
+CONECT  948  865                                                                
+CONECT  949  112  407  437  469                                                 
+CONECT  949  504  865                                                           
+CONECT  950  178  211  308  341                                                 
+CONECT  950  570  603  700  749                                                 
+CONECT  950  750                                                                
+CONECT  951  952  965  966                                                      
+CONECT  952  951  953  967  968                                                 
+CONECT  953  952  954  969  970                                                 
+CONECT  954  953  955  971  972                                                 
+CONECT  955  954  956                                                           
+CONECT  956  955  957  973  974                                                 
+CONECT  957  956  958  975  976                                                 
+CONECT  958  957  959  977  978                                                 
+CONECT  959  958  960  979  980                                                 
+CONECT  960  959  961                                                           
+CONECT  961  960  962  981  982                                                 
+CONECT  962  961  963  983  984                                                 
+CONECT  963  962  964  985  986                                                 
+CONECT  964  963  987  988                                                      
+CONECT  965  951                                                                
+CONECT  966  951                                                                
+CONECT  967  952                                                                
+CONECT  968  952                                                                
+CONECT  969  953                                                                
+CONECT  970  953                                                                
+CONECT  971  954                                                                
+CONECT  972  954                                                                
+CONECT  973  956                                                                
+CONECT  974  956                                                                
+CONECT  975  957                                                                
+CONECT  976  957                                                                
+CONECT  977  958                                                                
+CONECT  978  958                                                                
+CONECT  979  959                                                                
+CONECT  980  959                                                                
+CONECT  981  961                                                                
+CONECT  982  961                                                                
+CONECT  983  962                                                                
+CONECT  984  962                                                                
+CONECT  985  963                                                                
+CONECT  986  963                                                                
+CONECT  987  964                                                                
+CONECT  988  964                                                                
+CONECT  996  947                                                                
+CONECT 1007  947                                                                
+CONECT 1034  947                                                                
+MASTER      338    0    6    0    0    0    0    6  650    1  133    2          
+END                                                                             

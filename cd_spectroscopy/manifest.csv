@@ -1,0 +1,15 @@
+sample_id,filename,type,buffer_conditions,n_scans,notes
+2M6W,2M6W_DE.csv,G4_test_set,"Bf1 (Tris-HCl), Bf2 (KCl), Bf4 (NaCl)",3,G4 anti-parallel
+2MS9,2MS9_DE.csv,G4_test_set,"Bf1, Bf2, Bf4",3,G4 parallel
+5MTA,5MTA_DE.csv,G4_test_set,"Bf1, Bf2, Bf4",3,G4 hybrid
+6GZ6,6GZ6_DE.csv,G4_test_set,"Bf1, Bf2, Bf4",3,G4 parallel
+6ZTE,6ZTE_DE.csv,G4_test_set,"Bf1, Bf2, Bf4",3,G4 parallel
+6ZX7,6ZX7_DE.csv,G4_test_set,"Bf1, Bf2, Bf4",3,G4 anti-parallel
+7LL0,7LL0_DE.csv,G4_test_set,"Bf1, Bf2, Bf4",3,G4 parallel
+8R6D,8R6D_DE.csv,G4_test_set,"Bf1, Bf2, Bf4",3,G4 hybrid
+C10.36,C10.36_DE.csv,G4_aptamer_control,"Bf1, Bf2, Bf4",3,Positive control: aptamer with known G4 fold
+OLIGO 1,OLIGO_1_DE.csv,calibration,"Bf1, Bf2, Bf4",3,Calibration oligo
+OLIGO 2,OLIGO_2_DE.csv,calibration,"Bf1, Bf2, Bf4",3,Calibration oligo
+OLIGO 3,OLIGO_3_DE.csv,calibration,"Bf1, Bf2, Bf4",3,Calibration oligo
+Sgc8-c,Sgc8-c_DE.csv,non_G4_control,"Bf1, Bf2, Bf4",3,Negative control: modified aptamer not expected to form G4
+SL1,SL1_DE.csv,G4_aptamer_control,"Bf1, Bf2, Bf4",3,Positive control: SL1 aptamer

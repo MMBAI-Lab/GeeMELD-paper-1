@@ -1,0 +1,25 @@
+# macOS / Windows / Linux system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office temp files
+~$*
+*.tmp
+*.bak
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python (in case any analysis scripts are added later)
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local-only working files
+*_LOCAL.*
+*_DRAFT.*

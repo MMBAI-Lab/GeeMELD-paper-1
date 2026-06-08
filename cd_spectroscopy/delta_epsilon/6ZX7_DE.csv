@@ -1,0 +1,4429 @@
+ProDataCSV
+
+Title: 
+
+Remarks:
+#User: Chirascan User
+#Date: 2024/11/12
+#Instrument: 0518
+#DetectorType: LAAPD
+#DichOS Calibration Correction Curve: 0518/1
+#HV (CDDC channel): 0 v
+#Time per point: 0.4 s
+#Description: Sample 1
+#Concentration: 0 M
+#Pathlength: 10 mm
+#Temperature: ---- C
+Time Stamp : 2025/04/13 15:15:30
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average A260\Tris HCl solo.dsx.
+
+Time Stamp : 2025/04/13 15:47:45
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average DC\Tris HCl muestras sutracted blanco.dsx.
+
+Time Stamp : 2025/04/13 18:14:53
+Time Stamp : 2025/04/13 18:14:53
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\6ZX7 DE.csv.
+
+
+Last Modified: Sun Apr 13 18:15:05 2025 by unknown.
+
+Options:
+
+Available Dimensions:,2
+Wavelength,Wavelength: 200nm - 340nm,Step Size: 1nm,Bandwidth: 1nm
+Repeat,5 repeats in set., -iter option selected
+
+Available Properties: ,1
+CircularDichroism,
+
+Data:
+
+
+CircularDichroism
+Wavelength,Repeat
+,Subtracted:3,Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:3,Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:3,Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:3,Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:3,
+340,-2.75732,0.105705,-4.92644,0.0326618,-3.01157
+339,2.26698,3.22004,-0.984458,0.93207,-0.224129
+338,2.04863,2.63261,-1.55504,3.94982,-0.0466858
+337,1.43371,-1.86219,-1.59248,-5.15765,-3.08885
+336,-3.12713,-3.95757,-0.928968,1.36003,-0.678222
+335,-0.0736536,-0.379191,-3.2689,-7.01233,2.92761
+334,-1.18339,3.37644,-1.16684,-3.89373,2.48753
+333,1.67856,-1.44754,-2.16447,1.09918,-1.18615
+332,1.24474,0.736828,-3.95597,-1.70105,-2.03536
+331,-2.175,0.773327,-1.55837,-1.0643,-2.03126
+330,1.39089,1.20505,-0.126181,-1.98847,2.68618
+329,0.596159,-0.4604,-1.32876,-1.13079,-2.24151
+328,-2.81439,2.50159,1.21229,-2.15364,0.659395
+327,-6.23481,3.22063,0.464846,0.197973,2.73247
+326,-1.16943,3.15892,0.807272,-2.86257,0.0102508
+325,-0.773197,-0.959899,-0.630356,0.780189,-1.68858
+324,-1.67011,0.454315,-0.682805,0.556767,1.71731
+323,-2.9207,-0.0919269,-0.864016,0.282431,1.02391
+322,2.4458,6.30965,-2.70891,-1.08322,-2.85193
+321,-5.38874,2.59452,1.42908,-0.224825,-2.73299
+320,-2.2562,3.65723,3.3337,-3.21241,0.0153
+319,1.93205,3.12317,0.264816,-2.76974,0.695979
+318,2.41123,3.2486,3.13172,-0.0884818,1.30617
+317,-2.03319,-0.368395,5.09255,-1.01271,-0.241339
+316,-4.82092,-0.136665,3.49775,-1.82873,0.0490562
+315,-0.871381,4.60956,2.46891,-2.60503,0.516553
+314,-2.81117,7.33701,5.20258,1.36644,-2.79444
+313,-1.7597,1.47261,8.95274,-0.517297,-0.027568
+312,3.37111,4.69124,8.12309,1.69229,1.89905
+311,-0.213654,7.02511,9.98951,0.979188,-0.368655
+310,0.955914,8.38577,15.9518,0.234059,-0.149768
+309,-3.08542,12.4768,21.5766,3.06582,2.6553
+308,0.613185,14.5786,21.7064,0.45533,0.200244
+307,0.509285,22.4667,26.3087,3.38628,-1.1484
+306,-0.447524,24.9204,35.8566,1.7944,1.38181
+305,2.23581,30.32,39.688,5.44761,-1.37055
+304,0.932346,38.3729,48.8332,3.26538,-0.580489
+303,1.81687,44.894,57.76,-0.604511,5.15209
+302,1.71209,53.7283,59.8888,5.92075,5.08221
+301,3.15476,60.6399,68.5398,5.20058,9.08507
+300,5.15854,65.9044,71.8942,3.52025,2.62806
+299,1.06363,67.3782,76.4709,5.91212,3.90926
+298,-0.50241,72.0328,82.1512,4.76677,2.31776
+297,-3.02865,75.0921,81.2963,2.63118,5.80911
+296,0.940688,74.2142,84.1415,4.97685,6.00006
+295,-2.25824,78.2662,82.5862,-0.055127,4.44725
+294,4.78584,70.4994,79.5837,3.92764,2.4988
+293,4.2795,67.3541,80.4263,0.617679,5.89506
+292,-0.53392,75.683,77.571,4.17988,5.72274
+291,2.85998,68.993,72.5821,3.67456,6.53277
+290,4.77153,63.2889,67.9873,5.07132,7.35675
+289,9.05635,61.8256,62.7842,7.56407,9.36507
+288,8.40381,63.609,54.3745,9.22727,12.8121
+287,-0.973004,57.2835,49.743,8.47674,12.9222
+286,5.77297,58.6585,42.9476,5.97784,18.0393
+285,10.6921,52.5795,36.7386,10.4767,21.3515
+284,7.9568,49.2474,28.9817,7.93086,26.5764
+283,11.2399,46.2869,20.863,8.45057,27.1627
+282,15.4567,43.133,26.1642,13.1165,35.9092
+281,10.2753,46.4892,19.1821,12.1219,41.9842
+280,14.2897,44.8357,2.40867,16.494,42.0538
+279,26.7651,44.3927,7.29724,20.9493,52.0907
+278,15.2391,49.8074,3.09352,19.7193,54.9948
+277,7.30345,51.1103,-1.62892,20.7925,60.9599
+276,18.6245,57.4618,-3.94166,21.6453,74.7607
+275,26.2865,62.5862,0.178769,25.0204,70.0236
+274,24.3556,69.7329,-3.04414,28.5737,83.7523
+273,30.9354,72.3595,-4.09304,32.2608,94.507
+272,32.5269,68.5914,-7.02733,36.8218,94.8612
+271,35.2709,84.72,-5.75408,42.8772,102.918
+270,36.8052,81.4285,-6.64308,40.216,109.401
+269,41.6653,87.3569,-17.4043,48.233,114.322
+268,50.708,87.942,-6.14355,53.5401,118.329
+267,39.2351,105.257,-0.996184,51.3441,125.056
+266,53.2924,107.712,-16.6903,56.8234,132.719
+265,58.9751,108.636,-7.14046,63.5257,135.673
+264,65.9943,101.226,-7.63156,67.2068,140.356
+263,74.6877,104.786,-8.66201,74.3503,140.812
+262,75.9785,95.09,-4.86557,77.2991,142.239
+261,73.7551,98.8281,-5.90245,77.3556,137.827
+260,79.6403,96.2912,-13.4375,79.7402,136.684
+259,80.2161,83.5601,-3.75403,84.6977,132.105
+258,78.2331,80.7968,-1.04298,79.7332,122.086
+257,73.0699,63.725,-2.81877,72.3232,109.205
+256,73.4326,67.6094,-3.43841,69.1717,94.1088
+255,71.6269,46.525,-0.370524,72.8741,83.515
+254,63.6617,43.7841,-3.27081,62.1553,74.1839
+253,57.8229,35.0359,-10.5154,51.1933,51.3007
+252,49.21,27.3572,-7.82146,49.9655,38.7969
+251,36.9867,21.7888,-3.91109,37.7187,19.8354
+250,34.9057,9.33313,-0.168234,28.4296,0.478782
+249,30.7745,-0.523726,-8.24943,17.8782,-8.92218
+248,19.0708,-1.99245,-1.53576,13.1872,-24.1447
+247,14.4221,-4.10378,-7.75352,1.654,-35.7992
+246,1.68421,-9.99425,-6.06902,3.68159,-42.438
+245,-5.46638,-16.1565,-0.925476,-6.25517,-51.7331
+244,-10.2969,-22.332,1.50212,-13.0696,-54.7826
+243,-11.6857,-17.6866,-4.45053,-13.0966,-56.2787
+242,-10.9964,-23.0018,2.96541,-13.4576,-56.2223
+241,-22.7526,-17.1567,-6.08457,-20.6575,-57.2946
+240,-22.1878,-15.2003,3.85036,-12.5564,-59.5597
+239,-20.3809,-19.0627,-3.26527,-20.0097,-55.9054
+238,-24.0486,-13.2383,1.1895,-17.7644,-54.7129
+237,-18.9361,-13.5664,2.47471,-22.0516,-49.288
+236,-14.3396,-19.482,-2.1525,-22.1638,-47.543
+235,-19.8042,-9.08309,-3.41268,-21.1787,-37.6637
+234,-21.4526,-14.7179,8.84033,-22.7831,-37.1487
+233,-12.6092,-8.25917,8.6323,-18.1465,-29.0901
+232,-13.8518,-3.3721,4.16032,-17.0642,-24.4217
+231,-7.7314,-6.3192,5.28778,-18.2745,-27.4324
+230,-3.42687,4.18273,4.11558,-7.98486,-17.1103
+229,-12.1502,7.30196,6.29338,-15.0311,-19.5722
+228,1.80142,1.72724,7.81786,-3.39639,-10.8633
+227,7.45478,12.8562,20.0242,1.82856,-8.84588
+226,0.785872,17.1614,18.1705,4.20211,-0.603883
+225,11.7441,17.6312,27.3479,13.9927,-0.867298
+224,13.3579,19.016,34.1418,11.7217,5.46863
+223,25.7601,32.0932,33.0849,19.0508,8.7322
+222,32.1009,31.994,40.0567,20.3699,12.2878
+221,35.292,36.2482,40.16,28.0004,9.22745
+220,48.9208,44.1881,45.6559,29.4609,19.3033
+219,51.9989,52.5729,50.2001,43.0258,28.1818
+218,57.9659,60.6543,62.0318,43.9091,39.7587
+217,60.0177,55.1186,56.7232,47.857,44.9645
+216,61.0379,63.8646,57.244,55.4438,49.5905
+215,68.7939,72.5351,67.2751,55.0982,55.7609
+214,68.3451,78.6601,61.3818,58.7516,66.4202
+213,72.3796,99.3723,72.0695,62.8353,75.6437
+212,69.9493,109.42,62.6297,59.2338,81.063
+211,63.5024,100.094,68.3071,62.0222,86.8175
+210,53.0499,132.358,54.1342,50.4685,92.6233
+209,43.2096,119.778,50.0135,40.8258,92.0659
+208,14.468,119.354,44.2812,25.8219,91.7813
+207,-1.81048,123.933,24.7792,-2.24249,77.5606
+206,-14.6625,115.899,13.2789,-25.5597,67.1759
+205,-31.9176,105.914,-2.98182,-40.9784,65.4626
+204,-45.1838,108.718,7.57654,-64.5818,66.2123
+203,-82.3713,97.1942,-5.24575,-59.8866,40.5347
+202,-74.1448,77.0416,-0.459979,-94.5316,22.0583
+201,-81.6279,72.4402,-30.4666,-90.0756,19.2341
+200,-114.41,63.9226,-40.5818,-77.6874,16.043
+
+
+History: 
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 13:57:43 2024
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 14:09:25 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00003_SL1.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 14:09:25 2024
+
+- File ID : {477BD5DA-99B9-4cea-8D23-15F39857CF7A}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 14:28:40 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00004_8R6D.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 14:28:40 2024
+
+- File ID : {08052B30-8B6B-465f-9E58-122C3E034415}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 14:37:09 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00005_6ZTE.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 14:37:09 2024
+
+- File ID : {F80E28AA-83B4-4884-AC3A-C5C2073055A8}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 14:44:35 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00006_6ZX7.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 14:44:35 2024
+
+- File ID : {2CBA3B07-C029-45fd-9441-9E576BAFCECE}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 14:51:39 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00007_7LL0.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 14:51:39 2024
+
+- File ID : {4E847135-E90C-4dfb-A021-28D8C2E331AB}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 15:00:10 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00008_5MTA.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 15:00:10 2024
+
+- File ID : {10360842-A416-4d58-8AD6-FDAF15F6A40A}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 15:07:56 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00009_6GZ6.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 15:07:56 2024
+
+- File ID : {AA36966E-69DD-4008-B8C0-B1F2EC97DE10}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 15:15:18 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00010_2MS9.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 15:15:18 2024
+
+- File ID : {D7AF869E-8E97-4a6b-8070-681CBCD7D1A0}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 15:23:32 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00011_2M6W.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 15:23:32 2024
+
+- File ID : {38A6B456-1128-48ce-91B5-526F2DA22E73}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 15:30:42 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00012_oligo1.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 15:30:42 2024
+
+- File ID : {7CDF435A-276C-4aa2-AE60-9F7019B793F7}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 15:38:25 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00013_oligo2.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 15:38:25 2024
+
+- File ID : {F47C18FC-237A-4394-8FFF-A3F6BB6CE313}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 15:46:00 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00014_oligo3.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 15:46:00 2024
+
+- File ID : {85D732B8-948E-4a88-901F-BB9C40D4E0FA}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 15:53:09 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00015_SGC8.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 15:53:09 2024
+
+- File ID : {DE64DB37-1093-41bc-A0C6-A81A1589DF70}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 16:00:32 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF1 Tris HCl\Santi_121124_00016_C10.36.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 16:00:32 2024
+
+- File ID : {960227D7-049F-4dbb-AEA5-1F05322050DF}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:14:31 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+0
+1
+2
+New line :  Average::0
+Time Stamp : Sun Apr 13 15:14:36 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00003_SL1.dsx::0
+Santi_121124_00003_SL1.dsx::1
+Santi_121124_00003_SL1.dsx::2
+New line :  Average::1
+Time Stamp : Sun Apr 13 15:14:38 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00004_8R6D.dsx::0
+Santi_121124_00004_8R6D.dsx::1
+Santi_121124_00004_8R6D.dsx::2
+New line :  Average::2
+Time Stamp : Sun Apr 13 15:14:40 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00005_6ZTE.dsx::0
+Santi_121124_00005_6ZTE.dsx::1
+Santi_121124_00005_6ZTE.dsx::2
+New line :  Average::3
+Time Stamp : Sun Apr 13 15:14:42 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00006_6ZX7.dsx::0
+Santi_121124_00006_6ZX7.dsx::1
+Santi_121124_00006_6ZX7.dsx::2
+New line :  Average::4
+Time Stamp : Sun Apr 13 15:14:44 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00007_7LL0.dsx::0
+Santi_121124_00007_7LL0.dsx::1
+Santi_121124_00007_7LL0.dsx::2
+New line :  Average::5
+Time Stamp : Sun Apr 13 15:14:46 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00008_5MTA.dsx::0
+Santi_121124_00008_5MTA.dsx::1
+Santi_121124_00008_5MTA.dsx::2
+New line :  Average::6
+Time Stamp : Sun Apr 13 15:14:48 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00009_6GZ6.dsx::0
+Santi_121124_00009_6GZ6.dsx::1
+Santi_121124_00009_6GZ6.dsx::2
+New line :  Average::7
+Time Stamp : Sun Apr 13 15:14:50 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+0
+1
+2
+Santi_121124_00003_SL1.dsx::0
+Santi_121124_00003_SL1.dsx::1
+Santi_121124_00003_SL1.dsx::2
+Santi_121124_00004_8R6D.dsx::0
+Santi_121124_00004_8R6D.dsx::1
+Santi_121124_00004_8R6D.dsx::2
+Santi_121124_00005_6ZTE.dsx::0
+Santi_121124_00005_6ZTE.dsx::1
+Santi_121124_00005_6ZTE.dsx::2
+Santi_121124_00006_6ZX7.dsx::0
+Santi_121124_00006_6ZX7.dsx::1
+Santi_121124_00006_6ZX7.dsx::2
+Santi_121124_00007_7LL0.dsx::0
+Santi_121124_00007_7LL0.dsx::1
+Santi_121124_00007_7LL0.dsx::2
+Santi_121124_00008_5MTA.dsx::0
+Santi_121124_00008_5MTA.dsx::1
+Santi_121124_00008_5MTA.dsx::2
+Santi_121124_00009_6GZ6.dsx::0
+Santi_121124_00009_6GZ6.dsx::1
+Santi_121124_00009_6GZ6.dsx::2
+Time Stamp : Sun Apr 13 15:14:53 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00010_2MS9.dsx::0
+Santi_121124_00010_2MS9.dsx::1
+Santi_121124_00010_2MS9.dsx::2
+New line :  Average::8
+Time Stamp : Sun Apr 13 15:15:02 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00011_2M6W.dsx::0
+Santi_121124_00011_2M6W.dsx::1
+Santi_121124_00011_2M6W.dsx::2
+New line :  Average::9
+Time Stamp : Sun Apr 13 15:15:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00012_oligo1.dsx::0
+Santi_121124_00012_oligo1.dsx::1
+Santi_121124_00012_oligo1.dsx::2
+New line :  Average::10
+Time Stamp : Sun Apr 13 15:15:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00013_oligo2.dsx::0
+Santi_121124_00013_oligo2.dsx::1
+Santi_121124_00013_oligo2.dsx::2
+New line :  Average::11
+Time Stamp : Sun Apr 13 15:15:09 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00014_oligo3.dsx::0
+Santi_121124_00014_oligo3.dsx::1
+Santi_121124_00014_oligo3.dsx::2
+New line :  Average::12
+Time Stamp : Sun Apr 13 15:15:11 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00015_SGC8.dsx::0
+Santi_121124_00015_SGC8.dsx::1
+Santi_121124_00015_SGC8.dsx::2
+New line :  Average::13
+Time Stamp : Sun Apr 13 15:15:13 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Santi_121124_00016_C10.36.dsx::0
+Santi_121124_00016_C10.36.dsx::1
+Santi_121124_00016_C10.36.dsx::2
+New line :  Average::14
+Time Stamp : Sun Apr 13 15:15:15 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Santi_121124_00010_2MS9.dsx::0
+Santi_121124_00010_2MS9.dsx::1
+Santi_121124_00010_2MS9.dsx::2
+Santi_121124_00011_2M6W.dsx::0
+Santi_121124_00011_2M6W.dsx::1
+Santi_121124_00011_2M6W.dsx::2
+Santi_121124_00012_oligo1.dsx::0
+Santi_121124_00012_oligo1.dsx::1
+Santi_121124_00012_oligo1.dsx::2
+Santi_121124_00013_oligo2.dsx::0
+Santi_121124_00013_oligo2.dsx::1
+Santi_121124_00013_oligo2.dsx::2
+Santi_121124_00014_oligo3.dsx::0
+Santi_121124_00014_oligo3.dsx::1
+Santi_121124_00014_oligo3.dsx::2
+Santi_121124_00015_SGC8.dsx::0
+Santi_121124_00015_SGC8.dsx::1
+Santi_121124_00015_SGC8.dsx::2
+Santi_121124_00016_C10.36.dsx::0
+Santi_121124_00016_C10.36.dsx::1
+Santi_121124_00016_C10.36.dsx::2
+Time Stamp : Sun Apr 13 15:15:20 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:15:30 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline set : Average:0 
+Time Stamp : Sun Apr 13 15:47:00 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:1
+New line :  Subtracted::0
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:2
+New line :  Subtracted::1
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:3
+New line :  Subtracted::2
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:4
+New line :  Subtracted::3
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:5
+New line :  Subtracted::4
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:6
+New line :  Subtracted::5
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:7
+New line :  Subtracted::6
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:8
+New line :  Subtracted::7
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:9
+New line :  Subtracted::8
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:10
+New line :  Subtracted::9
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:11
+New line :  Subtracted::10
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:12
+New line :  Subtracted::11
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:13
+New line :  Subtracted::12
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Average:14
+New line :  Subtracted::13
+Time Stamp : Sun Apr 13 15:47:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Average:1
+Average:2
+Average:3
+Average:4
+Average:5
+Average:6
+Average:7
+Average:8
+Average:9
+Average:10
+Average:11
+Average:12
+Average:13
+Average:14
+Time Stamp : Sun Apr 13 15:47:08 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline unset : Average:0 
+ Time Stamp : Sun Apr 13 15:47:12 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Average:0
+Time Stamp : Sun Apr 13 15:47:26 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:47:45 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:1
+Subtracted:2
+Subtracted:3
+Subtracted:4
+Subtracted:5
+Subtracted:6
+Subtracted:7
+Subtracted:8
+Subtracted:9
+Subtracted:10
+Subtracted:11
+Subtracted:12
+Subtracted:13
+Time Stamp : Sun Apr 13 17:15:30 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 16:10:57 2024
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 16:16:43 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00018_SL1.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 16:16:43 2024
+
+- File ID : {8F5E8DFE-9CAC-48f3-B714-73D0FC3FB7BC}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 16:24:36 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00019_8R6D.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 16:24:36 2024
+
+- File ID : {A3963371-1876-46d1-9569-945EFDCFB70D}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 16:32:01 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00020_6ZTE.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 16:32:01 2024
+
+- File ID : {CB8EDACB-1677-4fab-AE86-C55DCEDF5897}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 16:39:59 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00021_6ZX7.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 16:39:59 2024
+
+- File ID : {AE2B1E66-4281-494c-8DB7-BAF8DFAC0AA9}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 16:48:05 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00022_7LL0.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 16:48:05 2024
+
+- File ID : {6F9FDF86-E5A4-43a5-A270-004CC4953139}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 16:56:56 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00023_5MTA.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 16:56:56 2024
+
+- File ID : {D69BDBB2-AE1F-483f-A961-43D9312262B7}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 17:03:59 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00024_6GZ6.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 17:03:59 2024
+
+- File ID : {E8DABE54-5DD2-49be-95D8-9F1BFDA36D35}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 17:10:36 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00025_2MS9.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 17:10:36 2024
+
+- File ID : {3F22B47C-816B-43fe-88D3-0B7991F0907C}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 17:17:25 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00026_2M6W.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 17:17:25 2024
+
+- File ID : {0D5888A8-C9EF-4f2f-BCFC-32468E947B9A}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 17:24:08 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00027_oligo1.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 17:24:08 2024
+
+- File ID : {55F6337B-350B-4d5b-AAE5-659ED90F8986}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 17:31:12 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00028_oligo2.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 17:31:12 2024
+
+- File ID : {0621C477-B839-4f58-A057-48A490C13810}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 17:38:30 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00029_oligo3.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 17:38:30 2024
+
+- File ID : {2C7B184F-0193-4e42-A455-24C88D985811}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 17:45:23 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00030_SGC8.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 17:45:23 2024
+
+- File ID : {4722FEDF-8192-463c-8C29-FFD9B7AF3C28}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Tue Nov 12 17:51:58 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF2 Tris HCl KCl\Santi_121124_00031_C10.36.dsx
+Attributes :
+- Time Stamp :Tue Nov 12 17:51:58 2024
+
+- File ID : {E9E047D1-AFFD-4d6b-B742-BCA134731579}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:20:40 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::0
+Time Stamp : Sun Apr 13 15:20:46 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00018_SL1.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00018_SL1.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00018_SL1.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::1
+Time Stamp : Sun Apr 13 15:20:48 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00019_8R6D.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00019_8R6D.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00019_8R6D.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::2
+Time Stamp : Sun Apr 13 15:20:51 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00020_6ZTE.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00020_6ZTE.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00020_6ZTE.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::3
+Time Stamp : Sun Apr 13 15:20:52 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00021_6ZX7.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00021_6ZX7.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00021_6ZX7.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::4
+Time Stamp : Sun Apr 13 15:20:54 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00022_7LL0.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00022_7LL0.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00022_7LL0.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::5
+Time Stamp : Sun Apr 13 15:20:56 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00023_5MTA.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00023_5MTA.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00023_5MTA.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::6
+Time Stamp : Sun Apr 13 15:20:58 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00024_6GZ6.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00024_6GZ6.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00024_6GZ6.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::7
+Time Stamp : Sun Apr 13 15:21:00 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl KCl muestras sutracted blanco.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00018_SL1.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00018_SL1.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00018_SL1.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00019_8R6D.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00019_8R6D.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00019_8R6D.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00020_6ZTE.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00020_6ZTE.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00020_6ZTE.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00021_6ZX7.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00021_6ZX7.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00021_6ZX7.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00022_7LL0.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00022_7LL0.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00022_7LL0.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00023_5MTA.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00023_5MTA.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00023_5MTA.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00024_6GZ6.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00024_6GZ6.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00024_6GZ6.dsx::2
+Time Stamp : Sun Apr 13 15:21:03 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00025_2MS9.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00025_2MS9.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00025_2MS9.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::8
+Time Stamp : Sun Apr 13 15:21:08 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00026_2M6W.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00026_2M6W.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00026_2M6W.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::9
+Time Stamp : Sun Apr 13 15:21:11 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00027_oligo1.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00027_oligo1.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00027_oligo1.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::10
+Time Stamp : Sun Apr 13 15:21:13 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00028_oligo2.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00028_oligo2.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00028_oligo2.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::11
+Time Stamp : Sun Apr 13 15:21:15 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00029_oligo3.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00029_oligo3.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00029_oligo3.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::12
+Time Stamp : Sun Apr 13 15:21:17 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00030_SGC8.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00030_SGC8.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00030_SGC8.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::13
+Time Stamp : Sun Apr 13 15:21:19 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00031_C10.36.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00031_C10.36.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00031_C10.36.dsx::2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Average::14
+Time Stamp : Sun Apr 13 15:21:22 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00025_2MS9.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00025_2MS9.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00025_2MS9.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00026_2M6W.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00026_2M6W.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00026_2M6W.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00027_oligo1.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00027_oligo1.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00027_oligo1.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00028_oligo2.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00028_oligo2.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00028_oligo2.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00029_oligo3.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00029_oligo3.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00029_oligo3.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00030_SGC8.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00030_SGC8.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00030_SGC8.dsx::2
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00031_C10.36.dsx::0
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00031_C10.36.dsx::1
+Tris HCl KCl muestras sutracted blanco.dsx::Santi_121124_00031_C10.36.dsx::2
+Time Stamp : Sun Apr 13 15:21:27 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:21:34 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline set : Average:0 
+Time Stamp : Sun Apr 13 15:48:25 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:1
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::0
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:2
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::1
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:3
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::2
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:4
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::3
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:5
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::4
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:6
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::5
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:7
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::6
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:8
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::7
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:9
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::8
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:10
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::9
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:11
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::10
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:12
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::11
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:13
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::12
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl KCl muestras sutracted blanco.dsx::Average:14
+New line :  Tris HCl KCl muestras sutracted blanco.dsx::Subtracted::13
+Time Stamp : Sun Apr 13 15:48:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline unset : Average:0 
+ Time Stamp : Sun Apr 13 15:48:35 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl KCl muestras sutracted blanco.dsx::Average:0
+Tris HCl KCl muestras sutracted blanco.dsx::Average:1
+Tris HCl KCl muestras sutracted blanco.dsx::Average:2
+Tris HCl KCl muestras sutracted blanco.dsx::Average:3
+Tris HCl KCl muestras sutracted blanco.dsx::Average:4
+Tris HCl KCl muestras sutracted blanco.dsx::Average:5
+Tris HCl KCl muestras sutracted blanco.dsx::Average:6
+Tris HCl KCl muestras sutracted blanco.dsx::Average:7
+Tris HCl KCl muestras sutracted blanco.dsx::Average:8
+Tris HCl KCl muestras sutracted blanco.dsx::Average:9
+Tris HCl KCl muestras sutracted blanco.dsx::Average:10
+Tris HCl KCl muestras sutracted blanco.dsx::Average:11
+Tris HCl KCl muestras sutracted blanco.dsx::Average:12
+Tris HCl KCl muestras sutracted blanco.dsx::Average:13
+Tris HCl KCl muestras sutracted blanco.dsx::Average:14
+Time Stamp : Sun Apr 13 15:48:36 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:48:42 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average DC\Tris HCl KCl muestras sutracted blanco.dsx
+Attributes :
+- Time Stamp :Sun Apr 13 15:48:42 2025
+
+- File ID : {E540EEE8-03C1-4dd7-BF8F-8E8D47FBCE09}
+- Is CFR Compliant : false
+- Data has been modified:
+- Parent File Name : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average DC\Tris HCl KCl solo y muestras.dsx
+- Parent File ID   : {61F2B627-A097-481d-8BED-B98BC92D2B72}
+
+Time Stamp : Sun Apr 13 17:15:58 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:13
+Time Stamp : Sun Apr 13 17:16:06 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 10:02:45 2024
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 10:08:36 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00035_SL1.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 10:08:36 2024
+
+- File ID : {B7482497-526C-42c5-AB38-F6B514F981FF}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 10:15:58 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00036_8R6D.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 10:15:58 2024
+
+- File ID : {BB20EC4C-C699-4c7a-BD2E-6F6DD2D55A7A}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 10:22:47 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00037_6ZTE.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 10:22:47 2024
+
+- File ID : {DEF925C6-80DF-487b-AA1C-CC58CF5AC521}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 10:29:57 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00038_6ZX7.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 10:29:57 2024
+
+- File ID : {227BE5AB-48B9-404b-90C2-E31A8ADFFC44}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 10:36:37 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00039_7LL0.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 10:36:37 2024
+
+- File ID : {366D091C-44C1-429f-8620-61CE65C47F77}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 10:43:43 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00040_5MTA.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 10:43:43 2024
+
+- File ID : {1CAFA8F1-B7C4-4ff6-8165-9DE6D6C6F697}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 10:50:20 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00041_6GZ6.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 10:50:20 2024
+
+- File ID : {52C8FC4C-EB21-4261-A203-00F3625B1547}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 10:57:22 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00042_2MS9.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 10:57:22 2024
+
+- File ID : {8717FA6A-BBD0-4935-9547-DA6C555E5C7F}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 11:04:03 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00043_2M6W.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 11:04:03 2024
+
+- File ID : {B62223C3-A502-4e99-8354-A113C2E41147}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 11:10:58 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00044_oligo1.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 11:10:58 2024
+
+- File ID : {EEA7CD1A-E7E3-4667-BA5D-78E047500026}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 11:18:25 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00045_oligo2.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 11:18:25 2024
+
+- File ID : {0E952A22-D16A-41e2-81A9-E3CE3621E9FD}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 11:25:33 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00047_oligo3.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 11:25:33 2024
+
+- File ID : {45A7C4DE-5BFB-41f1-93DF-2C64848234DB}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 11:32:04 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00048_SGC8.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 11:32:04 2024
+
+- File ID : {2D251389-2B46-41a2-BD95-6653495C7A7D}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 11:39:23 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF4 Tris HCl NaCl\Santi_121124_00049_C10.36.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 11:39:23 2024
+
+- File ID : {FEEEC6AD-A13C-4be5-97C0-8C806D64B3B7}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:27:42 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::0
+Time Stamp : Sun Apr 13 15:30:58 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00035_SL1.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00035_SL1.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00035_SL1.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::1
+Time Stamp : Sun Apr 13 15:31:00 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00036_8R6D.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00036_8R6D.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00036_8R6D.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::2
+Time Stamp : Sun Apr 13 15:31:03 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00037_6ZTE.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00037_6ZTE.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00037_6ZTE.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::3
+Time Stamp : Sun Apr 13 15:31:04 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00038_6ZX7.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00038_6ZX7.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00038_6ZX7.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::4
+Time Stamp : Sun Apr 13 15:31:07 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00039_7LL0.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00039_7LL0.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00039_7LL0.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::5
+Time Stamp : Sun Apr 13 15:31:09 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00040_5MTA.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00040_5MTA.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00040_5MTA.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::6
+Time Stamp : Sun Apr 13 15:31:10 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00041_6GZ6.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00041_6GZ6.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00041_6GZ6.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::7
+Time Stamp : Sun Apr 13 15:31:13 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00042_2MS9.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00042_2MS9.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00042_2MS9.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::8
+Time Stamp : Sun Apr 13 15:31:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl NaCl muestras sutracted blanco.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00035_SL1.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00035_SL1.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00035_SL1.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00036_8R6D.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00036_8R6D.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00036_8R6D.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00037_6ZTE.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00037_6ZTE.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00037_6ZTE.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00038_6ZX7.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00038_6ZX7.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00038_6ZX7.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00039_7LL0.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00039_7LL0.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00039_7LL0.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00040_5MTA.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00040_5MTA.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00040_5MTA.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00041_6GZ6.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00041_6GZ6.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00041_6GZ6.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00042_2MS9.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00042_2MS9.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00042_2MS9.dsx::2
+Time Stamp : Sun Apr 13 15:31:26 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00043_2M6W.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00043_2M6W.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00043_2M6W.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::9
+Time Stamp : Sun Apr 13 15:31:35 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00044_oligo1.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00044_oligo1.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00044_oligo1.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::10
+Time Stamp : Sun Apr 13 15:31:37 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00045_oligo2.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00045_oligo2.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00045_oligo2.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::11
+Time Stamp : Sun Apr 13 15:31:39 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00047_oligo3.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00047_oligo3.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00047_oligo3.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::12
+Time Stamp : Sun Apr 13 15:31:41 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00048_SGC8.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00048_SGC8.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00048_SGC8.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::13
+Time Stamp : Sun Apr 13 15:31:43 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00049_C10.36.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00049_C10.36.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00049_C10.36.dsx::2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Average::14
+Time Stamp : Sun Apr 13 15:31:46 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00043_2M6W.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00043_2M6W.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00043_2M6W.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00044_oligo1.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00044_oligo1.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00044_oligo1.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00045_oligo2.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00045_oligo2.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00045_oligo2.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00047_oligo3.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00047_oligo3.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00047_oligo3.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00048_SGC8.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00048_SGC8.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00048_SGC8.dsx::2
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00049_C10.36.dsx::0
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00049_C10.36.dsx::1
+Tris HCl NaCl muestras sutracted blanco.dsx::Santi_121124_00049_C10.36.dsx::2
+Time Stamp : Sun Apr 13 15:31:49 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:31:56 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline set : Average:0 
+Time Stamp : Sun Apr 13 15:49:03 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:1
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::0
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:2
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::1
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:3
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::2
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:4
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::3
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:5
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::4
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:6
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::5
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:7
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::6
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:8
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::7
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:9
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::8
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:10
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::9
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:11
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::10
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:12
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::11
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:13
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::12
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl NaCl muestras sutracted blanco.dsx::Average:14
+New line :  Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted::13
+Time Stamp : Sun Apr 13 15:49:06 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:1
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:2
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:3
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:4
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:5
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:6
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:7
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:8
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:9
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:10
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:11
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:12
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:13
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:14
+Time Stamp : Sun Apr 13 15:49:08 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline unset : Average:0 
+ Time Stamp : Sun Apr 13 15:49:10 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl NaCl muestras sutracted blanco.dsx::Average:0
+Time Stamp : Sun Apr 13 15:49:11 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:49:26 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average DC\Tris HCl NaCl muestras sutracted blanco.dsx
+Attributes :
+- Time Stamp :Sun Apr 13 15:49:26 2025
+
+- File ID : {C7F34ED3-B81D-40b1-AE2A-260463F923CD}
+- Is CFR Compliant : false
+- Data has been modified:
+- Parent File Name : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average DC\Tris HCl NaCl solo y muestras.dsx
+- Parent File ID   : {5ED2BD7F-907C-4691-A59D-7FF400FE21F6}
+
+Time Stamp : Sun Apr 13 17:16:26 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:13
+Time Stamp : Sun Apr 13 17:16:35 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 11:49:53 2024
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 11:55:19 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00051_SL1.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 11:55:19 2024
+
+- File ID : {DC804FBA-C9A9-456c-91AD-8AB468F7D2CC}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 12:02:51 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00052_8R6D.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 12:02:51 2024
+
+- File ID : {09710089-E368-4a0c-A477-D2D91348CF83}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 12:10:27 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00053_6ZTE.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 12:10:27 2024
+
+- File ID : {0F3306FA-0052-488e-81FF-D4F084E0274E}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 12:17:45 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00054_6ZX7.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 12:17:45 2024
+
+- File ID : {CB8B228D-B036-4bf1-B095-A1E5DE8AC310}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 12:26:04 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00055_7LL0.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 12:26:04 2024
+
+- File ID : {1EAABB15-1756-49f6-AD69-A93E7D471F64}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 12:33:43 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00056_5MTA.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 12:33:43 2024
+
+- File ID : {E07E8286-22A8-49b9-84F9-D7C4A9F0F792}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 12:42:58 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00057_6GZ6.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 12:42:58 2024
+
+- File ID : {6418D1E7-1BAD-4d69-97F1-67F58F48A194}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 12:49:48 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00058_2MS9.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 12:49:48 2024
+
+- File ID : {4C96B638-267A-4768-8773-AABE818AD0A1}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 12:56:51 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00059_2M6W.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 12:56:51 2024
+
+- File ID : {9E5911B4-7A67-41ba-8ECB-8D65FCCAC8E3}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 13:04:14 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00060_oligo1.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 13:04:14 2024
+
+- File ID : {9C656495-27B9-42f9-8A32-F1818A44AF6B}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 13:11:22 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00061_oligo2.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 13:11:22 2024
+
+- File ID : {34052CB7-7FBC-4c49-9F0E-A4957F863A50}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 13:18:23 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00062_oligo3.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 13:18:23 2024
+
+- File ID : {8634D56F-40FE-44dd-B9FE-4D86E5CBE361}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 13:24:46 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00063_SGC8.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 13:24:46 2024
+
+- File ID : {7BABA0EC-E75D-4212-818A-94743D1899FA}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 13:31:27 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF3 Tris HCl LiCl\Santi_121124_00064_C10.36.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 13:31:27 2024
+
+- File ID : {7260EDE8-DE23-46f1-85A5-7DF93CDD83C0}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:37:49 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::0
+Time Stamp : Sun Apr 13 15:37:56 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00051_SL1.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00051_SL1.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00051_SL1.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::1
+Time Stamp : Sun Apr 13 15:37:59 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00052_8R6D.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00052_8R6D.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00052_8R6D.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::2
+Time Stamp : Sun Apr 13 15:38:01 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00053_6ZTE.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00053_6ZTE.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00053_6ZTE.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::3
+Time Stamp : Sun Apr 13 15:38:03 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00054_6ZX7.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00054_6ZX7.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00054_6ZX7.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::4
+Time Stamp : Sun Apr 13 15:38:05 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00055_7LL0.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00055_7LL0.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00055_7LL0.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::5
+Time Stamp : Sun Apr 13 15:38:07 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00056_5MTA.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00056_5MTA.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00056_5MTA.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::6
+Time Stamp : Sun Apr 13 15:38:09 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00057_6GZ6.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00057_6GZ6.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00057_6GZ6.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::7
+Time Stamp : Sun Apr 13 15:38:11 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00058_2MS9.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00058_2MS9.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00058_2MS9.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::8
+Time Stamp : Sun Apr 13 15:38:15 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl LiCl muestras sutracted blanco.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00051_SL1.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00051_SL1.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00051_SL1.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00052_8R6D.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00052_8R6D.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00052_8R6D.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00053_6ZTE.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00053_6ZTE.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00053_6ZTE.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00054_6ZX7.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00054_6ZX7.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00054_6ZX7.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00055_7LL0.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00055_7LL0.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00055_7LL0.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00056_5MTA.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00056_5MTA.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00056_5MTA.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00057_6GZ6.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00057_6GZ6.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00057_6GZ6.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00058_2MS9.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00058_2MS9.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00058_2MS9.dsx::2
+Time Stamp : Sun Apr 13 15:38:19 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00059_2M6W.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00059_2M6W.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00059_2M6W.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::9
+Time Stamp : Sun Apr 13 15:38:25 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00060_oligo1.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00060_oligo1.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00060_oligo1.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::10
+Time Stamp : Sun Apr 13 15:38:29 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00061_oligo2.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00061_oligo2.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00061_oligo2.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::11
+Time Stamp : Sun Apr 13 15:38:31 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00062_oligo3.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00062_oligo3.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00062_oligo3.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::12
+Time Stamp : Sun Apr 13 15:38:33 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00063_SGC8.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00063_SGC8.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00063_SGC8.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::13
+Time Stamp : Sun Apr 13 15:38:35 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00064_C10.36.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00064_C10.36.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00064_C10.36.dsx::2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Average::14
+Time Stamp : Sun Apr 13 15:38:37 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00059_2M6W.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00059_2M6W.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00059_2M6W.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00060_oligo1.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00060_oligo1.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00060_oligo1.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00061_oligo2.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00061_oligo2.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00061_oligo2.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00062_oligo3.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00062_oligo3.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00062_oligo3.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00063_SGC8.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00063_SGC8.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00063_SGC8.dsx::2
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00064_C10.36.dsx::0
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00064_C10.36.dsx::1
+Tris HCl LiCl muestras sutracted blanco.dsx::Santi_121124_00064_C10.36.dsx::2
+Time Stamp : Sun Apr 13 15:38:39 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:38:52 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline set : Average:0 
+Time Stamp : Sun Apr 13 15:50:16 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:1
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::0
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:2
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::1
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:3
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::2
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:4
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::3
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:5
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::4
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:6
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::5
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:7
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::6
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:8
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::7
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:9
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::8
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:10
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::9
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:11
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::10
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:12
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::11
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:13
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::12
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl LiCl muestras sutracted blanco.dsx::Average:14
+New line :  Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted::13
+Time Stamp : Sun Apr 13 15:50:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:1
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:2
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:3
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:4
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:5
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:6
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:7
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:8
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:9
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:10
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:11
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:12
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:13
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:14
+Time Stamp : Sun Apr 13 15:50:21 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline unset : Average:0 
+ Time Stamp : Sun Apr 13 15:50:22 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl LiCl muestras sutracted blanco.dsx::Average:0
+Time Stamp : Sun Apr 13 15:50:29 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:50:33 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average DC\Tris HCl LiCl muestras sutracted blanco.dsx
+Attributes :
+- Time Stamp :Sun Apr 13 15:50:33 2025
+
+- File ID : {4C074EFD-4B15-4057-93FB-A4BFAC49EA79}
+- Is CFR Compliant : false
+- Data has been modified:
+- Parent File Name : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average DC\Tris HCl LiCl solo y muestras.dsx
+- Parent File ID   : {15A7946D-918C-46ce-B18A-23EC28EF6303}
+
+Time Stamp : Sun Apr 13 17:16:43 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:13
+Time Stamp : Sun Apr 13 17:16:50 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 13:41:04 2024
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 13:47:02 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00066_SL1.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 13:47:02 2024
+
+- File ID : {0CFE8AD0-6F7E-447d-99BF-8694B15D2798}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 13:53:27 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00067_8R6D.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 13:53:27 2024
+
+- File ID : {CA51CFCF-1C18-431a-B323-25BDAB0C6A18}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 14:00:07 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00068_6ZTE.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 14:00:07 2024
+
+- File ID : {79BA7236-6EE2-4b40-906F-452383E12AA8}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 14:06:50 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00069_6ZX7.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 14:06:50 2024
+
+- File ID : {D157977D-58D0-4e61-82CA-5807EBA25671}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 14:13:50 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00070_7LL0.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 14:13:50 2024
+
+- File ID : {D5A4AD33-E719-40df-9936-A77F21D6EDB2}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 14:21:37 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00071_5MTA.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 14:21:37 2024
+
+- File ID : {7AACA92B-5218-4bdf-9C1A-F3FCFE578254}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 14:28:14 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00072_6GZ6.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 14:28:14 2024
+
+- File ID : {8C0235C4-4C37-46f9-A721-42E9428FC76B}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 14:37:06 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00073_2MS9.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 14:37:06 2024
+
+- File ID : {BF0BD5BA-60A3-4136-81D5-A714E627832C}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 14:44:05 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00074_2M6W.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 14:44:05 2024
+
+- File ID : {53FBA517-E5EE-4dab-8B92-0534DB405F91}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 14:50:27 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00075_oligo1.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 14:50:27 2024
+
+- File ID : {AC06E1BC-BFE1-4df4-9442-74224958124D}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 14:56:54 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00076_oligo2.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 14:56:54 2024
+
+- File ID : {F0721D71-3723-4466-8A92-2C80F0D65612}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 15:03:07 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00077_oligo3.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 15:03:07 2024
+
+- File ID : {DCF8C0E7-04AA-45a1-80D0-BE6CE0761C07}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 15:09:52 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00078_SGC8.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 15:09:52 2024
+
+- File ID : {AC9AF403-398D-47e2-9499-31CFBA323382}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Chirascan User
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Wed Nov 13 15:15:59 2024
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\BF5 Tris HCl MgCl2\Santi_121124_00079_C10.36.dsx
+Attributes :
+- Time Stamp :Wed Nov 13 15:15:59 2024
+
+- File ID : {3CA8BC10-B0E9-47fa-8A7D-A1B5A56AC954}
+- Is CFR Compliant : false
+- Original data has not been modified.
+Time Stamp : Sun Apr 13 15:41:56 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::0
+Time Stamp : Sun Apr 13 15:42:01 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00066_SL1.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00066_SL1.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00066_SL1.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::1
+Time Stamp : Sun Apr 13 15:42:03 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00067_8R6D.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00067_8R6D.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00067_8R6D.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::2
+Time Stamp : Sun Apr 13 15:42:05 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00068_6ZTE.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00068_6ZTE.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00068_6ZTE.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::3
+Time Stamp : Sun Apr 13 15:42:07 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00069_6ZX7.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00069_6ZX7.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00069_6ZX7.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::4
+Time Stamp : Sun Apr 13 15:42:08 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00070_7LL0.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00070_7LL0.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00070_7LL0.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::5
+Time Stamp : Sun Apr 13 15:42:10 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00071_5MTA.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00071_5MTA.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00071_5MTA.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::6
+Time Stamp : Sun Apr 13 15:42:12 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00072_6GZ6.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00072_6GZ6.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00072_6GZ6.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::7
+Time Stamp : Sun Apr 13 15:42:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Time Stamp : Sun Apr 13 15:42:16 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00066_SL1.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00066_SL1.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00066_SL1.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00067_8R6D.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00067_8R6D.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00067_8R6D.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00068_6ZTE.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00068_6ZTE.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00068_6ZTE.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00069_6ZX7.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00069_6ZX7.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00069_6ZX7.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00070_7LL0.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00070_7LL0.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00070_7LL0.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00071_5MTA.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00071_5MTA.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00071_5MTA.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00072_6GZ6.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00072_6GZ6.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00072_6GZ6.dsx::2
+Time Stamp : Sun Apr 13 15:42:27 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00073_2MS9.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00073_2MS9.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00073_2MS9.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::8
+Time Stamp : Sun Apr 13 15:42:34 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00074_2M6W.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00074_2M6W.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00074_2M6W.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::9
+Time Stamp : Sun Apr 13 15:42:36 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00075_oligo1.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00075_oligo1.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00075_oligo1.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::10
+Time Stamp : Sun Apr 13 15:42:38 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00076_oligo2.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00076_oligo2.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00076_oligo2.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::11
+Time Stamp : Sun Apr 13 15:42:39 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00077_oligo3.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00077_oligo3.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00077_oligo3.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::12
+Time Stamp : Sun Apr 13 15:42:41 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00078_SGC8.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00078_SGC8.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00078_SGC8.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::13
+Time Stamp : Sun Apr 13 15:42:43 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Averaged Traces : 
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00079_C10.36.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00079_C10.36.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00079_C10.36.dsx::2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Average::14
+Time Stamp : Sun Apr 13 15:42:45 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00073_2MS9.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00073_2MS9.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00073_2MS9.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00074_2M6W.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00074_2M6W.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00074_2M6W.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00075_oligo1.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00075_oligo1.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00075_oligo1.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00076_oligo2.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00076_oligo2.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00076_oligo2.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00077_oligo3.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00077_oligo3.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00077_oligo3.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00078_SGC8.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00078_SGC8.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00078_SGC8.dsx::2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00079_C10.36.dsx::0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00079_C10.36.dsx::1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Santi_121124_00079_C10.36.dsx::2
+Time Stamp : Sun Apr 13 15:42:47 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:42:59 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline set : Average:0 
+Time Stamp : Sun Apr 13 15:51:12 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:1
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::0
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:2
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::1
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:3
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::2
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:4
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::3
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:5
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::4
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:6
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::5
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:7
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::6
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:8
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::7
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:9
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::8
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:10
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::9
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:11
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::10
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:12
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::11
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:13
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::12
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline subtracted from :Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:14
+New line :  Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted::13
+Time Stamp : Sun Apr 13 15:51:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:3
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:4
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:5
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:6
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:7
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:8
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:9
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:10
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:11
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:12
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:13
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:14
+Time Stamp : Sun Apr 13 15:51:16 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Baseline unset : Average:0 
+ Time Stamp : Sun Apr 13 15:51:17 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Average:0
+Time Stamp : Sun Apr 13 15:51:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 15:51:24 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average DC\Tris HCl MgCl2 muestras sutracted blanco.dsx
+Attributes :
+- Time Stamp :Sun Apr 13 15:51:24 2025
+
+- File ID : {FCEAB387-19D8-43dc-8184-4008BC0E367E}
+- Is CFR Compliant : false
+- Data has been modified:
+- Parent File Name : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Average DC\Tris HCl MgCl2 solo y muestras.dsx
+- Parent File ID   : {DE3DA9BC-FBAB-4e18-B1F3-3F8DBFEB7008}
+
+Time Stamp : Sun Apr 13 17:17:24 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:13
+Time Stamp : Sun Apr 13 17:17:38 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\SL1\SL1 muestras sutracted blanco_DE.dsx.
+Time Stamp : Sun Apr 13 17:27:29 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\SL1\SL1 muestras sutracted blanco_DE.kin.
+Time Stamp : Sun Apr 13 17:29:05 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\SL1\SL1 Tris HCl DE.csv.
+Time Stamp : Sun Apr 13 17:33:02 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\SL1\SL1 DE.csv.
+Time Stamp : Sun Apr 13 17:33:34 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:0
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:0
+Time Stamp : Sun Apr 13 18:05:53 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Subtracted:1
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:1
+Time Stamp : Sun Apr 13 18:06:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\8R6D DE.csv.
+Time Stamp : Sun Apr 13 18:07:02 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:1
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:1
+Time Stamp : Sun Apr 13 18:07:08 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Subtracted:0
+Subtracted:1
+Subtracted:2
+Subtracted:3
+Subtracted:4
+Subtracted:5
+Subtracted:6
+Subtracted:7
+Subtracted:8
+Subtracted:9
+Subtracted:10
+Subtracted:11
+Subtracted:12
+Subtracted:13
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:13
+Time Stamp : Sun Apr 13 18:07:30 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:2
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:07:43 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:07:52 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Subtracted:2
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:07:58 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:3
+Subtracted:4
+Subtracted:5
+Subtracted:6
+Subtracted:7
+Subtracted:8
+Subtracted:9
+Subtracted:10
+Subtracted:11
+Subtracted:12
+Subtracted:13
+Time Stamp : Sun Apr 13 18:08:07 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:0
+Subtracted:1
+Time Stamp : Sun Apr 13 18:08:09 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:1
+Time Stamp : Sun Apr 13 18:08:13 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:1
+Time Stamp : Sun Apr 13 18:08:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:1
+Time Stamp : Sun Apr 13 18:08:21 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:13
+Time Stamp : Sun Apr 13 18:08:26 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:1
+Time Stamp : Sun Apr 13 18:08:29 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:13
+Time Stamp : Sun Apr 13 18:08:32 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\6ZTE.csv.
+Time Stamp : Sun Apr 13 18:09:13 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:2
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:09:23 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Subtracted:3
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:3
+Time Stamp : Sun Apr 13 18:09:28 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:09:37 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:09:41 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:3
+Time Stamp : Sun Apr 13 18:09:53 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:4
+Time Stamp : Sun Apr 13 18:10:03 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:4
+Time Stamp : Sun Apr 13 18:10:05 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:3
+Time Stamp : Sun Apr 13 18:10:20 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\6ZX7 DE.csv.
+Time Stamp : Sun Apr 13 18:10:59 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\6ZX7 DE.csv.
+Time Stamp : Sun Apr 13 18:11:40 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:3
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:3
+Time Stamp : Sun Apr 13 18:12:15 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Subtracted:2
+Time Stamp : Sun Apr 13 18:12:18 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:12:20 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:12:24 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:12:29 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:12:35 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:4
+Time Stamp : Sun Apr 13 18:12:38 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+The data was saved to file : E:\Facultad de ciencias\Proyecto CSIC Pablo Dans\Dicroismo y secuencias\Chirascan DC análisis\12-11-24 delta epsilon\Procesamiento nuevo\Delta Epsilon\6ZTE DE.csv.
+Time Stamp : Sun Apr 13 18:13:17 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:2
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:13:57 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Added :
+Subtracted:0
+Subtracted:1
+Subtracted:2
+Subtracted:3
+Subtracted:4
+Subtracted:5
+Subtracted:6
+Subtracted:7
+Subtracted:8
+Subtracted:9
+Subtracted:10
+Subtracted:11
+Subtracted:12
+Subtracted:13
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:2
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:3
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:13
+Time Stamp : Sun Apr 13 18:14:07 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:4
+Subtracted:5
+Subtracted:6
+Subtracted:7
+Subtracted:8
+Subtracted:9
+Subtracted:10
+Subtracted:11
+Subtracted:12
+Subtracted:13
+Time Stamp : Sun Apr 13 18:14:12 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Subtracted:0
+Subtracted:1
+Subtracted:2
+Time Stamp : Sun Apr 13 18:14:14 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:14:17 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl KCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:14:19 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl NaCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:14:23 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl LiCl muestras sutracted blanco.dsx::Subtracted:13
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:0
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:1
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:2
+Time Stamp : Sun Apr 13 18:14:27 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+Traces Removed :
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:4
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:5
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:6
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:7
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:8
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:9
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:10
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:11
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:12
+Tris HCl MgCl2 muestras sutracted blanco.dsx::Subtracted:13
+Time Stamp : Sun Apr 13 18:14:30 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 18:14:53 2025
+
+----------------------------------------------------
+
+User : Usuario
+Version : Chirascan v.4.5.1848.0 Build : Mar 29 2017 13:34:25
+DataStore created and initialized for data acquisition.
+Time Stamp : Sun Apr 13 18:14:53 2025
+
+----------------------------------------------------
+
+

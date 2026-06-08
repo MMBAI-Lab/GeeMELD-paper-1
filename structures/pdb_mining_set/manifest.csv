@@ -1,0 +1,216 @@
+pdb_id,chain,sequence,length,topology_estimate,G_count,tetrad_G_count,syn_ratio,filename,original_path
+2kpr,A,GGGTGGGGAAGGGGTGGGT,19,hybrid,14,4,0.29,2kpr.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\2kpr.pdb
+2lby,A,TAGGGAGGGTAGGGAGGGT,19,parallel,12,1,0.0,2lby.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\2lby.pdb
+2lee,A,TAGGGCGGGAGGGAGGGAA,19,parallel,12,5,0.0,2lee.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\2lee.pdb
+2lk7,A,TTGGGTGGGTGGGTGGGT,18,parallel,12,6,0.0,2lk7.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\2lk7.pdb
+2lyg,A,GGTTGGTGTGGTTGG,15,antiparallel or hybrid,9,4,0.44,2lyg.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\2lyg.pdb
+2m4p,A,TTGTGGTGGGTGGGTGGGT,19,parallel,12,5,0.0,2m4p.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\2m4p.pdb
+2m6v,A,GGGTTGGGTTTTGGGTGGG,19,antiparallel or hybrid,12,6,0.5,2m6v.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\2m6v.pdb
+2mb2,A,TTGGGGGGGGGGGGGGGT,18,parallel,15,8,0.0,2mb2.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\2mb2.pdb
+2n60,A,TTGTGTGGGTGGGTGGGT,18,parallel,11,6,0.0,2n60.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\2n60.pdb
+5j4p,A,GGTTTGGTTTTGGTTTGG,18,antiparallel or hybrid,8,4,0.5,5j4p.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\5j4p.pdb
+5j4w,A,GGTTTGGTTTTGGTTGG,17,antiparallel or hybrid,8,1,0.5,5j4w.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\5j4w.pdb
+5lig,A,TAGGGAGGGTAGGGAGGGT,19,parallel,12,10,0.0,5lig.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\5lig.pdb
+5mjx,A,GGTGGTGTGGTTGG,14,antiparallel or hybrid,9,2,0.44,5mjx.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\5mjx.pdb
+6k3y,A,TTGGTGGGTGGGTGGGT,17,parallel,11,7,0.0,6k3y.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\6k3y.pdb
+6pnk,A,GGGTTGGGTTGGGTTGGG,18,parallel,12,11,0.0,6pnk.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\6pnk.pdb
+6yy4,A,GGGTGGGAAGGGTGGGA,17,parallel,12,5,0.0,6yy4.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\6yy4.pdb
+7dju,A,TAGGGAGGGTAGGGAGGGT,19,antiparallel or hybrid,12,5,0.42,7dju.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\7dju.pdb
+7djv,A,TAGGGAGGGTAGGGAGGGT,19,antiparallel or hybrid,12,3,0.33,7djv.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\7djv.pdb
+7djw,A,TAGGGAGGGTAGGGAGGGT,19,antiparallel or hybrid,12,3,0.33,7djw.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\7djw.pdb
+7e5p,A,GGGTGGGTTGGGAGGG,16,parallel,12,10,0.0,7e5p.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\7e5p.pdb
+7msv,X,AAGGGAGGGCGGCGGGACA,19,parallel,11,6,0.0,7msv.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\7msv.pdb
+7v3t,A,GGTTGGTGTGGTTGG,15,antiparallel or hybrid,9,1,0.44,7v3t.pdb,Data\Structures\EXP\database\Secuencias 15-19 pb\7v3t.pdb
+1i34,A,GGTTTTGGCAGGGTTTTGGT,20,antiparallel or hybrid,9,0,0.44,1i34.pdb,Data\Structures\EXP\database\Secuencias 20 pb\1i34.pdb
+2kow,A,TAGGGTAGGGTAGGGTAGG,19,antiparallel or hybrid,11,3,0.36,2kow.pdb,Data\Structures\EXP\database\Secuencias 20 pb\2kow.pdb
+2kzd,A,AGGGAGGGGCTGGGAGGGC,19,antiparallel or hybrid,13,5,0.38,2kzd.pdb,Data\Structures\EXP\database\Secuencias 20 pb\2kzd.pdb
+2kze,A,AGGGAGGGCTGGGAGGGC,18,parallel,12,2,0.0,2kze.pdb,Data\Structures\EXP\database\Secuencias 20 pb\2kze.pdb
+5nys,A,TAGGGACGGGCGGGCAGGGT,20,parallel,12,8,0.0,5nys.pdb,Data\Structures\EXP\database\Secuencias 20 pb\5nys.pdb
+6gzn,A,GGGTAGGGAGCGGGAGAGGG,20,hybrid,14,6,0.29,6gzn.pdb,Data\Structures\EXP\database\Secuencias 20 pb\6gzn.pdb
+6jwd,A,GGGGCGGGGCGGGGCGGGGT,20,hybrid,16,0,0.25,6jwd.pdb,Data\Structures\EXP\database\Secuencias 20 pb\6jwd.pdb
+6p45,A,TGGGTTGGGTTGGGTTGGGT,20,parallel,12,10,0.0,6p45.pdb,Data\Structures\EXP\database\Secuencias 20 pb\6p45.pdb
+6zrm,A,TGGGAGGGAGCGGGAGTGGG,20,parallel,14,7,0.07,6zrm.pdb,Data\Structures\EXP\database\Secuencias 20 pb\6zrm.pdb
+7oqt,A,GGCTTAGGCTTAGGCTTAGG,20,antiparallel or hybrid,8,1,0.38,7oqt.pdb,Data\Structures\EXP\database\Secuencias 20 pb\7oqt.pdb
+7ys5,A,GGGGCGGGGCGGGGCGGGGT,20,hybrid,16,9,0.25,7ys5.pdb,Data\Structures\EXP\database\Secuencias 20 pb\7ys5.pdb
+7ys7-hx01,A,GGGGGGGGGGGG,12,antiparallel or hybrid,12,6,0.33,7ys7-hx01.pdb,Data\Structures\EXP\database\Secuencias 20 pb\7ys7-hx01.pdb
+7ys7-st01,A,GGGGGGGG,8,antiparallel or hybrid,8,0,0.38,7ys7-st01.pdb,Data\Structures\EXP\database\Secuencias 20 pb\7ys7-st01.pdb
+7ys7,A,GGGGCGGGGCGGGGCGGGGT,20,hybrid,16,8,0.25,7ys7.pdb,Data\Structures\EXP\database\Secuencias 20 pb\7ys7.pdb
+7zek,A,GCTAGGTCAGGGTGGGTCAG,20,antiparallel or hybrid,10,3,0.3,7zek.pdb,Data\Structures\EXP\database\Secuencias 20 pb\7zek.pdb
+7zem,A,GGCTAGGGTCAGGGTGGGTCAG,22,parallel,12,9,0.08,7zem.pdb,Data\Structures\EXP\database\Secuencias 20 pb\7zem.pdb
+7zeo,A,CTAGGGTGGGTGGGTCAG,18,hybrid,10,7,0.1,7zeo.pdb,Data\Structures\EXP\database\Secuencias 20 pb\7zeo.pdb
+2kqg,A,CGGGCGGGCACGAGGGAGGGT,21,parallel,13,8,0.0,2kqg.pdb,Data\Structures\EXP\database\Secuencias 21 pb\2kqg.pdb
+2kqh,A,CGGGCGGGCGCGAGGGAGGGT,21,parallel,14,9,0.0,2kqh.pdb,Data\Structures\EXP\database\Secuencias 21 pb\2kqh.pdb
+2kyp,A,CGGGCGGGCGCTAGGGAGGGT,21,parallel,13,11,0.0,2kyp.pdb,Data\Structures\EXP\database\Secuencias 21 pb\2kyp.pdb
+2mft,A,GGGTTTTGGGTGGGTTTTGGG,21,antiparallel or hybrid,12,8,0.5,2mft.pdb,Data\Structures\EXP\database\Secuencias 21 pb\2mft.pdb
+2mfu,A,TGGGTTTGGGTTGGGTTTGGG,21,antiparallel or hybrid,12,7,0.33,2mfu.pdb,Data\Structures\EXP\database\Secuencias 21 pb\2mfu.pdb
+4da3,A,GGGTTAGGGTTAGGGTTAGGG,21,parallel,12,9,0.0,4da3.pdb,Data\Structures\EXP\database\Secuencias 21 pb\4da3.pdb
+6jkn,A,GGGTTAGGTTAGGGTTAGG,19,antiparallel or hybrid,10,0,0.4,6jkn.pdb,Data\Structures\EXP\database\Secuencias 21 pb\6jkn.pdb
+7otb,A,GGGTTAGGGTTAGGGTTTGGG,21,antiparallel or hybrid,12,4,0.5,7otb.pdb,Data\Structures\EXP\database\Secuencias 21 pb\7otb.pdb
+2kf7,A,GGGTTAGGTTAGGGTTAGGGT,21,hybrid,11,3,0.27,2kf7.pdb,Data\Structures\EXP\database\Secuencias 22 pb\2kf7.pdb
+2kf8,A,GGGTTAGGGTTAGGGTTAGGGT,22,antiparallel or hybrid,12,7,0.33,2kf8.pdb,Data\Structures\EXP\database\Secuencias 22 pb\2kf8.pdb
+2km3,A,AGGGCTAGGGCTAGGGCTAGGG,22,antiparallel or hybrid,12,5,0.33,2km3.pdb,Data\Structures\EXP\database\Secuencias 22 pb\2km3.pdb
+2l7v,A,TGAGGGTGGGTAGGGTGGGTAA,22,parallel,13,11,0.0,2l7v.pdb,Data\Structures\EXP\database\Secuencias 22 pb\2l7v.pdb
+2lod,A,GGGATGGGACACAGGGGACGGG,22,antiparallel or hybrid,13,6,0.38,2lod.pdb,Data\Structures\EXP\database\Secuencias 22 pb\2lod.pdb
+2lxq,A,TAGGGTGGGTTGGGTGGGGAAT,22,parallel,13,8,0.0,2lxq.pdb,Data\Structures\EXP\database\Secuencias 22 pb\2lxq.pdb
+2m27,A,CGGGGCGGGCCTTGGGCGGGGT,22,parallel,14,1,0.0,2m27.pdb,Data\Structures\EXP\database\Secuencias 22 pb\2m27.pdb
+2n4y,A,CTGGGCGGGACTGGGGAGTGGT,22,parallel,13,10,0.0,2n4y.pdb,Data\Structures\EXP\database\Secuencias 22 pb\2n4y.pdb
+2o3m,A,AGGGAGGGCGCTGGGAGGAGGG,22,parallel,15,8,0.0,2o3m.pdb,Data\Structures\EXP\database\Secuencias 22 pb\2o3m.pdb
+3uyh,A,GGGTTAGGGTTAGGGTTAGGG,21,parallel,12,11,0.0,3uyh.pdb,Data\Structures\EXP\database\Secuencias 22 pb\3uyh.pdb
+5i2v,A,AGGGCGGTGTGGGAATAGGGAA,22,parallel,12,8,0.0,5i2v.pdb,Data\Structures\EXP\database\Secuencias 22 pb\5i2v.pdb
+5lqh,A,TAGGGTTAGGGTTAGGGTTAGG,22,antiparallel or hybrid,11,3,0.45,5lqh.pdb,Data\Structures\EXP\database\Secuencias 22 pb\5lqh.pdb
+5oph,A,GGGGCCGGGGCCGGGGCCGGG,21,antiparallel or hybrid,15,4,0.47,5oph.pdb,Data\Structures\EXP\database\Secuencias 22 pb\5oph.pdb
+5ov2,X,GGATGGACACAGGGGACGG,19,antiparallel or hybrid,10,1,0.3,5ov2.pdb,Data\Structures\EXP\database\Secuencias 22 pb\5ov2.pdb
+6gh0,A,GGCGAGGAGGGGCGTGGCCGGC,22,hybrid,14,1,0.29,6gh0.pdb,Data\Structures\EXP\database\Secuencias 22 pb\6gh0.pdb
+6ip3,A,AGGGTTAGGGTTAGGGTTAGGG,22,parallel,12,12,0.0,6ip3.pdb,Data\Structures\EXP\database\Secuencias 22 pb\6ip3.pdb
+6l8m,A,GGGTCACCGGGCAGTGGGCGGG,22,hybrid,13,3,0.15,6l8m.pdb,Data\Structures\EXP\database\Secuencias 22 pb\6l8m.pdb
+6l92,A,GGGCCACCGGGCAGTGGGCGGG,22,antiparallel or hybrid,13,0,0.38,6l92.pdb,Data\Structures\EXP\database\Secuencias 22 pb\6l92.pdb
+7alu,A,AGGGAGGTGTGGCCTGGGCGGG,22,hybrid,14,6,0.21,7alu.pdb,Data\Structures\EXP\database\Secuencias 22 pb\7alu.pdb
+7kbw,A,TGAGGGTGGGTAGGGTGGGGAA,22,parallel,14,7,0.0,7kbw.pdb,Data\Structures\EXP\database\Secuencias 22 pb\7kbw.pdb
+7klp,A,AGGGTTAGGGTTAGGGTTAGGG,22,parallel,12,10,0.0,7klp.pdb,Data\Structures\EXP\database\Secuencias 22 pb\7klp.pdb
+8d78,A,GGGGTTGGGGTTGGGGTTGGGG,22,parallel,16,16,0.0,8d78.pdb,Data\Structures\EXP\database\Secuencias 22 pb\8d78.pdb
+8ebo,A,GAGGGAGGGAGGGAAAAGGGGA,22,hybrid,14,10,0.14,8ebo.pdb,Data\Structures\EXP\database\Secuencias 22 pb\8ebo.pdb
+8psi,A,GGGTAGGGCGGCGGGGCAGGGT,22,antiparallel or hybrid,15,5,0.33,8psi.pdb,Data\Structures\EXP\database\Secuencias 22 pb\8psi.pdb
+2f8u,A,GGGCGCGGGAGGAATTGGGCGGG,23,antiparallel or hybrid,15,4,0.33,2f8u.pdb,Data\Structures\EXP\database\Secuencias 23\2f8u.pdb
+2jsk,A,TAGGGTTAGGGTTAGGTTAGGG,22,antiparallel or hybrid,11,3,0.36,2jsk.pdb,Data\Structures\EXP\database\Secuencias 23\2jsk.pdb
+2kka,A,AGGGTTAGGGTTAGGTTAGGGT,22,antiparallel or hybrid,11,0,0.36,2kka.pdb,Data\Structures\EXP\database\Secuencias 23\2kka.pdb
+2ld8,A,TAGGGTTAGGGTTAGGGTTAGGG,23,parallel,12,10,0.0,2ld8.pdb,Data\Structures\EXP\database\Secuencias 23\2ld8.pdb
+5ccw,A,TAGGGTTAGGGTGGGTTAGGG,21,parallel,12,9,0.0,5ccw.pdb,Data\Structures\EXP\database\Secuencias 23\5ccw.pdb
+5o4d,A,GGGTAGGGCAGGGGACACAGGGT,23,antiparallel or hybrid,13,8,0.31,5o4d.pdb,Data\Structures\EXP\database\Secuencias 23\5o4d.pdb
+6ac7,A,TGGGGTCCGAGGCGGGGCTTGGG,23,antiparallel or hybrid,14,3,0.36,6ac7.pdb,Data\Structures\EXP\database\Secuencias 23\6ac7.pdb
+7atz,A,GGTCTGAGGGAGAGGGGCTGGGT,23,antiparallel or hybrid,14,4,0.36,7atz.pdb,Data\Structures\EXP\database\Secuencias 23\7atz.pdb
+7pnl,A,AGGGTTAGGGTTAGGGTTAGGGT,23,parallel,12,12,0.0,7pnl.pdb,Data\Structures\EXP\database\Secuencias 23\7pnl.pdb
+7z9l,A,TAGGGTTAGGGTTAGGGTTAGGG,23,antiparallel or hybrid,12,4,0.5,7z9l.pdb,Data\Structures\EXP\database\Secuencias 23\7z9l.pdb
+8psb,A,AGGGTAGGGCGGCGGGGACGGGT,23,parallel,15,8,0.07,8psb.pdb,Data\Structures\EXP\database\Secuencias 23\8psb.pdb
+8psc,A,AGGTAGGGCGGCGGGGCAGGGT,22,antiparallel or hybrid,14,3,0.36,8psc.pdb,Data\Structures\EXP\database\Secuencias 23\8psc.pdb
+8pse,A,AGGGTAGGGCGGCGGTACGGGT,22,antiparallel or hybrid,13,4,0.31,8pse.pdb,Data\Structures\EXP\database\Secuencias 23\8pse.pdb
+2a5p,A,TGAGGGTGGGAGGGTGGGGAAGG,23,parallel,16,10,0.06,2a5p.pdb,Data\Structures\EXP\database\Secuencias 24\2a5p.pdb
+2m6w,A,GGGGTTGGGGTTTTGGGGAAGGGG,24,antiparallel or hybrid,16,9,0.5,2m6w.pdb,Data\Structures\EXP\database\Secuencias 24\2m6w.pdb
+2may,A,TTGGTTAGGGTTAGGGTTAGGGA,23,antiparallel or hybrid,11,2,0.45,2may.pdb,Data\Structures\EXP\database\Secuencias 24\2may.pdb
+2mb3,A,TTGGGTTAGGGTTAGGGTTAGGGA,24,antiparallel or hybrid,12,7,0.42,2mb3.pdb,Data\Structures\EXP\database\Secuencias 24\2mb3.pdb
+2mgn,A,TGAGGGTGGTGAGGGTGGGGAAGG,24,parallel,16,7,0.06,2mgn.pdb,Data\Structures\EXP\database\Secuencias 24\2mgn.pdb
+2n6c,A,TGAGGGTGGTGAGGGTGGGGAAGG,24,hybrid,16,6,0.19,2n6c.pdb,Data\Structures\EXP\database\Secuencias 24\2n6c.pdb
+5zev,A,GGGTACCCGGGTGAGGTGCGGGGT,24,hybrid,14,6,0.21,5zev.pdb,Data\Structures\EXP\database\Secuencias 24\5zev.pdb
+6ia0,A,TTGGGTTAGGTTAGGGTTAGGGA,23,hybrid,11,5,0.18,6ia0.pdb,Data\Structures\EXP\database\Secuencias 24\6ia0.pdb
+6jcd,A,TGGTTGTGGTTTGGTGTTGGTGGT,24,hybrid,12,1,0.25,6jcd.pdb,Data\Structures\EXP\database\Secuencias 24\6jcd.pdb
+7qvq,A,TAGGGTTAGGGTTAGGGTTAGGGT,24,parallel,12,11,0.0,7qvq.pdb,Data\Structures\EXP\database\Secuencias 24\7qvq.pdb
+8d79,A,GGGGTTGGGGTTGGGGTTGGGGT,23,parallel,16,15,0.0,8d79.pdb,Data\Structures\EXP\database\Secuencias 24\8d79.pdb
+2jsl,A,TAGGGTTAGGGTTAGGGTTAGGGTT,25,antiparallel or hybrid,12,3,0.42,2jsl.pdb,Data\Structures\EXP\database\Secuencias 25\2jsl.pdb
+2jsq,A,TAGGGTTAGGGTTAGGTTAGGGTT,24,antiparallel or hybrid,11,4,0.36,2jsq.pdb,Data\Structures\EXP\database\Secuencias 25\2jsq.pdb
+2m53,A,TGTGGGGTGGACGGGCCGGTAA,22,parallel,12,2,0.0,2m53.pdb,Data\Structures\EXP\database\Secuencias 25\2m53.pdb
+5j6u,A,GGGGTTTGGGGTTTTGGGGAAGGGG,25,antiparallel or hybrid,16,3,0.5,5j6u.pdb,Data\Structures\EXP\database\Secuencias 25\5j6u.pdb
+6r9k,A,GCGTGTCAGGGTGGGTGGGACGC,23,parallel,13,4,0.08,6r9k.pdb,Data\Structures\EXP\database\Secuencias 25\6r9k.pdb
+6zx7,A,CGGGCGCGGGAGGAAGGGGGCGGGA,25,antiparallel or hybrid,17,5,0.35,6zx7.pdb,Data\Structures\EXP\database\Secuencias 25\6zx7.pdb
+8edp,A,AGGGAAAAGGGGAGGGAAAAGGGGA,25,parallel,14,11,0.0,8edp.pdb,Data\Structures\EXP\database\Secuencias 25\8edp.pdb
+8g2n,A,GTTGGGGTTGGGGTTGGGGTTGGGG,25,antiparallel or hybrid,17,3,0.47,8g2n.pdb,Data\Structures\EXP\database\Secuencias 25\8g2n.pdb
+8r4w,A,TGAGGGTCAGGGTTGGGTTGGGTAA,25,antiparallel or hybrid,13,5,0.46,8r4w.pdb,Data\Structures\EXP\database\Secuencias 25\8r4w.pdb
+2hy9,1,AAAGGGTTAGGGTTAGGGTTAGGGAA,26,antiparallel or hybrid,12,8,0.42,2hy9.pdb,Data\Structures\EXP\database\Secuencias 26\2hy9.pdb
+2lpw,A,AAGGGTGGGTGTAAGTGTGGGTGGGT,26,parallel,15,7,0.0,2lpw.pdb,Data\Structures\EXP\database\Secuencias 26\2lpw.pdb
+6ftu,A,GGGGGAGGGGTACAGGGGTACAGGGG,26,antiparallel or hybrid,17,3,0.47,6ftu.pdb,Data\Structures\EXP\database\Secuencias 26\6ftu.pdb
+6kfi,A,AAAGGGTTAGGGTTAGGGTTAGGGAA,26,antiparallel or hybrid,12,1,0.42,6kfi.pdb,Data\Structures\EXP\database\Secuencias 26\6kfi.pdb
+6kfj,A,TTAGGGTTAGGGTTAGGGTTAGGGTT,26,antiparallel or hybrid,12,1,0.42,6kfj.pdb,Data\Structures\EXP\database\Secuencias 26\6kfj.pdb
+7cv4,A,GGGAGGGCGCGCCAGCGGGGTCGGGC,26,hybrid,16,2,0.25,7cv4.pdb,Data\Structures\EXP\database\Secuencias 26\7cv4.pdb
+7ll0,A,TTGGGGTTGGGGTTGGGGTTGGGGT,25,parallel,16,15,0.0,7ll0.pdb,Data\Structures\EXP\database\Secuencias 26\7ll0.pdb
+8jfq,X,TCGGGGAGGCAGGGCGGGAGGAAGAT,26,parallel,15,9,0.0,8jfq.pdb,Data\Structures\EXP\database\Secuencias 26\8jfq.pdb
+2mbj,A,TTAGGGTTAGGGTTAGGGTTAGGTTA,26,antiparallel or hybrid,11,0,0.45,2mbj.pdb,Data\Structures\EXP\database\Secuencias 27\2mbj.pdb
+6gz6,A,GTGGTGGTGGTGTTGTGGTGGTGGTGT,27,parallel,16,12,0.0,6gz6.pdb,Data\Structures\EXP\database\Secuencias 27\6gz6.pdb
+6neb,A,TTGGGGAGGGTTTTAAGGGTGGGGAAT,27,parallel,14,9,0.0,6neb.pdb,Data\Structures\EXP\database\Secuencias 27\6neb.pdb
+7cv3,A,GCGGGAGGGCGCGCCAGCGGGGTCGGG,27,antiparallel or hybrid,17,3,0.35,7cv3.pdb,Data\Structures\EXP\database\Secuencias 27\7cv3.pdb
+7d5d,A,GGTGTGTGGTGGTGTGGTGGTGGTGTT,27,parallel,16,14,0.0,7d5d.pdb,Data\Structures\EXP\database\Secuencias 27\7d5d.pdb
+7d5f,A,GGTGTGTGTGTGTGTGTGGTGGTGGTG,27,parallel,16,8,0.0,7d5f.pdb,Data\Structures\EXP\database\Secuencias 27\7d5f.pdb
+8abn,A,GGTTGGCGCGAAGCATTCGCGGGTTGG,27,antiparallel or hybrid,13,2,0.31,8abn.pdb,Data\Structures\EXP\database\Secuencias 27\8abn.pdb
+8r4e,A,GCGTGGGTCAGGGTTGGGTTGGGACGC,27,antiparallel or hybrid,15,6,0.33,8r4e.pdb,Data\Structures\EXP\database\Secuencias 27\8r4e.pdb
+2ms9,A,TGGTGGTGGTGGTTGTGGTGGTGGTGTT,28,parallel,16,10,0.06,2ms9.pdb,Data\Structures\EXP\database\Secuencias 28-29\2ms9.pdb
+2n3m,A,TGGTGGTGGTTGTTGTGGTGGTGGTGGT,28,parallel,16,14,0.0,2n3m.pdb,Data\Structures\EXP\database\Secuencias 28-29\2n3m.pdb
+4u5m,A,TGGTGGTGGTGGTTGTGGTGGTGGTGTT,28,parallel,16,13,0.06,4u5m.pdb,Data\Structures\EXP\database\Secuencias 28-29\4u5m.pdb
+6h1k,A,GGGAGGCGTGGCCTGGGCGGGACTGGGG,28,hybrid,18,4,0.28,6h1k.pdb,Data\Structures\EXP\database\Secuencias 28-29\6h1k.pdb
+6jce,A,GGTTGGTGTGGTTGGTTGTGGTGGTGGTG,29,parallel,17,12,0.0,6jce.pdb,Data\Structures\EXP\database\Secuencias 28-29\6jce.pdb
+6kvb,A,TGGTGGTGGTGGTTGTGGTGGTGGTTGT,28,hybrid,16,8,0.19,6kvb.pdb,Data\Structures\EXP\database\Secuencias 28-29\6kvb.pdb
+6qjo,A,GGTTGGTGTGGTTGGTGTGGTGGTGGTG,28,parallel,17,12,0.0,6qjo.pdb,Data\Structures\EXP\database\Secuencias 28-29\6qjo.pdb
+7d5e,A,GGTGTGTGTGTGGTGTGGTGGTGGTGTT,28,parallel,16,13,0.0,7d5e.pdb,Data\Structures\EXP\database\Secuencias 28-29\7d5e.pdb
+7x2z,A,AGGGAGAGGAGAGCTCTGGGTTGGGTGGG,29,antiparallel or hybrid,17,3,0.41,7x2z.pdb,Data\Structures\EXP\database\Secuencias 28-29\7x2z.pdb
+5mta,A,CAGGGTTAAGGGTATAACTTTAGGGGTTAGGGTT,34,antiparallel or hybrid,13,4,0.38,5mta.pdb,Data\Structures\EXP\database\Secuencias 31-36\5mta.pdb
+6suu,A,AGGGCGGTTTGGGAAGAGGGAAGAGGGGGAGG,32,parallel,20,9,0.05,6suu.pdb,Data\Structures\EXP\database\Secuencias 31-36\6suu.pdb
+6sx3,A,GGGAGCGAGGGAGCGAGGGAGCGAGGGAGCG,31,parallel,20,2,0.0,6sx3.pdb,Data\Structures\EXP\database\Secuencias 31-36\6sx3.pdb
+6t2g,A,AGGGCGGTGTGGGAAGAGGGAAGATGGGGAGG,32,parallel,20,6,0.0,6t2g.pdb,Data\Structures\EXP\database\Secuencias 31-36\6t2g.pdb
+6zl2,A,TGAGGGTGGGTAGGGTGGGCTAGTCATTTTGACTAG,36,parallel,16,7,0.0,6zl2.pdb,Data\Structures\EXP\database\Secuencias 31-36\6zl2.pdb
+6zl9,A,GATCAGTTTTACTGATCGGGTGGGTAGGGTGGGTA,35,parallel,15,7,0.0,6zl9.pdb,Data\Structures\EXP\database\Secuencias 31-36\6zl9.pdb
+6zte,A,GATCAGTTTTACTGATCGGGTGGTGGGTGGGGAAGG,36,parallel,17,6,0.06,6zte.pdb,Data\Structures\EXP\database\Secuencias 31-36\6zte.pdb
+7cls,A,TTGGATCTGAGAATCAGATGTGGGTGGGTGGGT,33,parallel,15,7,0.07,7cls.pdb,Data\Structures\EXP\database\Secuencias 31-36\7cls.pdb
+7w9n,A,CGATCGGGTGTGGGTGGCGTAAAGGGAGCATCG,33,hybrid,16,1,0.25,7w9n.pdb,Data\Structures\EXP\database\Secuencias 31-36\7w9n.pdb
+8r6d,A,GGGCGCGAAGCATTCGCGGGGTTAGGGTGGG,31,hybrid,17,6,0.29,8r6d.pdb,Data\Structures\EXP\database\Secuencias 31-36\8r6d.pdb
+8r6h,A,GGGCGCGAAGCATTCGCGGGGTTAGGGTTAGGG,33,hybrid,17,5,0.29,8r6h.pdb,Data\Structures\EXP\database\Secuencias 31-36\8r6h.pdb
+8rw2,A,GGGCGCGAAGCATTCGCGGGGTTAGGGTTGGG,32,antiparallel or hybrid,17,5,0.35,8rw2.cif,Data\Structures\EXP\database\Secuencias 31-36\8rw2.cif
+8fhv,A,CTTAGTAGGGATGATGCGGCAGTGGGCTTCGCAGTTCCTGCGAGGGGACTAAG,53,hybrid,21,4,0.19,8fhv.pdb,Data\Structures\EXP\database\Secuencias 53\8fhv.pdb
+8fhx,A,CTTAGTAGGGATGATGCGGCAGTGGGCTTCGCAGTTCCTGCGAGGGGACTAAG,53,hybrid,21,2,0.19,8fhx.pdb,Data\Structures\EXP\database\Secuencias 53\8fhx.pdb
+8fhz,A,CTTAGTAGGGATGATGCGGCAGTGGGCTTCGCAGTTCCTGCGAGGGGACTAAG,53,hybrid,21,5,0.19,8fhz.pdb,Data\Structures\EXP\database\Secuencias 53\8fhz.pdb
+8fi1,A,CTTAGTAGGGATGATGCGGGAGTGGGCTTCGCAGTTCCTGCGAGGGGACTAAG,53,hybrid,22,2,0.18,8fi1.pdb,Data\Structures\EXP\database\Secuencias 53\8fi1.pdb
+8fi2,A,CTTAGTAGGGATGATGCGGTAGTGGGCTTCGCAGTTCCTGCGAGGGGACTAAG,53,hybrid,21,2,0.19,8fi2.pdb,Data\Structures\EXP\database\Secuencias 53\8fi2.pdb
+7nwd,A,GGGCGGGCGCTAGGGAGGGT,20,parallel,13,9,0.0,7nwd.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\103_7nwd.pdb
+5mcr,A,GGATGGACACAGGGGACGG,19,antiparallel or hybrid,10,4,0.3,5mcr.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\120_5mcr.pdb
+5mbr,A,TTGGTTAGGTTAGGGTTAGGA,21,antiparallel or hybrid,9,3,0.33,5mbr.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\12_5mbr.pdb
+7x8n,X,GAGGGCGGTGTGGGAATAGGGAA,23,parallel,13,9,0.0,7x8n.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\132_7x8n.pdb
+6isw,A,AGGGTTAGGGTAGGGTTAGGG,21,parallel,12,10,0.0,6isw.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\135_6isw.pdb
+6v0l,X,AGGGAGGGCGGCGGGACA,18,parallel,11,6,0.0,6v0l.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\144_6v0l.pdb
+7o1h,A,GAGGGTGGGTGGGACGCGCAGCGTGTAA,28,parallel,15,5,0.07,7o1h.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\149_7o1h.pdb
+7wgw,X,AAGGGAGGGCGGGAGGAA,18,parallel,11,8,0.0,7wgw.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\14_7wgw.pdb
+7pne,A,TAGGTGGGTAGGGTGGGCTAGTCATTTTGACTAGG,35,parallel,15,8,0.07,7pne.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\195_7pne.pdb
+6rs3,A,GGGATGGGACACAGGACGGG,20,hybrid,11,2,0.27,6rs3.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\31_6rs3.pdb
+6ycv,A,GGGATGGGACACAGGACGGG,20,hybrid,11,3,0.27,6ycv.pdb,Data\Structures\EXP\database\Secuencias con ´´X´´\55_6ycv.pdb
+7kbx,A,TGAGGGTGGGTAGGGTGGGTAA,22,parallel,13,8,0.0,7kbx.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\101_7kbx.pdb
+7n7d,A,TGAGGGTGGGTAGGGTGGGGAA,22,parallel,14,7,0.0,7n7d.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\102_7n7d.pdb
+7n7e,A,TGAGGGTGGGTAGGGTGGGGAA,22,parallel,14,10,0.0,7n7e.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\107_7n7e.pdb
+6o2l,A,TGAGGGTGGGTAGGGTGGGTAA,22,parallel,13,1,0.0,6o2l.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\109_6o2l.pdb
+5w77,A,TGAGGGTGGGTAGGGTGGGTAA,22,parallel,13,7,0.0,5w77.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\112_5w77.pdb
+6f4z,A,GGGATGGGACACAGGGACGGG,21,antiparallel or hybrid,12,4,0.5,6f4z.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\125_6f4z.pdb
+6ip7,A,AGGGTTAGGGTAGGGTTAGGG,21,parallel,12,12,0.0,6ip7.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\134_6ip7.pdb
+7x8o,X,GAGGGCGGTGTGGGAATAGGGAA,23,parallel,13,6,0.0,7x8o.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\138_7x8o.pdb
+4fxm,A,AGGGTTAGGGTTAGGGTTAGGG,22,parallel,12,11,0.0,4fxm.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\141_4fxm.pdb
+4g0f,A,AGGGTTAGGGTTAGGGTTAGGG,22,parallel,12,12,0.0,4g0f.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\142_4g0f.pdb
+7x8m,X,GAGGGCGGTGTGGGAATAGGGAA,23,parallel,13,9,0.0,7x8m.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\143_7x8m.pdb
+2n2d,A,GGGGCCGGGGCCGGGGCCGGG,21,antiparallel or hybrid,15,9,0.47,2n2d.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\157_2n2d.pdb
+6tc8,A,GGGATGGGACACAGGACGGG,20,hybrid,11,3,0.27,6tc8.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\163_6tc8.pdb
+6tcg,A,GGGATGGGACACAGGACGGG,20,hybrid,11,4,0.18,6tcg.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\164_6tcg.pdb
+5lqg,A,TAGGGTTAGGGTTAGGGTTAGG,22,antiparallel or hybrid,11,3,0.45,5lqg.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\172_5lqg.pdb
+1xav,A,TGAGGGTGGGTAGGGTGGGTAA,22,parallel,13,9,0.0,1xav.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\18_1xav.pdb
+143d,A,AGGGTTAGGGTTAGGGTTAGGG,22,antiparallel or hybrid,12,6,0.5,143d.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\196_143d.pdb
+8abd,A,TAGGTGGGTAGGGTGGGCTAGTCATTTTGACTAGG,35,parallel,15,8,0.07,8abd.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\198_8abd.pdb
+1kf1,A,AGGGTTAGGGTTAGGGTTAGGG,22,parallel,12,12,0.0,1kf1.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\201_1kf1.pdb
+7png,A,TAGGTGGGTAGGGTGGGCTAGTCATTTTGACTAGG,35,parallel,15,8,0.07,7png.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\205_7png.pdb
+3r6r,A,AGGGTTAGGGTTAGGGTTAGGG,22,parallel,12,10,0.0,3r6r.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\212_3r6r.pdb
+8fi0,A,CTTAGTAGGGATGATGCGGCAGTGGGCTTCGCAGTTCCTGCGAGGGGACTAAG,53,hybrid,21,2,0.19,8fi0.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\218_8fi0.pdb
+8fi7,A,CTTAGTAGGGATGATGCGGTAGTGGGCTTCGCAGTTCCTGCGAGGGGACTAAG,53,hybrid,21,4,0.19,8fi7.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\221_8fi7.pdb
+8fi8,A,CTTAGTAGGGATGATGCGGTAGTGGGCTTCGCAGTTCCTGCGAGGGGACTAAG,53,hybrid,21,4,0.19,8fi8.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\222_8fi8.pdb
+4wo3,B,AGGGAGGGCGCTGGGAGGAGGG,22,parallel,15,11,0.0,4wo3.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\223_4wo3.pdb
+6lnz,A,CGGGGCGGGCCTTGGGCGGGGT,22,parallel,14,1,0.0,6lnz.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\25_6lnz.pdb
+139d,A,TTGGGGT,7,parallel,4,0,0.0,139d.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\27_139d.pdb
+2a5r,A,TGAGGGTGGGAGGGTGGGGAAGG,23,parallel,16,10,0.06,2a5r.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\2a5r.pdb
+2gku,A,TTGGGTTAGGGTTAGGGTTAGGGA,24,antiparallel or hybrid,12,4,0.42,2gku.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\2gku.pdb
+2jpz,A,TTAGGGTTAGGGTTAGGGTTAGGGTT,26,antiparallel or hybrid,12,1,0.42,2jpz.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\2jpz.pdb
+2jsm,A,TAGGGTTAGGGTTAGGGTTAGGG,23,antiparallel or hybrid,12,6,0.42,2jsm.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\2jsm.pdb
+2l88,A,GGGGCGGGGCGGGGCGGGGT,20,antiparallel or hybrid,16,0,0.31,2l88.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\2l88.pdb
+4daq,A,GGGTTAGGGTTAGGGTTAGGG,21,parallel,12,12,0.0,4daq.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\4daq.pdb
+6yep,A,GGGATGGGACACAGGGACGGG,21,antiparallel or hybrid,12,4,0.5,6yep.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\56_6yep.pdb
+3sc8,A,GGGTTAGGGTTAGGGTTAGGG,21,parallel,12,10,0.0,3sc8.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\57_3sc8.pdb
+5mtg,A,CAGGGTTAAGGGTATAACTTTAGGGGTTAGGGTT,34,antiparallel or hybrid,13,4,0.38,5mtg.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\5mtg.pdb
+5mvb,A,TTAGGGTTAGGGTTAGGGTTAGGGTT,26,antiparallel or hybrid,12,2,0.42,5mvb.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\5mvb.pdb
+5nyt,A,TAGGGACGGGCGGGCAGGGT,20,parallel,12,9,0.0,5nyt.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\5nyt.pdb
+5nyu,A,TAGGGACGGGCGGGCAGGGT,20,parallel,12,10,0.0,5nyu.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\5nyu.pdb
+5yey,A,GGGTTAGGGTTAGGGTTTGGG,21,antiparallel or hybrid,12,4,0.5,5yey.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\5yey.pdb
+5z80,A,AAAGGGTTAGGGTTAGGGTTAGGGAA,26,antiparallel or hybrid,12,2,0.42,5z80.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\5z80.pdb
+3t5e,A,AGGGTTAGGGTTAGGGTTAGGG,22,parallel,12,12,0.0,3t5e.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\67_3t5e.pdb
+6ccw,A,TTAGGGTTAGGGTTAGGGTTAGGGTT,26,antiparallel or hybrid,12,1,0.42,6ccw.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\6ccw.pdb
+6ia4,A,TTGGGTTAGGGTTAGGGTTAGGA,23,antiparallel or hybrid,11,9,0.36,6ia4.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\6ia4.pdb
+6jwe,A,GGGGCGGGGCGGGGCGGGGT,20,hybrid,16,1,0.25,6jwe.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\6jwe.pdb
+6r9l,A,GCGTGGGTCAGGGTGGTGGACGC,23,hybrid,13,5,0.23,6r9l.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\6r9l.pdb
+6tr2 (1),A,TAGGGTTAGGGTTAGGGTTAGGG,23,antiparallel or hybrid,12,5,0.5,6tr2 (1).pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\6tr2 (1).pdb
+6tr2,A,TAGGGTTAGGGTTAGGGTTAGGG,23,antiparallel or hybrid,12,5,0.5,6tr2.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\6tr2.pdb
+6w9p,A,GTTGGGGTTGGGGTTGGGGTTGGGGT,26,parallel,17,16,0.0,6w9p.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\6w9p.pdb
+6zx6,A,CGGGCGCGGGAGGAAGGGGCGGGA,24,antiparallel or hybrid,16,4,0.38,6zx6.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\6zx6.pdb
+7kbv,A,TGAGGGTGGGTAGGGTGGGGAA,22,parallel,14,8,0.0,7kbv.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\75_7kbv.pdb
+7el7,A,AGGGAGAGGAGAGCTCTGGGTTGGGTGGG,29,antiparallel or hybrid,17,4,0.41,7el7.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\7el7.pdb
+7jku,A,GTTGGGGTTGGGGTTGGGGTTGGGGT,26,parallel,17,15,0.0,7jku.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\7jku.pdb
+7x3a,A,AGGGAGAGGAGAGCTCTGGGTTGGGTGGG,29,antiparallel or hybrid,17,5,0.41,7x3a.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\7x3a.pdb
+6t51,A,AGGGCGGTGTGGGAATAGGGAA,22,parallel,12,7,0.0,6t51.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\82_6t51.pdb
+8gp7,A,GGGGCGGGGCGGGGCGGGGT,20,antiparallel or hybrid,16,0,0.31,8gp7.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\8gp7.pdb
+8ijc,A,AGGGAGAGGAGAGCTCTGGGTTGGGTGGG,29,hybrid,17,1,0.29,8ijc.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\8ijc.pdb
+6jj0,A,TGAGGGTGGGTAGGGTGGGTAA,22,parallel,13,2,0.0,6jj0.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\98_6jj0.pdb

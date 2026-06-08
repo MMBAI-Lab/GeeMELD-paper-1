@@ -1,0 +1,302 @@
+pdb_id,topology,source,model,file_path,original_path,notes
+2KQH,parallel,EXP,n/a,structures\test_set\exp\2KQH.pdb,Data\Structures\EXP\parallel\2kqh.pdb,Experimental reference (PDB/CIF)
+2KQH,parallel,GeeMELD,best_ensemble,structures\test_set\geemeld\2KQH\best_ensemble.pdb,Data\Structures\MELD\parallel\5-2kqh\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+2KQH,parallel,GeeMELD,c0,structures\test_set\geemeld\2KQH\cluster_c0.pdb,Data\Structures\MELD\parallel\5-2kqh\clusters\unique.c0.pdb,MELD cluster 0 representative
+2KQH,parallel,AF3,m0,structures\test_set\af3\2KQH\model_0.cif,Data\Structures\AF3\parallel\2KQH\fold_2kqh_2024_11_11_22_03_model_0.cif,AlphaFold 3 prediction (ranked)
+2KQH,parallel,AF3,m1,structures\test_set\af3\2KQH\model_1.cif,Data\Structures\AF3\parallel\2KQH\fold_2kqh_2024_11_11_22_03_model_1.cif,AlphaFold 3 prediction (ranked)
+2KQH,parallel,AF3,m2,structures\test_set\af3\2KQH\model_2.cif,Data\Structures\AF3\parallel\2KQH\fold_2kqh_2024_11_11_22_03_model_2.cif,AlphaFold 3 prediction (ranked)
+2KQH,parallel,AF3,m3,structures\test_set\af3\2KQH\model_3.cif,Data\Structures\AF3\parallel\2KQH\fold_2kqh_2024_11_11_22_03_model_3.cif,AlphaFold 3 prediction (ranked)
+2KQH,parallel,AF3,m4,structures\test_set\af3\2KQH\model_4.cif,Data\Structures\AF3\parallel\2KQH\fold_2kqh_2024_11_11_22_03_model_4.cif,AlphaFold 3 prediction (ranked)
+2KQH,parallel,Boltz-2,m0,structures\test_set\boltz2\2KQH\model_0.cif,Data\Structures\Boltz2\boltz_results_2kqh\predictions\2kqh\2kqh_model_0.cif,Boltz-2 prediction (ranked)
+2KQH,parallel,Boltz-2,m1,structures\test_set\boltz2\2KQH\model_1.cif,Data\Structures\Boltz2\boltz_results_2kqh\predictions\2kqh\2kqh_model_1.cif,Boltz-2 prediction (ranked)
+2KQH,parallel,Boltz-2,m2,structures\test_set\boltz2\2KQH\model_2.cif,Data\Structures\Boltz2\boltz_results_2kqh\predictions\2kqh\2kqh_model_2.cif,Boltz-2 prediction (ranked)
+2KQH,parallel,Boltz-2,m3,structures\test_set\boltz2\2KQH\model_3.cif,Data\Structures\Boltz2\boltz_results_2kqh\predictions\2kqh\2kqh_model_3.cif,Boltz-2 prediction (ranked)
+2KQH,parallel,Boltz-2,m4,structures\test_set\boltz2\2KQH\model_4.cif,Data\Structures\Boltz2\boltz_results_2kqh\predictions\2kqh\2kqh_model_4.cif,Boltz-2 prediction (ranked)
+2L88,parallel,EXP,n/a,structures\test_set\exp\2L88.pdb,Data\Structures\EXP\parallel\2l88.pdb,Experimental reference (PDB/CIF)
+2L88,parallel,GeeMELD,best_ensemble,structures\test_set\geemeld\2L88\best_ensemble.pdb,Data\Structures\MELD\parallel\7-2l88\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+2L88,parallel,GeeMELD,c0,structures\test_set\geemeld\2L88\cluster_c0.pdb,Data\Structures\MELD\parallel\7-2l88\clusters\unique.c0.pdb,MELD cluster 0 representative
+2L88,parallel,GeeMELD,c1,structures\test_set\geemeld\2L88\cluster_c1.pdb,Data\Structures\MELD\parallel\7-2l88\clusters\unique.c1.pdb,MELD cluster 1 representative
+2L88,parallel,GeeMELD,c2,structures\test_set\geemeld\2L88\cluster_c2.pdb,Data\Structures\MELD\parallel\7-2l88\clusters\unique.c2.pdb,MELD cluster 2 representative
+2L88,parallel,GeeMELD,c3,structures\test_set\geemeld\2L88\cluster_c3.pdb,Data\Structures\MELD\parallel\7-2l88\clusters\unique.c3.pdb,MELD cluster 3 representative
+2L88,parallel,AF3,m0,structures\test_set\af3\2L88\model_0.cif,Data\Structures\AF3\parallel\2L88\fold_2l88_2024_11_11_22_03_model_0.cif,AlphaFold 3 prediction (ranked)
+2L88,parallel,AF3,m1,structures\test_set\af3\2L88\model_1.cif,Data\Structures\AF3\parallel\2L88\fold_2l88_2024_11_11_22_03_model_1.cif,AlphaFold 3 prediction (ranked)
+2L88,parallel,AF3,m2,structures\test_set\af3\2L88\model_2.cif,Data\Structures\AF3\parallel\2L88\fold_2l88_2024_11_11_22_03_model_2.cif,AlphaFold 3 prediction (ranked)
+2L88,parallel,AF3,m3,structures\test_set\af3\2L88\model_3.cif,Data\Structures\AF3\parallel\2L88\fold_2l88_2024_11_11_22_03_model_3.cif,AlphaFold 3 prediction (ranked)
+2L88,parallel,AF3,m4,structures\test_set\af3\2L88\model_4.cif,Data\Structures\AF3\parallel\2L88\fold_2l88_2024_11_11_22_03_model_4.cif,AlphaFold 3 prediction (ranked)
+2L88,parallel,Boltz-2,m0,structures\test_set\boltz2\2L88\model_0.cif,Data\Structures\Boltz2\boltz_results_2l88\predictions\2l88\2l88_model_0.cif,Boltz-2 prediction (ranked)
+2L88,parallel,Boltz-2,m1,structures\test_set\boltz2\2L88\model_1.cif,Data\Structures\Boltz2\boltz_results_2l88\predictions\2l88\2l88_model_1.cif,Boltz-2 prediction (ranked)
+2L88,parallel,Boltz-2,m2,structures\test_set\boltz2\2L88\model_2.cif,Data\Structures\Boltz2\boltz_results_2l88\predictions\2l88\2l88_model_2.cif,Boltz-2 prediction (ranked)
+2L88,parallel,Boltz-2,m3,structures\test_set\boltz2\2L88\model_3.cif,Data\Structures\Boltz2\boltz_results_2l88\predictions\2l88\2l88_model_3.cif,Boltz-2 prediction (ranked)
+2L88,parallel,Boltz-2,m4,structures\test_set\boltz2\2L88\model_4.cif,Data\Structures\Boltz2\boltz_results_2l88\predictions\2l88\2l88_model_4.cif,Boltz-2 prediction (ranked)
+2MGN,parallel,EXP,n/a,structures\test_set\exp\2MGN.pdb,Data\Structures\EXP\parallel\2mgn.pdb,Experimental reference (PDB/CIF)
+2MGN,parallel,GeeMELD,best_ensemble,structures\test_set\geemeld\2MGN\best_ensemble.pdb,Data\Structures\MELD\parallel\4-2mgn\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+2MGN,parallel,GeeMELD,c0,structures\test_set\geemeld\2MGN\cluster_c0.pdb,Data\Structures\MELD\parallel\4-2mgn\clusters\unique.c0.pdb,MELD cluster 0 representative
+2MGN,parallel,AF3,m0,structures\test_set\af3\2MGN\model_0.cif,Data\Structures\AF3\parallel\2MGN\fold_2mgn_2024_11_11_22_03_model_0.cif,AlphaFold 3 prediction (ranked)
+2MGN,parallel,AF3,m1,structures\test_set\af3\2MGN\model_1.cif,Data\Structures\AF3\parallel\2MGN\fold_2mgn_2024_11_11_22_03_model_1.cif,AlphaFold 3 prediction (ranked)
+2MGN,parallel,AF3,m2,structures\test_set\af3\2MGN\model_2.cif,Data\Structures\AF3\parallel\2MGN\fold_2mgn_2024_11_11_22_03_model_2.cif,AlphaFold 3 prediction (ranked)
+2MGN,parallel,AF3,m3,structures\test_set\af3\2MGN\model_3.cif,Data\Structures\AF3\parallel\2MGN\fold_2mgn_2024_11_11_22_03_model_3.cif,AlphaFold 3 prediction (ranked)
+2MGN,parallel,AF3,m4,structures\test_set\af3\2MGN\model_4.cif,Data\Structures\AF3\parallel\2MGN\fold_2mgn_2024_11_11_22_03_model_4.cif,AlphaFold 3 prediction (ranked)
+2MGN,parallel,Boltz-2,m0,structures\test_set\boltz2\2MGN\model_0.cif,Data\Structures\Boltz2\boltz_results_2mgn\predictions\2mgn\2mgn_model_0.cif,Boltz-2 prediction (ranked)
+2MGN,parallel,Boltz-2,m1,structures\test_set\boltz2\2MGN\model_1.cif,Data\Structures\Boltz2\boltz_results_2mgn\predictions\2mgn\2mgn_model_1.cif,Boltz-2 prediction (ranked)
+2MGN,parallel,Boltz-2,m2,structures\test_set\boltz2\2MGN\model_2.cif,Data\Structures\Boltz2\boltz_results_2mgn\predictions\2mgn\2mgn_model_2.cif,Boltz-2 prediction (ranked)
+2MGN,parallel,Boltz-2,m3,structures\test_set\boltz2\2MGN\model_3.cif,Data\Structures\Boltz2\boltz_results_2mgn\predictions\2mgn\2mgn_model_3.cif,Boltz-2 prediction (ranked)
+2MGN,parallel,Boltz-2,m4,structures\test_set\boltz2\2MGN\model_4.cif,Data\Structures\Boltz2\boltz_results_2mgn\predictions\2mgn\2mgn_model_4.cif,Boltz-2 prediction (ranked)
+4DA3,parallel,EXP,n/a,structures\test_set\exp\4DA3.pdb,Data\Structures\EXP\parallel\4da3.pdb,Experimental reference (PDB/CIF)
+4DA3,parallel,GeeMELD,best_ensemble,structures\test_set\geemeld\4DA3\best_ensemble.pdb,Data\Structures\MELD\parallel\8-4da3\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+4DA3,parallel,GeeMELD,c0,structures\test_set\geemeld\4DA3\cluster_c0.pdb,Data\Structures\MELD\parallel\8-4da3\clusters\unique.c0.pdb,MELD cluster 0 representative
+4DA3,parallel,GeeMELD,c1,structures\test_set\geemeld\4DA3\cluster_c1.pdb,Data\Structures\MELD\parallel\8-4da3\clusters\unique.c1.pdb,MELD cluster 1 representative
+4DA3,parallel,AF3,m0,structures\test_set\af3\4DA3\model_0.cif,Data\Structures\AF3\parallel\4DA3\fold_4da3_2024_11_11_22_03_model_0.cif,AlphaFold 3 prediction (ranked)
+4DA3,parallel,AF3,m1,structures\test_set\af3\4DA3\model_1.cif,Data\Structures\AF3\parallel\4DA3\fold_4da3_2024_11_11_22_03_model_1.cif,AlphaFold 3 prediction (ranked)
+4DA3,parallel,AF3,m2,structures\test_set\af3\4DA3\model_2.cif,Data\Structures\AF3\parallel\4DA3\fold_4da3_2024_11_11_22_03_model_2.cif,AlphaFold 3 prediction (ranked)
+4DA3,parallel,AF3,m3,structures\test_set\af3\4DA3\model_3.cif,Data\Structures\AF3\parallel\4DA3\fold_4da3_2024_11_11_22_03_model_3.cif,AlphaFold 3 prediction (ranked)
+4DA3,parallel,AF3,m4,structures\test_set\af3\4DA3\model_4.cif,Data\Structures\AF3\parallel\4DA3\fold_4da3_2024_11_11_22_03_model_4.cif,AlphaFold 3 prediction (ranked)
+4DA3,parallel,Boltz-2,m0,structures\test_set\boltz2\4DA3\model_0.cif,Data\Structures\Boltz2\boltz_results_4da3\predictions\4da3\4da3_model_0.cif,Boltz-2 prediction (ranked)
+4DA3,parallel,Boltz-2,m1,structures\test_set\boltz2\4DA3\model_1.cif,Data\Structures\Boltz2\boltz_results_4da3\predictions\4da3\4da3_model_1.cif,Boltz-2 prediction (ranked)
+4DA3,parallel,Boltz-2,m2,structures\test_set\boltz2\4DA3\model_2.cif,Data\Structures\Boltz2\boltz_results_4da3\predictions\4da3\4da3_model_2.cif,Boltz-2 prediction (ranked)
+4DA3,parallel,Boltz-2,m3,structures\test_set\boltz2\4DA3\model_3.cif,Data\Structures\Boltz2\boltz_results_4da3\predictions\4da3\4da3_model_3.cif,Boltz-2 prediction (ranked)
+4DA3,parallel,Boltz-2,m4,structures\test_set\boltz2\4DA3\model_4.cif,Data\Structures\Boltz2\boltz_results_4da3\predictions\4da3\4da3_model_4.cif,Boltz-2 prediction (ranked)
+5CCW,parallel,EXP,n/a,structures\test_set\exp\5CCW.pdb,Data\Structures\EXP\parallel\5ccw.pdb,Experimental reference (PDB/CIF)
+5CCW,parallel,GeeMELD,best_ensemble,structures\test_set\geemeld\5CCW\best_ensemble.pdb,Data\Structures\MELD\parallel\9-5ccw\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+5CCW,parallel,GeeMELD,c0,structures\test_set\geemeld\5CCW\cluster_c0.pdb,Data\Structures\MELD\parallel\9-5ccw\clusters\unique.c0.pdb,MELD cluster 0 representative
+5CCW,parallel,GeeMELD,c1,structures\test_set\geemeld\5CCW\cluster_c1.pdb,Data\Structures\MELD\parallel\9-5ccw\clusters\unique.c1.pdb,MELD cluster 1 representative
+5CCW,parallel,AF3,m0,structures\test_set\af3\5CCW\model_0.cif,Data\Structures\AF3\parallel\5CCW\fold_5ccw_2024_11_11_22_03_model_0.cif,AlphaFold 3 prediction (ranked)
+5CCW,parallel,AF3,m1,structures\test_set\af3\5CCW\model_1.cif,Data\Structures\AF3\parallel\5CCW\fold_5ccw_2024_11_11_22_03_model_1.cif,AlphaFold 3 prediction (ranked)
+5CCW,parallel,AF3,m2,structures\test_set\af3\5CCW\model_2.cif,Data\Structures\AF3\parallel\5CCW\fold_5ccw_2024_11_11_22_03_model_2.cif,AlphaFold 3 prediction (ranked)
+5CCW,parallel,AF3,m3,structures\test_set\af3\5CCW\model_3.cif,Data\Structures\AF3\parallel\5CCW\fold_5ccw_2024_11_11_22_03_model_3.cif,AlphaFold 3 prediction (ranked)
+5CCW,parallel,AF3,m4,structures\test_set\af3\5CCW\model_4.cif,Data\Structures\AF3\parallel\5CCW\fold_5ccw_2024_11_11_22_03_model_4.cif,AlphaFold 3 prediction (ranked)
+5CCW,parallel,Boltz-2,m0,structures\test_set\boltz2\5CCW\model_0.cif,Data\Structures\Boltz2\boltz_results_5ccw\predictions\5ccw\5ccw_model_0.cif,Boltz-2 prediction (ranked)
+5CCW,parallel,Boltz-2,m1,structures\test_set\boltz2\5CCW\model_1.cif,Data\Structures\Boltz2\boltz_results_5ccw\predictions\5ccw\5ccw_model_1.cif,Boltz-2 prediction (ranked)
+5CCW,parallel,Boltz-2,m2,structures\test_set\boltz2\5CCW\model_2.cif,Data\Structures\Boltz2\boltz_results_5ccw\predictions\5ccw\5ccw_model_2.cif,Boltz-2 prediction (ranked)
+5CCW,parallel,Boltz-2,m3,structures\test_set\boltz2\5CCW\model_3.cif,Data\Structures\Boltz2\boltz_results_5ccw\predictions\5ccw\5ccw_model_3.cif,Boltz-2 prediction (ranked)
+5CCW,parallel,Boltz-2,m4,structures\test_set\boltz2\5CCW\model_4.cif,Data\Structures\Boltz2\boltz_results_5ccw\predictions\5ccw\5ccw_model_4.cif,Boltz-2 prediction (ranked)
+6ZL9,parallel,EXP,n/a,structures\test_set\exp\6ZL9.pdb,Data\Structures\EXP\parallel\6zl9.pdb,Experimental reference (PDB/CIF)
+6ZL9,parallel,GeeMELD,best_ensemble,structures\test_set\geemeld\6ZL9\best_ensemble.pdb,Data\Structures\MELD\parallel\6-6zl9\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+6ZL9,parallel,GeeMELD,c0,structures\test_set\geemeld\6ZL9\cluster_c0.pdb,Data\Structures\MELD\parallel\6-6zl9\clusters\unique.c0.pdb,MELD cluster 0 representative
+6ZL9,parallel,AF3,m0,structures\test_set\af3\6ZL9\model_0.cif,Data\Structures\AF3\parallel\6ZL9\fold_6zl9_2024_11_11_22_03_model_0.cif,AlphaFold 3 prediction (ranked)
+6ZL9,parallel,AF3,m1,structures\test_set\af3\6ZL9\model_1.cif,Data\Structures\AF3\parallel\6ZL9\fold_6zl9_2024_11_11_22_03_model_1.cif,AlphaFold 3 prediction (ranked)
+6ZL9,parallel,AF3,m2,structures\test_set\af3\6ZL9\model_2.cif,Data\Structures\AF3\parallel\6ZL9\fold_6zl9_2024_11_11_22_03_model_2.cif,AlphaFold 3 prediction (ranked)
+6ZL9,parallel,AF3,m3,structures\test_set\af3\6ZL9\model_3.cif,Data\Structures\AF3\parallel\6ZL9\fold_6zl9_2024_11_11_22_03_model_3.cif,AlphaFold 3 prediction (ranked)
+6ZL9,parallel,AF3,m4,structures\test_set\af3\6ZL9\model_4.cif,Data\Structures\AF3\parallel\6ZL9\fold_6zl9_2024_11_11_22_03_model_4.cif,AlphaFold 3 prediction (ranked)
+6ZL9,parallel,Boltz-2,m0,structures\test_set\boltz2\6ZL9\model_0.cif,Data\Structures\Boltz2\boltz_results_6zl9\predictions\6zl9\6zl9_model_0.cif,Boltz-2 prediction (ranked)
+6ZL9,parallel,Boltz-2,m1,structures\test_set\boltz2\6ZL9\model_1.cif,Data\Structures\Boltz2\boltz_results_6zl9\predictions\6zl9\6zl9_model_1.cif,Boltz-2 prediction (ranked)
+6ZL9,parallel,Boltz-2,m2,structures\test_set\boltz2\6ZL9\model_2.cif,Data\Structures\Boltz2\boltz_results_6zl9\predictions\6zl9\6zl9_model_2.cif,Boltz-2 prediction (ranked)
+6ZL9,parallel,Boltz-2,m3,structures\test_set\boltz2\6ZL9\model_3.cif,Data\Structures\Boltz2\boltz_results_6zl9\predictions\6zl9\6zl9_model_3.cif,Boltz-2 prediction (ranked)
+6ZL9,parallel,Boltz-2,m4,structures\test_set\boltz2\6ZL9\model_4.cif,Data\Structures\Boltz2\boltz_results_6zl9\predictions\6zl9\6zl9_model_4.cif,Boltz-2 prediction (ranked)
+6ZTE,parallel,EXP,n/a,structures\test_set\exp\6ZTE.pdb,Data\Structures\EXP\parallel\6zte.pdb,Experimental reference (PDB/CIF)
+6ZTE,parallel,GeeMELD,best_ensemble,structures\test_set\geemeld\6ZTE\best_ensemble.pdb,Data\Structures\MELD\parallel\1-6zte\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+6ZTE,parallel,GeeMELD,c0,structures\test_set\geemeld\6ZTE\cluster_c0.pdb,Data\Structures\MELD\parallel\1-6zte\clusters\unique.c0.pdb,MELD cluster 0 representative
+6ZTE,parallel,GeeMELD,c1,structures\test_set\geemeld\6ZTE\cluster_c1.pdb,Data\Structures\MELD\parallel\1-6zte\clusters\unique.c1.pdb,MELD cluster 1 representative
+6ZTE,parallel,GeeMELD,c2,structures\test_set\geemeld\6ZTE\cluster_c2.pdb,Data\Structures\MELD\parallel\1-6zte\clusters\unique.c2.pdb,MELD cluster 2 representative
+6ZTE,parallel,GeeMELD,c3,structures\test_set\geemeld\6ZTE\cluster_c3.pdb,Data\Structures\MELD\parallel\1-6zte\clusters\unique.c3.pdb,MELD cluster 3 representative
+6ZTE,parallel,AF3,m0,structures\test_set\af3\6ZTE\model_0.cif,Data\Structures\AF3\parallel\6ZTE\fold_2024_10_28_11_36_model_0.cif,AlphaFold 3 prediction (ranked)
+6ZTE,parallel,AF3,m1,structures\test_set\af3\6ZTE\model_1.cif,Data\Structures\AF3\parallel\6ZTE\fold_2024_10_28_11_36_model_1.cif,AlphaFold 3 prediction (ranked)
+6ZTE,parallel,AF3,m2,structures\test_set\af3\6ZTE\model_2.cif,Data\Structures\AF3\parallel\6ZTE\fold_2024_10_28_11_36_model_2.cif,AlphaFold 3 prediction (ranked)
+6ZTE,parallel,AF3,m3,structures\test_set\af3\6ZTE\model_3.cif,Data\Structures\AF3\parallel\6ZTE\fold_2024_10_28_11_36_model_3.cif,AlphaFold 3 prediction (ranked)
+6ZTE,parallel,AF3,m4,structures\test_set\af3\6ZTE\model_4.cif,Data\Structures\AF3\parallel\6ZTE\fold_2024_10_28_11_36_model_4.cif,AlphaFold 3 prediction (ranked)
+6ZTE,parallel,Boltz-2,m0,structures\test_set\boltz2\6ZTE\model_0.cif,Data\Structures\Boltz2\boltz_results_6zte\predictions\6zte\6zte_model_0.cif,Boltz-2 prediction (ranked)
+6ZTE,parallel,Boltz-2,m1,structures\test_set\boltz2\6ZTE\model_1.cif,Data\Structures\Boltz2\boltz_results_6zte\predictions\6zte\6zte_model_1.cif,Boltz-2 prediction (ranked)
+6ZTE,parallel,Boltz-2,m2,structures\test_set\boltz2\6ZTE\model_2.cif,Data\Structures\Boltz2\boltz_results_6zte\predictions\6zte\6zte_model_2.cif,Boltz-2 prediction (ranked)
+6ZTE,parallel,Boltz-2,m3,structures\test_set\boltz2\6ZTE\model_3.cif,Data\Structures\Boltz2\boltz_results_6zte\predictions\6zte\6zte_model_3.cif,Boltz-2 prediction (ranked)
+6ZTE,parallel,Boltz-2,m4,structures\test_set\boltz2\6ZTE\model_4.cif,Data\Structures\Boltz2\boltz_results_6zte\predictions\6zte\6zte_model_4.cif,Boltz-2 prediction (ranked)
+7E5P,parallel,EXP,n/a,structures\test_set\exp\7E5P.pdb,Data\Structures\EXP\parallel\7e5p.pdb,Experimental reference (PDB/CIF)
+7E5P,parallel,GeeMELD,best_ensemble,structures\test_set\geemeld\7E5P\best_ensemble.pdb,Data\Structures\MELD\parallel\3-7e5p\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+7E5P,parallel,GeeMELD,c0,structures\test_set\geemeld\7E5P\cluster_c0.pdb,Data\Structures\MELD\parallel\3-7e5p\clusters\unique.c0.pdb,MELD cluster 0 representative
+7E5P,parallel,AF3,m0,structures\test_set\af3\7E5P\model_0.cif,Data\Structures\AF3\parallel\7E5P\fold_7e5p_3_12_24_model_0.cif,AlphaFold 3 prediction (ranked)
+7E5P,parallel,AF3,m1,structures\test_set\af3\7E5P\model_1.cif,Data\Structures\AF3\parallel\7E5P\fold_7e5p_3_12_24_model_1.cif,AlphaFold 3 prediction (ranked)
+7E5P,parallel,AF3,m2,structures\test_set\af3\7E5P\model_2.cif,Data\Structures\AF3\parallel\7E5P\fold_7e5p_3_12_24_model_2.cif,AlphaFold 3 prediction (ranked)
+7E5P,parallel,AF3,m3,structures\test_set\af3\7E5P\model_3.cif,Data\Structures\AF3\parallel\7E5P\fold_7e5p_3_12_24_model_3.cif,AlphaFold 3 prediction (ranked)
+7E5P,parallel,AF3,m4,structures\test_set\af3\7E5P\model_4.cif,Data\Structures\AF3\parallel\7E5P\fold_7e5p_3_12_24_model_4.cif,AlphaFold 3 prediction (ranked)
+7E5P,parallel,Boltz-2,m0,structures\test_set\boltz2\7E5P\model_0.cif,Data\Structures\Boltz2\boltz_results_7e5p\predictions\7e5p\7e5p_model_0.cif,Boltz-2 prediction (ranked)
+7E5P,parallel,Boltz-2,m1,structures\test_set\boltz2\7E5P\model_1.cif,Data\Structures\Boltz2\boltz_results_7e5p\predictions\7e5p\7e5p_model_1.cif,Boltz-2 prediction (ranked)
+7E5P,parallel,Boltz-2,m2,structures\test_set\boltz2\7E5P\model_2.cif,Data\Structures\Boltz2\boltz_results_7e5p\predictions\7e5p\7e5p_model_2.cif,Boltz-2 prediction (ranked)
+7E5P,parallel,Boltz-2,m3,structures\test_set\boltz2\7E5P\model_3.cif,Data\Structures\Boltz2\boltz_results_7e5p\predictions\7e5p\7e5p_model_3.cif,Boltz-2 prediction (ranked)
+7E5P,parallel,Boltz-2,m4,structures\test_set\boltz2\7E5P\model_4.cif,Data\Structures\Boltz2\boltz_results_7e5p\predictions\7e5p\7e5p_model_4.cif,Boltz-2 prediction (ranked)
+7LL0,parallel,EXP,n/a,structures\test_set\exp\7LL0.pdb,Data\Structures\EXP\parallel\7ll0.pdb,Experimental reference (PDB/CIF)
+7LL0,parallel,GeeMELD,best_ensemble,structures\test_set\geemeld\7LL0\best_ensemble.pdb,Data\Structures\MELD\parallel\2-7ll0\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+7LL0,parallel,GeeMELD,c0,structures\test_set\geemeld\7LL0\cluster_c0.pdb,Data\Structures\MELD\parallel\2-7ll0\clusters\unique.c0.pdb,MELD cluster 0 representative
+7LL0,parallel,GeeMELD,c1,structures\test_set\geemeld\7LL0\cluster_c1.pdb,Data\Structures\MELD\parallel\2-7ll0\clusters\unique.c1.pdb,MELD cluster 1 representative
+7LL0,parallel,AF3,m0,structures\test_set\af3\7LL0\model_0.cif,Data\Structures\AF3\parallel\7LLO\fold_2024_10_28_11_29_model_0.cif,AlphaFold 3 prediction (ranked)
+7LL0,parallel,AF3,m1,structures\test_set\af3\7LL0\model_1.cif,Data\Structures\AF3\parallel\7LLO\fold_2024_10_28_11_29_model_1.cif,AlphaFold 3 prediction (ranked)
+7LL0,parallel,AF3,m2,structures\test_set\af3\7LL0\model_2.cif,Data\Structures\AF3\parallel\7LLO\fold_2024_10_28_11_29_model_2.cif,AlphaFold 3 prediction (ranked)
+7LL0,parallel,AF3,m3,structures\test_set\af3\7LL0\model_3.cif,Data\Structures\AF3\parallel\7LLO\fold_2024_10_28_11_29_model_3.cif,AlphaFold 3 prediction (ranked)
+7LL0,parallel,AF3,m4,structures\test_set\af3\7LL0\model_4.cif,Data\Structures\AF3\parallel\7LLO\fold_2024_10_28_11_29_model_4.cif,AlphaFold 3 prediction (ranked)
+7LL0,parallel,Boltz-2,m0,structures\test_set\boltz2\7LL0\model_0.cif,Data\Structures\Boltz2\boltz_results_7ll0\predictions\7ll0\7ll0_model_0.cif,Boltz-2 prediction (ranked)
+7LL0,parallel,Boltz-2,m1,structures\test_set\boltz2\7LL0\model_1.cif,Data\Structures\Boltz2\boltz_results_7ll0\predictions\7ll0\7ll0_model_1.cif,Boltz-2 prediction (ranked)
+7LL0,parallel,Boltz-2,m2,structures\test_set\boltz2\7LL0\model_2.cif,Data\Structures\Boltz2\boltz_results_7ll0\predictions\7ll0\7ll0_model_2.cif,Boltz-2 prediction (ranked)
+7LL0,parallel,Boltz-2,m3,structures\test_set\boltz2\7LL0\model_3.cif,Data\Structures\Boltz2\boltz_results_7ll0\predictions\7ll0\7ll0_model_3.cif,Boltz-2 prediction (ranked)
+7LL0,parallel,Boltz-2,m4,structures\test_set\boltz2\7LL0\model_4.cif,Data\Structures\Boltz2\boltz_results_7ll0\predictions\7ll0\7ll0_model_4.cif,Boltz-2 prediction (ranked)
+2M6W,antiparallel,EXP,n/a,structures\test_set\exp\2M6W.pdb,Data\Structures\EXP\antiparallel\2m6w.pdb,Experimental reference (PDB/CIF)
+2M6W,antiparallel,GeeMELD,best_ensemble,structures\test_set\geemeld\2M6W\best_ensemble.pdb,Data\Structures\MELD\antiparallel\1-2m6w\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+2M6W,antiparallel,GeeMELD,c0,structures\test_set\geemeld\2M6W\cluster_c0.pdb,Data\Structures\MELD\antiparallel\1-2m6w\clusters\unique.c0.pdb,MELD cluster 0 representative
+2M6W,antiparallel,GeeMELD,c1,structures\test_set\geemeld\2M6W\cluster_c1.pdb,Data\Structures\MELD\antiparallel\1-2m6w\clusters\unique.c1.pdb,MELD cluster 1 representative
+2M6W,antiparallel,GeeMELD,c2,structures\test_set\geemeld\2M6W\cluster_c2.pdb,Data\Structures\MELD\antiparallel\1-2m6w\clusters\unique.c2.pdb,MELD cluster 2 representative
+2M6W,antiparallel,GeeMELD,c3,structures\test_set\geemeld\2M6W\cluster_c3.pdb,Data\Structures\MELD\antiparallel\1-2m6w\clusters\unique.c3.pdb,MELD cluster 3 representative
+2M6W,antiparallel,AF3,m0,structures\test_set\af3\2M6W\model_0.cif,Data\Structures\AF3\antiparallel\2M6W\fold_2024_10_28_11_42_model_0.cif,AlphaFold 3 prediction (ranked)
+2M6W,antiparallel,AF3,m1,structures\test_set\af3\2M6W\model_1.cif,Data\Structures\AF3\antiparallel\2M6W\fold_2024_10_28_11_42_model_1.cif,AlphaFold 3 prediction (ranked)
+2M6W,antiparallel,AF3,m2,structures\test_set\af3\2M6W\model_2.cif,Data\Structures\AF3\antiparallel\2M6W\fold_2024_10_28_11_42_model_2.cif,AlphaFold 3 prediction (ranked)
+2M6W,antiparallel,AF3,m3,structures\test_set\af3\2M6W\model_3.cif,Data\Structures\AF3\antiparallel\2M6W\fold_2024_10_28_11_42_model_3.cif,AlphaFold 3 prediction (ranked)
+2M6W,antiparallel,AF3,m4,structures\test_set\af3\2M6W\model_4.cif,Data\Structures\AF3\antiparallel\2M6W\fold_2024_10_28_11_42_model_4.cif,AlphaFold 3 prediction (ranked)
+2M6W,antiparallel,Boltz-2,m0,structures\test_set\boltz2\2M6W\model_0.cif,Data\Structures\Boltz2\boltz_results_2m6w\predictions\2m6w\2m6w_model_0.cif,Boltz-2 prediction (ranked)
+2M6W,antiparallel,Boltz-2,m1,structures\test_set\boltz2\2M6W\model_1.cif,Data\Structures\Boltz2\boltz_results_2m6w\predictions\2m6w\2m6w_model_1.cif,Boltz-2 prediction (ranked)
+2M6W,antiparallel,Boltz-2,m2,structures\test_set\boltz2\2M6W\model_2.cif,Data\Structures\Boltz2\boltz_results_2m6w\predictions\2m6w\2m6w_model_2.cif,Boltz-2 prediction (ranked)
+2M6W,antiparallel,Boltz-2,m3,structures\test_set\boltz2\2M6W\model_3.cif,Data\Structures\Boltz2\boltz_results_2m6w\predictions\2m6w\2m6w_model_3.cif,Boltz-2 prediction (ranked)
+2M6W,antiparallel,Boltz-2,m4,structures\test_set\boltz2\2M6W\model_4.cif,Data\Structures\Boltz2\boltz_results_2m6w\predictions\2m6w\2m6w_model_4.cif,Boltz-2 prediction (ranked)
+5J4W,antiparallel,EXP,n/a,structures\test_set\exp\5J4W.pdb,Data\Structures\EXP\antiparallel\5j4w.pdb,Experimental reference (PDB/CIF)
+5J4W,antiparallel,GeeMELD,best_ensemble,structures\test_set\geemeld\5J4W\best_ensemble.pdb,Data\Structures\MELD\antiparallel\3-5j4w\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+5J4W,antiparallel,GeeMELD,c0,structures\test_set\geemeld\5J4W\cluster_c0.pdb,Data\Structures\MELD\antiparallel\3-5j4w\clusters\unique.c0.pdb,MELD cluster 0 representative
+5J4W,antiparallel,GeeMELD,c1,structures\test_set\geemeld\5J4W\cluster_c1.pdb,Data\Structures\MELD\antiparallel\3-5j4w\clusters\unique.c1.pdb,MELD cluster 1 representative
+5J4W,antiparallel,GeeMELD,c2,structures\test_set\geemeld\5J4W\cluster_c2.pdb,Data\Structures\MELD\antiparallel\3-5j4w\clusters\unique.c2.pdb,MELD cluster 2 representative
+5J4W,antiparallel,AF3,m0,structures\test_set\af3\5J4W\model_0.cif,Data\Structures\AF3\antiparallel\5J4W\fold_5j4w_3_12_24_model_0.cif,AlphaFold 3 prediction (ranked)
+5J4W,antiparallel,AF3,m1,structures\test_set\af3\5J4W\model_1.cif,Data\Structures\AF3\antiparallel\5J4W\fold_5j4w_3_12_24_model_1.cif,AlphaFold 3 prediction (ranked)
+5J4W,antiparallel,AF3,m2,structures\test_set\af3\5J4W\model_2.cif,Data\Structures\AF3\antiparallel\5J4W\fold_5j4w_3_12_24_model_2.cif,AlphaFold 3 prediction (ranked)
+5J4W,antiparallel,AF3,m3,structures\test_set\af3\5J4W\model_3.cif,Data\Structures\AF3\antiparallel\5J4W\fold_5j4w_3_12_24_model_3.cif,AlphaFold 3 prediction (ranked)
+5J4W,antiparallel,AF3,m4,structures\test_set\af3\5J4W\model_4.cif,Data\Structures\AF3\antiparallel\5J4W\fold_5j4w_3_12_24_model_4.cif,AlphaFold 3 prediction (ranked)
+5J4W,antiparallel,Boltz-2,m0,structures\test_set\boltz2\5J4W\model_0.cif,Data\Structures\Boltz2\boltz_results_5j4w\predictions\5j4w\5j4w_model_0.cif,Boltz-2 prediction (ranked)
+5J4W,antiparallel,Boltz-2,m1,structures\test_set\boltz2\5J4W\model_1.cif,Data\Structures\Boltz2\boltz_results_5j4w\predictions\5j4w\5j4w_model_1.cif,Boltz-2 prediction (ranked)
+5J4W,antiparallel,Boltz-2,m2,structures\test_set\boltz2\5J4W\model_2.cif,Data\Structures\Boltz2\boltz_results_5j4w\predictions\5j4w\5j4w_model_2.cif,Boltz-2 prediction (ranked)
+5J4W,antiparallel,Boltz-2,m3,structures\test_set\boltz2\5J4W\model_3.cif,Data\Structures\Boltz2\boltz_results_5j4w\predictions\5j4w\5j4w_model_3.cif,Boltz-2 prediction (ranked)
+5J4W,antiparallel,Boltz-2,m4,structures\test_set\boltz2\5J4W\model_4.cif,Data\Structures\Boltz2\boltz_results_5j4w\predictions\5j4w\5j4w_model_4.cif,Boltz-2 prediction (ranked)
+5YEY,antiparallel,EXP,n/a,structures\test_set\exp\5YEY.pdb,Data\Structures\EXP\database\secuencias reptidas y algunas con x\5yey.pdb,Experimental reference (PDB/CIF)
+5YEY,antiparallel,GeeMELD,best_ensemble,structures\test_set\geemeld\5YEY\best_ensemble.pdb,Data\Structures\MELD\antiparallel\4-5yey\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+5YEY,antiparallel,GeeMELD,c0,structures\test_set\geemeld\5YEY\cluster_c0.pdb,Data\Structures\MELD\antiparallel\4-5yey\clusters\unique.c0.pdb,MELD cluster 0 representative
+5YEY,antiparallel,GeeMELD,c1,structures\test_set\geemeld\5YEY\cluster_c1.pdb,Data\Structures\MELD\antiparallel\4-5yey\clusters\unique.c1.pdb,MELD cluster 1 representative
+5YEY,antiparallel,GeeMELD,c2,structures\test_set\geemeld\5YEY\cluster_c2.pdb,Data\Structures\MELD\antiparallel\4-5yey\clusters\unique.c2.pdb,MELD cluster 2 representative
+5YEY,antiparallel,GeeMELD,c3,structures\test_set\geemeld\5YEY\cluster_c3.pdb,Data\Structures\MELD\antiparallel\4-5yey\clusters\unique.c3.pdb,MELD cluster 3 representative
+5YEY,antiparallel,AF3,m0,structures\test_set\af3\5YEY\model_0.cif,Data\Structures\AF3\antiparallel\5YEY\fold_5yey_2025_12_16_21_35_model_0.cif,AlphaFold 3 prediction (ranked)
+5YEY,antiparallel,AF3,m1,structures\test_set\af3\5YEY\model_1.cif,Data\Structures\AF3\antiparallel\5YEY\fold_5yey_2025_12_16_21_35_model_1.cif,AlphaFold 3 prediction (ranked)
+5YEY,antiparallel,AF3,m2,structures\test_set\af3\5YEY\model_2.cif,Data\Structures\AF3\antiparallel\5YEY\fold_5yey_2025_12_16_21_35_model_2.cif,AlphaFold 3 prediction (ranked)
+5YEY,antiparallel,AF3,m3,structures\test_set\af3\5YEY\model_3.cif,Data\Structures\AF3\antiparallel\5YEY\fold_5yey_2025_12_16_21_35_model_3.cif,AlphaFold 3 prediction (ranked)
+5YEY,antiparallel,AF3,m4,structures\test_set\af3\5YEY\model_4.cif,Data\Structures\AF3\antiparallel\5YEY\fold_5yey_2025_12_16_21_35_model_4.cif,AlphaFold 3 prediction (ranked)
+5YEY,antiparallel,Boltz-2,m0,structures\test_set\boltz2\5YEY\model_0.cif,Data\Structures\Boltz2\boltz_results_5yey\predictions\5yey\5yey_model_0.cif,Boltz-2 prediction (ranked)
+5YEY,antiparallel,Boltz-2,m1,structures\test_set\boltz2\5YEY\model_1.cif,Data\Structures\Boltz2\boltz_results_5yey\predictions\5yey\5yey_model_1.cif,Boltz-2 prediction (ranked)
+5YEY,antiparallel,Boltz-2,m2,structures\test_set\boltz2\5YEY\model_2.cif,Data\Structures\Boltz2\boltz_results_5yey\predictions\5yey\5yey_model_2.cif,Boltz-2 prediction (ranked)
+5YEY,antiparallel,Boltz-2,m3,structures\test_set\boltz2\5YEY\model_3.cif,Data\Structures\Boltz2\boltz_results_5yey\predictions\5yey\5yey_model_3.cif,Boltz-2 prediction (ranked)
+5YEY,antiparallel,Boltz-2,m4,structures\test_set\boltz2\5YEY\model_4.cif,Data\Structures\Boltz2\boltz_results_5yey\predictions\5yey\5yey_model_4.cif,Boltz-2 prediction (ranked)
+6JKN,antiparallel,EXP,n/a,structures\test_set\exp\6JKN.pdb,Data\Structures\EXP\database\Secuencias 21 pb\6jkn.pdb,Experimental reference (PDB/CIF)
+6JKN,antiparallel,GeeMELD,best_ensemble,structures\test_set\geemeld\6JKN\best_ensemble.pdb,Data\Structures\MELD\antiparallel\6-6jkn\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+6JKN,antiparallel,GeeMELD,c0,structures\test_set\geemeld\6JKN\cluster_c0.pdb,Data\Structures\MELD\antiparallel\6-6jkn\clusters\unique.c0.pdb,MELD cluster 0 representative
+6JKN,antiparallel,GeeMELD,c1,structures\test_set\geemeld\6JKN\cluster_c1.pdb,Data\Structures\MELD\antiparallel\6-6jkn\clusters\unique.c1.pdb,MELD cluster 1 representative
+6JKN,antiparallel,GeeMELD,c2,structures\test_set\geemeld\6JKN\cluster_c2.pdb,Data\Structures\MELD\antiparallel\6-6jkn\clusters\unique.c2.pdb,MELD cluster 2 representative
+6JKN,antiparallel,GeeMELD,c3,structures\test_set\geemeld\6JKN\cluster_c3.pdb,Data\Structures\MELD\antiparallel\6-6jkn\clusters\unique.c3.pdb,MELD cluster 3 representative
+6JKN,antiparallel,AF3,m0,structures\test_set\af3\6JKN\model_0.cif,Data\Structures\AF3\antiparallel\6JKN\fold_6jkn_sin_mod_2024_11_11_21_43_model_0.cif,AlphaFold 3 prediction (ranked)
+6JKN,antiparallel,AF3,m1,structures\test_set\af3\6JKN\model_1.cif,Data\Structures\AF3\antiparallel\6JKN\fold_6jkn_sin_mod_2024_11_11_21_43_model_1.cif,AlphaFold 3 prediction (ranked)
+6JKN,antiparallel,AF3,m2,structures\test_set\af3\6JKN\model_2.cif,Data\Structures\AF3\antiparallel\6JKN\fold_6jkn_sin_mod_2024_11_11_21_43_model_2.cif,AlphaFold 3 prediction (ranked)
+6JKN,antiparallel,AF3,m3,structures\test_set\af3\6JKN\model_3.cif,Data\Structures\AF3\antiparallel\6JKN\fold_6jkn_sin_mod_2024_11_11_21_43_model_3.cif,AlphaFold 3 prediction (ranked)
+6JKN,antiparallel,AF3,m4,structures\test_set\af3\6JKN\model_4.cif,Data\Structures\AF3\antiparallel\6JKN\fold_6jkn_sin_mod_2024_11_11_21_43_model_4.cif,AlphaFold 3 prediction (ranked)
+6JKN,antiparallel,Boltz-2,m0,structures\test_set\boltz2\6JKN\model_0.cif,Data\Structures\Boltz2\boltz_results_6jkn\predictions\6jkn\6jkn_model_0.cif,Boltz-2 prediction (ranked)
+6JKN,antiparallel,Boltz-2,m1,structures\test_set\boltz2\6JKN\model_1.cif,Data\Structures\Boltz2\boltz_results_6jkn\predictions\6jkn\6jkn_model_1.cif,Boltz-2 prediction (ranked)
+6JKN,antiparallel,Boltz-2,m2,structures\test_set\boltz2\6JKN\model_2.cif,Data\Structures\Boltz2\boltz_results_6jkn\predictions\6jkn\6jkn_model_2.cif,Boltz-2 prediction (ranked)
+6JKN,antiparallel,Boltz-2,m3,structures\test_set\boltz2\6JKN\model_3.cif,Data\Structures\Boltz2\boltz_results_6jkn\predictions\6jkn\6jkn_model_3.cif,Boltz-2 prediction (ranked)
+6JKN,antiparallel,Boltz-2,m4,structures\test_set\boltz2\6JKN\model_4.cif,Data\Structures\Boltz2\boltz_results_6jkn\predictions\6jkn\6jkn_model_4.cif,Boltz-2 prediction (ranked)
+6ZX7,antiparallel,EXP,n/a,structures\test_set\exp\6ZX7.pdb,Data\Structures\EXP\antiparallel\6zx7.pdb,Experimental reference (PDB/CIF)
+6ZX7,antiparallel,GeeMELD,best_ensemble,structures\test_set\geemeld\6ZX7\best_ensemble.pdb,Data\Structures\MELD\antiparallel\2-6zx7\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+6ZX7,antiparallel,GeeMELD,c0,structures\test_set\geemeld\6ZX7\cluster_c0.pdb,Data\Structures\MELD\antiparallel\2-6zx7\clusters\unique.c0.pdb,MELD cluster 0 representative
+6ZX7,antiparallel,GeeMELD,c1,structures\test_set\geemeld\6ZX7\cluster_c1.pdb,Data\Structures\MELD\antiparallel\2-6zx7\clusters\unique.c1.pdb,MELD cluster 1 representative
+6ZX7,antiparallel,GeeMELD,c2,structures\test_set\geemeld\6ZX7\cluster_c2.pdb,Data\Structures\MELD\antiparallel\2-6zx7\clusters\unique.c2.pdb,MELD cluster 2 representative
+6ZX7,antiparallel,GeeMELD,c3,structures\test_set\geemeld\6ZX7\cluster_c3.pdb,Data\Structures\MELD\antiparallel\2-6zx7\clusters\unique.c3.pdb,MELD cluster 3 representative
+6ZX7,antiparallel,AF3,m0,structures\test_set\af3\6ZX7\model_0.cif,Data\Structures\AF3\antiparallel\6ZX7\fold_6zx7_2025_12_16_21_30_model_0.cif,AlphaFold 3 prediction (ranked)
+6ZX7,antiparallel,AF3,m1,structures\test_set\af3\6ZX7\model_1.cif,Data\Structures\AF3\antiparallel\6ZX7\fold_6zx7_2025_12_16_21_30_model_1.cif,AlphaFold 3 prediction (ranked)
+6ZX7,antiparallel,AF3,m2,structures\test_set\af3\6ZX7\model_2.cif,Data\Structures\AF3\antiparallel\6ZX7\fold_6zx7_2025_12_16_21_30_model_2.cif,AlphaFold 3 prediction (ranked)
+6ZX7,antiparallel,AF3,m3,structures\test_set\af3\6ZX7\model_3.cif,Data\Structures\AF3\antiparallel\6ZX7\fold_6zx7_2025_12_16_21_30_model_3.cif,AlphaFold 3 prediction (ranked)
+6ZX7,antiparallel,AF3,m4,structures\test_set\af3\6ZX7\model_4.cif,Data\Structures\AF3\antiparallel\6ZX7\fold_6zx7_2025_12_16_21_30_model_4.cif,AlphaFold 3 prediction (ranked)
+6ZX7,antiparallel,Boltz-2,m0,structures\test_set\boltz2\6ZX7\model_0.cif,Data\Structures\Boltz2\boltz_results_6zx7\predictions\6zx7\6zx7_model_0.cif,Boltz-2 prediction (ranked)
+6ZX7,antiparallel,Boltz-2,m1,structures\test_set\boltz2\6ZX7\model_1.cif,Data\Structures\Boltz2\boltz_results_6zx7\predictions\6zx7\6zx7_model_1.cif,Boltz-2 prediction (ranked)
+6ZX7,antiparallel,Boltz-2,m2,structures\test_set\boltz2\6ZX7\model_2.cif,Data\Structures\Boltz2\boltz_results_6zx7\predictions\6zx7\6zx7_model_2.cif,Boltz-2 prediction (ranked)
+6ZX7,antiparallel,Boltz-2,m3,structures\test_set\boltz2\6ZX7\model_3.cif,Data\Structures\Boltz2\boltz_results_6zx7\predictions\6zx7\6zx7_model_3.cif,Boltz-2 prediction (ranked)
+6ZX7,antiparallel,Boltz-2,m4,structures\test_set\boltz2\6ZX7\model_4.cif,Data\Structures\Boltz2\boltz_results_6zx7\predictions\6zx7\6zx7_model_4.cif,Boltz-2 prediction (ranked)
+7OTB,antiparallel,EXP,n/a,structures\test_set\exp\7OTB.pdb,Data\Structures\EXP\database\Secuencias 21 pb\7otb.pdb,Experimental reference (PDB/CIF)
+7OTB,antiparallel,GeeMELD,best_ensemble,structures\test_set\geemeld\7OTB\best_ensemble.pdb,Data\Structures\MELD\antiparallel\7-7otb\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+7OTB,antiparallel,GeeMELD,c0,structures\test_set\geemeld\7OTB\cluster_c0.pdb,Data\Structures\MELD\antiparallel\7-7otb\clusters\unique.c0.pdb,MELD cluster 0 representative
+7OTB,antiparallel,GeeMELD,c1,structures\test_set\geemeld\7OTB\cluster_c1.pdb,Data\Structures\MELD\antiparallel\7-7otb\clusters\unique.c1.pdb,MELD cluster 1 representative
+7OTB,antiparallel,GeeMELD,c2,structures\test_set\geemeld\7OTB\cluster_c2.pdb,Data\Structures\MELD\antiparallel\7-7otb\clusters\unique.c2.pdb,MELD cluster 2 representative
+7OTB,antiparallel,GeeMELD,c3,structures\test_set\geemeld\7OTB\cluster_c3.pdb,Data\Structures\MELD\antiparallel\7-7otb\clusters\unique.c3.pdb,MELD cluster 3 representative
+7OTB,antiparallel,AF3,m0,structures\test_set\af3\7OTB\model_0.cif,Data\Structures\AF3\antiparallel\7OTB\fold_7otb_2024_11_11_21_51_model_0.cif,AlphaFold 3 prediction (ranked)
+7OTB,antiparallel,AF3,m1,structures\test_set\af3\7OTB\model_1.cif,Data\Structures\AF3\antiparallel\7OTB\fold_7otb_2024_11_11_21_51_model_1.cif,AlphaFold 3 prediction (ranked)
+7OTB,antiparallel,AF3,m2,structures\test_set\af3\7OTB\model_2.cif,Data\Structures\AF3\antiparallel\7OTB\fold_7otb_2024_11_11_21_51_model_2.cif,AlphaFold 3 prediction (ranked)
+7OTB,antiparallel,AF3,m3,structures\test_set\af3\7OTB\model_3.cif,Data\Structures\AF3\antiparallel\7OTB\fold_7otb_2024_11_11_21_51_model_3.cif,AlphaFold 3 prediction (ranked)
+7OTB,antiparallel,AF3,m4,structures\test_set\af3\7OTB\model_4.cif,Data\Structures\AF3\antiparallel\7OTB\fold_7otb_2024_11_11_21_51_model_4.cif,AlphaFold 3 prediction (ranked)
+7OTB,antiparallel,Boltz-2,m0,structures\test_set\boltz2\7OTB\model_0.cif,Data\Structures\Boltz2\boltz_results_7otb\predictions\7otb\7otb_model_0.cif,Boltz-2 prediction (ranked)
+7OTB,antiparallel,Boltz-2,m1,structures\test_set\boltz2\7OTB\model_1.cif,Data\Structures\Boltz2\boltz_results_7otb\predictions\7otb\7otb_model_1.cif,Boltz-2 prediction (ranked)
+7OTB,antiparallel,Boltz-2,m2,structures\test_set\boltz2\7OTB\model_2.cif,Data\Structures\Boltz2\boltz_results_7otb\predictions\7otb\7otb_model_2.cif,Boltz-2 prediction (ranked)
+7OTB,antiparallel,Boltz-2,m3,structures\test_set\boltz2\7OTB\model_3.cif,Data\Structures\Boltz2\boltz_results_7otb\predictions\7otb\7otb_model_3.cif,Boltz-2 prediction (ranked)
+7OTB,antiparallel,Boltz-2,m4,structures\test_set\boltz2\7OTB\model_4.cif,Data\Structures\Boltz2\boltz_results_7otb\predictions\7otb\7otb_model_4.cif,Boltz-2 prediction (ranked)
+7Z9L,antiparallel,EXP,n/a,structures\test_set\exp\7Z9L.pdb,Data\Structures\EXP\database\Secuencias 23\7z9l.pdb,Experimental reference (PDB/CIF)
+7Z9L,antiparallel,GeeMELD,best_ensemble,structures\test_set\geemeld\7Z9L\best_ensemble.pdb,Data\Structures\MELD\antiparallel\5-7z9l\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+7Z9L,antiparallel,GeeMELD,c0,structures\test_set\geemeld\7Z9L\cluster_c0.pdb,Data\Structures\MELD\antiparallel\5-7z9l\clusters\unique.c0.pdb,MELD cluster 0 representative
+7Z9L,antiparallel,GeeMELD,c1,structures\test_set\geemeld\7Z9L\cluster_c1.pdb,Data\Structures\MELD\antiparallel\5-7z9l\clusters\unique.c1.pdb,MELD cluster 1 representative
+7Z9L,antiparallel,GeeMELD,c2,structures\test_set\geemeld\7Z9L\cluster_c2.pdb,Data\Structures\MELD\antiparallel\5-7z9l\clusters\unique.c2.pdb,MELD cluster 2 representative
+7Z9L,antiparallel,GeeMELD,c3,structures\test_set\geemeld\7Z9L\cluster_c3.pdb,Data\Structures\MELD\antiparallel\5-7z9l\clusters\unique.c3.pdb,MELD cluster 3 representative
+7Z9L,antiparallel,AF3,m0,structures\test_set\af3\7Z9L\model_0.cif,Data\Structures\AF3\antiparallel\7Z9L\fold_7z9l_3_12_24_model_0.cif,AlphaFold 3 prediction (ranked)
+7Z9L,antiparallel,AF3,m1,structures\test_set\af3\7Z9L\model_1.cif,Data\Structures\AF3\antiparallel\7Z9L\fold_7z9l_3_12_24_model_1.cif,AlphaFold 3 prediction (ranked)
+7Z9L,antiparallel,AF3,m2,structures\test_set\af3\7Z9L\model_2.cif,Data\Structures\AF3\antiparallel\7Z9L\fold_7z9l_3_12_24_model_2.cif,AlphaFold 3 prediction (ranked)
+7Z9L,antiparallel,AF3,m3,structures\test_set\af3\7Z9L\model_3.cif,Data\Structures\AF3\antiparallel\7Z9L\fold_7z9l_3_12_24_model_3.cif,AlphaFold 3 prediction (ranked)
+7Z9L,antiparallel,AF3,m4,structures\test_set\af3\7Z9L\model_4.cif,Data\Structures\AF3\antiparallel\7Z9L\fold_7z9l_3_12_24_model_4.cif,AlphaFold 3 prediction (ranked)
+7Z9L,antiparallel,Boltz-2,m0,structures\test_set\boltz2\7Z9L\model_0.cif,Data\Structures\Boltz2\boltz_results_7z9l\predictions\7z9l\7z9l_model_0.cif,Boltz-2 prediction (ranked)
+7Z9L,antiparallel,Boltz-2,m1,structures\test_set\boltz2\7Z9L\model_1.cif,Data\Structures\Boltz2\boltz_results_7z9l\predictions\7z9l\7z9l_model_1.cif,Boltz-2 prediction (ranked)
+7Z9L,antiparallel,Boltz-2,m2,structures\test_set\boltz2\7Z9L\model_2.cif,Data\Structures\Boltz2\boltz_results_7z9l\predictions\7z9l\7z9l_model_2.cif,Boltz-2 prediction (ranked)
+7Z9L,antiparallel,Boltz-2,m3,structures\test_set\boltz2\7Z9L\model_3.cif,Data\Structures\Boltz2\boltz_results_7z9l\predictions\7z9l\7z9l_model_3.cif,Boltz-2 prediction (ranked)
+7Z9L,antiparallel,Boltz-2,m4,structures\test_set\boltz2\7Z9L\model_4.cif,Data\Structures\Boltz2\boltz_results_7z9l\predictions\7z9l\7z9l_model_4.cif,Boltz-2 prediction (ranked)
+8RW2,antiparallel,EXP,n/a,structures\test_set\exp\8RW2.cif,Data\Structures\EXP\antiparallel\8rw2.cif,Experimental reference (PDB/CIF)
+8RW2,antiparallel,GeeMELD,best_ensemble,structures\test_set\geemeld\8RW2\best_ensemble.pdb,Data\Structures\MELD\antiparallel\8-8rw2\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+8RW2,antiparallel,GeeMELD,c0,structures\test_set\geemeld\8RW2\cluster_c0.pdb,Data\Structures\MELD\antiparallel\8-8rw2\clusters\unique.c0.pdb,MELD cluster 0 representative
+8RW2,antiparallel,GeeMELD,c1,structures\test_set\geemeld\8RW2\cluster_c1.pdb,Data\Structures\MELD\antiparallel\8-8rw2\clusters\unique.c1.pdb,MELD cluster 1 representative
+8RW2,antiparallel,GeeMELD,c2,structures\test_set\geemeld\8RW2\cluster_c2.pdb,Data\Structures\MELD\antiparallel\8-8rw2\clusters\unique.c2.pdb,MELD cluster 2 representative
+8RW2,antiparallel,GeeMELD,c3,structures\test_set\geemeld\8RW2\cluster_c3.pdb,Data\Structures\MELD\antiparallel\8-8rw2\clusters\unique.c3.pdb,MELD cluster 3 representative
+8RW2,antiparallel,AF3,m0,structures\test_set\af3\8RW2\model_0.cif,Data\Structures\AF3\antiparallel\8RW2\fold_8rw2_sin_mod_2024_11_11_22_03_model_0.cif,AlphaFold 3 prediction (ranked)
+8RW2,antiparallel,AF3,m1,structures\test_set\af3\8RW2\model_1.cif,Data\Structures\AF3\antiparallel\8RW2\fold_8rw2_sin_mod_2024_11_11_22_03_model_1.cif,AlphaFold 3 prediction (ranked)
+8RW2,antiparallel,AF3,m2,structures\test_set\af3\8RW2\model_2.cif,Data\Structures\AF3\antiparallel\8RW2\fold_8rw2_sin_mod_2024_11_11_22_03_model_2.cif,AlphaFold 3 prediction (ranked)
+8RW2,antiparallel,AF3,m3,structures\test_set\af3\8RW2\model_3.cif,Data\Structures\AF3\antiparallel\8RW2\fold_8rw2_sin_mod_2024_11_11_22_03_model_3.cif,AlphaFold 3 prediction (ranked)
+8RW2,antiparallel,AF3,m4,structures\test_set\af3\8RW2\model_4.cif,Data\Structures\AF3\antiparallel\8RW2\fold_8rw2_sin_mod_2024_11_11_22_03_model_4.cif,AlphaFold 3 prediction (ranked)
+8RW2,antiparallel,Boltz-2,m0,structures\test_set\boltz2\8RW2\model_0.cif,Data\Structures\Boltz2\boltz_results_8rw2\predictions\8rw2\8rw2_model_0.cif,Boltz-2 prediction (ranked)
+8RW2,antiparallel,Boltz-2,m1,structures\test_set\boltz2\8RW2\model_1.cif,Data\Structures\Boltz2\boltz_results_8rw2\predictions\8rw2\8rw2_model_1.cif,Boltz-2 prediction (ranked)
+8RW2,antiparallel,Boltz-2,m2,structures\test_set\boltz2\8RW2\model_2.cif,Data\Structures\Boltz2\boltz_results_8rw2\predictions\8rw2\8rw2_model_2.cif,Boltz-2 prediction (ranked)
+8RW2,antiparallel,Boltz-2,m3,structures\test_set\boltz2\8RW2\model_3.cif,Data\Structures\Boltz2\boltz_results_8rw2\predictions\8rw2\8rw2_model_3.cif,Boltz-2 prediction (ranked)
+8RW2,antiparallel,Boltz-2,m4,structures\test_set\boltz2\8RW2\model_4.cif,Data\Structures\Boltz2\boltz_results_8rw2\predictions\8rw2\8rw2_model_4.cif,Boltz-2 prediction (ranked)
+2JSM,hybrid,EXP,n/a,structures\test_set\exp\2JSM.pdb,Data\Structures\EXP\hybrid\2jsm.pdb,Experimental reference (PDB/CIF)
+2JSM,hybrid,GeeMELD,best_ensemble,structures\test_set\geemeld\2JSM\best_ensemble.pdb,Data\Structures\MELD\hybrid\3-2jsm\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+2JSM,hybrid,GeeMELD,c0,structures\test_set\geemeld\2JSM\cluster_c0.pdb,Data\Structures\MELD\hybrid\3-2jsm\clusters\unique.c0.pdb,MELD cluster 0 representative
+2JSM,hybrid,GeeMELD,c1,structures\test_set\geemeld\2JSM\cluster_c1.pdb,Data\Structures\MELD\hybrid\3-2jsm\clusters\unique.c1.pdb,MELD cluster 1 representative
+2JSM,hybrid,GeeMELD,c2,structures\test_set\geemeld\2JSM\cluster_c2.pdb,Data\Structures\MELD\hybrid\3-2jsm\clusters\unique.c2.pdb,MELD cluster 2 representative
+2JSM,hybrid,GeeMELD,c3,structures\test_set\geemeld\2JSM\cluster_c3.pdb,Data\Structures\MELD\hybrid\3-2jsm\clusters\unique.c3.pdb,MELD cluster 3 representative
+2JSM,hybrid,AF3,m0,structures\test_set\af3\2JSM\model_0.cif,Data\Structures\AF3\hybrid\2JSM\fold_2jsm_3_12_24_model_0.cif,AlphaFold 3 prediction (ranked)
+2JSM,hybrid,AF3,m1,structures\test_set\af3\2JSM\model_1.cif,Data\Structures\AF3\hybrid\2JSM\fold_2jsm_3_12_24_model_1.cif,AlphaFold 3 prediction (ranked)
+2JSM,hybrid,AF3,m2,structures\test_set\af3\2JSM\model_2.cif,Data\Structures\AF3\hybrid\2JSM\fold_2jsm_3_12_24_model_2.cif,AlphaFold 3 prediction (ranked)
+2JSM,hybrid,AF3,m3,structures\test_set\af3\2JSM\model_3.cif,Data\Structures\AF3\hybrid\2JSM\fold_2jsm_3_12_24_model_3.cif,AlphaFold 3 prediction (ranked)
+2JSM,hybrid,AF3,m4,structures\test_set\af3\2JSM\model_4.cif,Data\Structures\AF3\hybrid\2JSM\fold_2jsm_3_12_24_model_4.cif,AlphaFold 3 prediction (ranked)
+2JSM,hybrid,Boltz-2,m0,structures\test_set\boltz2\2JSM\model_0.cif,Data\Structures\Boltz2\boltz_results_2jsm\predictions\2jsm\2jsm_model_0.cif,Boltz-2 prediction (ranked)
+2JSM,hybrid,Boltz-2,m1,structures\test_set\boltz2\2JSM\model_1.cif,Data\Structures\Boltz2\boltz_results_2jsm\predictions\2jsm\2jsm_model_1.cif,Boltz-2 prediction (ranked)
+2JSM,hybrid,Boltz-2,m2,structures\test_set\boltz2\2JSM\model_2.cif,Data\Structures\Boltz2\boltz_results_2jsm\predictions\2jsm\2jsm_model_2.cif,Boltz-2 prediction (ranked)
+2JSM,hybrid,Boltz-2,m3,structures\test_set\boltz2\2JSM\model_3.cif,Data\Structures\Boltz2\boltz_results_2jsm\predictions\2jsm\2jsm_model_3.cif,Boltz-2 prediction (ranked)
+2JSM,hybrid,Boltz-2,m4,structures\test_set\boltz2\2JSM\model_4.cif,Data\Structures\Boltz2\boltz_results_2jsm\predictions\2jsm\2jsm_model_4.cif,Boltz-2 prediction (ranked)
+5MTA,hybrid,EXP,n/a,structures\test_set\exp\5MTA.pdb,Data\Structures\EXP\hybrid\5mta.pdb,Experimental reference (PDB/CIF)
+5MTA,hybrid,GeeMELD,best_ensemble,structures\test_set\geemeld\5MTA\best_ensemble.pdb,Data\Structures\MELD\hybrid\1-5mta\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+5MTA,hybrid,GeeMELD,c0,structures\test_set\geemeld\5MTA\cluster_c0.pdb,Data\Structures\MELD\hybrid\1-5mta\clusters\unique.c0.pdb,MELD cluster 0 representative
+5MTA,hybrid,GeeMELD,c1,structures\test_set\geemeld\5MTA\cluster_c1.pdb,Data\Structures\MELD\hybrid\1-5mta\clusters\unique.c1.pdb,MELD cluster 1 representative
+5MTA,hybrid,GeeMELD,c2,structures\test_set\geemeld\5MTA\cluster_c2.pdb,Data\Structures\MELD\hybrid\1-5mta\clusters\unique.c2.pdb,MELD cluster 2 representative
+5MTA,hybrid,GeeMELD,c3,structures\test_set\geemeld\5MTA\cluster_c3.pdb,Data\Structures\MELD\hybrid\1-5mta\clusters\unique.c3.pdb,MELD cluster 3 representative
+5MTA,hybrid,AF3,m0,structures\test_set\af3\5MTA\model_0.cif,Data\Structures\AF3\hybrid\5MTA\fold_2024_10_28_11_48_model_0.cif,AlphaFold 3 prediction (ranked)
+5MTA,hybrid,AF3,m1,structures\test_set\af3\5MTA\model_1.cif,Data\Structures\AF3\hybrid\5MTA\fold_2024_10_28_11_48_model_1.cif,AlphaFold 3 prediction (ranked)
+5MTA,hybrid,AF3,m2,structures\test_set\af3\5MTA\model_2.cif,Data\Structures\AF3\hybrid\5MTA\fold_2024_10_28_11_48_model_2.cif,AlphaFold 3 prediction (ranked)
+5MTA,hybrid,AF3,m3,structures\test_set\af3\5MTA\model_3.cif,Data\Structures\AF3\hybrid\5MTA\fold_2024_10_28_11_48_model_3.cif,AlphaFold 3 prediction (ranked)
+5MTA,hybrid,AF3,m4,structures\test_set\af3\5MTA\model_4.cif,Data\Structures\AF3\hybrid\5MTA\fold_2024_10_28_11_48_model_4.cif,AlphaFold 3 prediction (ranked)
+5MTA,hybrid,Boltz-2,m0,structures\test_set\boltz2\5MTA\model_0.cif,Data\Structures\Boltz2\boltz_results_5mta\predictions\5mta\5mta_model_0.cif,Boltz-2 prediction (ranked)
+5MTA,hybrid,Boltz-2,m1,structures\test_set\boltz2\5MTA\model_1.cif,Data\Structures\Boltz2\boltz_results_5mta\predictions\5mta\5mta_model_1.cif,Boltz-2 prediction (ranked)
+5MTA,hybrid,Boltz-2,m2,structures\test_set\boltz2\5MTA\model_2.cif,Data\Structures\Boltz2\boltz_results_5mta\predictions\5mta\5mta_model_2.cif,Boltz-2 prediction (ranked)
+5MTA,hybrid,Boltz-2,m3,structures\test_set\boltz2\5MTA\model_3.cif,Data\Structures\Boltz2\boltz_results_5mta\predictions\5mta\5mta_model_3.cif,Boltz-2 prediction (ranked)
+5MTA,hybrid,Boltz-2,m4,structures\test_set\boltz2\5MTA\model_4.cif,Data\Structures\Boltz2\boltz_results_5mta\predictions\5mta\5mta_model_4.cif,Boltz-2 prediction (ranked)
+8R6D,hybrid,EXP,n/a,structures\test_set\exp\8R6D.pdb,Data\Structures\EXP\hybrid\8r6d.pdb,Experimental reference (PDB/CIF)
+8R6D,hybrid,GeeMELD,best_ensemble,structures\test_set\geemeld\8R6D\best_ensemble.pdb,Data\Structures\MELD\hybrid\2-8r6d\best_ensemble\best.pdb,Lowest-RMSD frame from MELD ensemble
+8R6D,hybrid,GeeMELD,c0,structures\test_set\geemeld\8R6D\cluster_c0.pdb,Data\Structures\MELD\hybrid\2-8r6d\clusters\unique.c0.pdb,MELD cluster 0 representative
+8R6D,hybrid,GeeMELD,c1,structures\test_set\geemeld\8R6D\cluster_c1.pdb,Data\Structures\MELD\hybrid\2-8r6d\clusters\unique.c1.pdb,MELD cluster 1 representative
+8R6D,hybrid,GeeMELD,c2,structures\test_set\geemeld\8R6D\cluster_c2.pdb,Data\Structures\MELD\hybrid\2-8r6d\clusters\unique.c2.pdb,MELD cluster 2 representative
+8R6D,hybrid,GeeMELD,c3,structures\test_set\geemeld\8R6D\cluster_c3.pdb,Data\Structures\MELD\hybrid\2-8r6d\clusters\unique.c3.pdb,MELD cluster 3 representative
+8R6D,hybrid,AF3,m0,structures\test_set\af3\8R6D\model_0.cif,Data\Structures\AF3\hybrid\8R6D\fold_2024_10_28_11_45_model_0.cif,AlphaFold 3 prediction (ranked)
+8R6D,hybrid,AF3,m1,structures\test_set\af3\8R6D\model_1.cif,Data\Structures\AF3\hybrid\8R6D\fold_2024_10_28_11_45_model_1.cif,AlphaFold 3 prediction (ranked)
+8R6D,hybrid,AF3,m2,structures\test_set\af3\8R6D\model_2.cif,Data\Structures\AF3\hybrid\8R6D\fold_2024_10_28_11_45_model_2.cif,AlphaFold 3 prediction (ranked)
+8R6D,hybrid,AF3,m3,structures\test_set\af3\8R6D\model_3.cif,Data\Structures\AF3\hybrid\8R6D\fold_2024_10_28_11_45_model_3.cif,AlphaFold 3 prediction (ranked)
+8R6D,hybrid,AF3,m4,structures\test_set\af3\8R6D\model_4.cif,Data\Structures\AF3\hybrid\8R6D\fold_2024_10_28_11_45_model_4.cif,AlphaFold 3 prediction (ranked)
+8R6D,hybrid,Boltz-2,m0,structures\test_set\boltz2\8R6D\model_0.cif,Data\Structures\Boltz2\boltz_results_8r6d\predictions\8r6d\8r6d_model_0.cif,Boltz-2 prediction (ranked)
+8R6D,hybrid,Boltz-2,m1,structures\test_set\boltz2\8R6D\model_1.cif,Data\Structures\Boltz2\boltz_results_8r6d\predictions\8r6d\8r6d_model_1.cif,Boltz-2 prediction (ranked)
+8R6D,hybrid,Boltz-2,m2,structures\test_set\boltz2\8R6D\model_2.cif,Data\Structures\Boltz2\boltz_results_8r6d\predictions\8r6d\8r6d_model_2.cif,Boltz-2 prediction (ranked)
+8R6D,hybrid,Boltz-2,m3,structures\test_set\boltz2\8R6D\model_3.cif,Data\Structures\Boltz2\boltz_results_8r6d\predictions\8r6d\8r6d_model_3.cif,Boltz-2 prediction (ranked)
+8R6D,hybrid,Boltz-2,m4,structures\test_set\boltz2\8R6D\model_4.cif,Data\Structures\Boltz2\boltz_results_8r6d\predictions\8r6d\8r6d_model_4.cif,Boltz-2 prediction (ranked)
